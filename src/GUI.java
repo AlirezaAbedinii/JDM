@@ -5,7 +5,15 @@ import java.awt.event.ActionListener;
 import java.awt.event.KeyEvent;
 import java.util.ArrayList;
 
+/**
+ * GUI of the JDM
+ * @author Alireza Abedini
+ * @version 2018-05-18
+ */
 public class GUI {
+    /**
+     * instances of GUI class
+     */
     private static JFrame mainFrame;
     private JPanel mainPanel;
     private static JPanel centerPanel;
@@ -22,10 +30,14 @@ public class GUI {
     private static ArrayList<JButton> buttons;
     private static EventHandler listener;
 
+    /**
+     * constructor
+     * @throws AWTException exception
+     */
     public GUI() throws AWTException {
         listener=new EventHandler();
         mainFrame=new JFrame("JDM");
-        mainFrame.setSize(400,400);
+        mainFrame.setSize(1000,850);
         mainFrame.setLayout(new BorderLayout());
         mainFrame.setDefaultCloseOperation(WindowConstants.HIDE_ON_CLOSE);
         systemTray();
@@ -68,11 +80,13 @@ public class GUI {
         JScrollPane scrollPane=new JScrollPane(downloadPanels,ScrollPaneConstants.VERTICAL_SCROLLBAR_AS_NEEDED,ScrollPaneConstants.HORIZONTAL_SCROLLBAR_AS_NEEDED);
         centerPanel.add(outerDownloadPanels,BorderLayout.CENTER);
         outerDownloadPanels.add(scrollPane,BorderLayout.CENTER);
-        mainFrame.setSize(900,700);
         addActionListenerToButtons();
         showGui();
     }
 
+    /**
+     * create menu
+     */
     private void createMenu(){
         menuBar=new JMenuBar();
         //menus
@@ -138,6 +152,9 @@ public class GUI {
         mainFrame.setJMenuBar(menuBar);
     }
 
+    /**
+     * create toolbar
+     */
     private void createToolbar(){
         //toolbar.addSeparator();
         toolbar.setFloatable(false);
@@ -193,6 +210,11 @@ public class GUI {
         }
     }
 
+    /**
+     * set icon size
+     * @param fileName image address
+     * @return image icon
+     */
     public static ImageIcon setIConSize(String fileName){
         try {
             ImageIcon img=new ImageIcon(fileName);
@@ -206,6 +228,9 @@ public class GUI {
         }
     }
 
+    /**
+     * create west panel
+     */
     private void createWestPanel(){
         JPanel buttonsPanel=new JPanel();
         buttonsPanel.setLayout(new GridLayout(3,1,0,0));
@@ -265,6 +290,10 @@ public class GUI {
 
     }
 
+    /**
+     * create download panel
+     * @param input download
+     */
     public static void CreateDownloadPanel(Download input){
 //        downloadLayout.setRows(downloadLayout.getRows()+1);
 //
@@ -350,36 +379,66 @@ public class GUI {
 //        GUI.showGui();
     }
 
+    /**
+     * getter
+     * @return center panel
+     */
     public static JPanel getCenterPanel() {
         return centerPanel;
     }
 
+    /**
+     * getter
+     * @return downloads
+     */
     public static ArrayList<Download> getDownloads() {
         return downloads;
     }
 
+    /**
+     * shows GUI
+     */
     public static void showGui(){
         mainFrame.setVisible(true);
     }
 
+    /**
+     * getter
+     * @return main Frame
+     */
     public static JFrame getMainFrame() {
         return mainFrame;
     }
 
+    /**
+     * getter
+     * @return the layout
+     */
     public static GridLayout getDownloadLayout() {
         return downloadLayout;
     }
 
+    /**
+     * add listener to buttons
+     */
     private void addActionListenerToButtons(){
         for (JButton button:buttons){
             button.addActionListener(listener);
         }
     }
 
+    /**
+     * getter
+     * @return downloadPanels
+     */
     public static JPanel getDownloadPanels() {
         return downloadPanels;
     }
 
+    /**
+     * minimizing in system tray
+     * @throws AWTException exception
+     */
     private void systemTray() throws AWTException {
         SystemTray tray = SystemTray.getSystemTray();
         TrayIcon trayIcon = new TrayIcon(new ImageIcon("src/tray.png").getImage());

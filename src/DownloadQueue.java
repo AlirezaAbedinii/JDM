@@ -4,7 +4,15 @@ import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.ArrayList;
 
+/**
+ * DownloadQueue class
+ * @author Alireza Abedini
+ * @version 2018-05-18
+ */
 public class DownloadQueue {
+    /**
+     * fields of DownloadQueue
+     */
     private static ArrayList<Download> downloadsQueue;
     private static JFrame queueFrame;
     private static JPanel mainPanel;
@@ -12,6 +20,9 @@ public class DownloadQueue {
     private static GridLayout layout;
     private JPanel southPanel;
 
+    /**
+     * constructor
+     */
     public DownloadQueue() {
         this.downloadsQueue = new ArrayList<Download>();
 
@@ -35,15 +46,19 @@ public class DownloadQueue {
 
     }
 
+    /**
+     * enqueue
+     * @param in Download
+     */
     public static void enqueue(Download in){
        downloadsQueue.add(in);
        createPanel(in);
     }
 
-    public void dequeue(){
-        downloadsQueue.remove(0);
-    }
-
+    /**
+     * createPanel
+     * @param in download
+     */
     public static void createPanel(Download in){
         layout.setRows(layout.getRows()+1);
 
@@ -86,6 +101,9 @@ public class DownloadQueue {
 
     }
 
+    /**
+     * dequeueDownload
+     */
     public static void dequeueDownload(){
         try {
             downloadPanels.remove(0);
@@ -97,28 +115,45 @@ public class DownloadQueue {
         }
     }
 
+    /**
+     * getter
+     * @return downloadsQueue
+     */
     public static ArrayList<Download> getDownloadsQueue() {
         return downloadsQueue;
     }
 
+    /**
+     * getter
+     * @return mainPanel
+     */
     public static JPanel getMainPanel() {
         return mainPanel;
     }
 
+    /**
+     * show QueueFrame
+     */
     public static void showQueue(){
-//        Iterator<Download> it=downloadsQueue.iterator();
+//        Iterator it=downloadsQueue.iterator();
 //        boolean isDeleted=true;
 //        while (it.hasNext()){
-//            Download dl1=it.next();
+//            Download dl1= (Download) it.next();
 //            for (Download dl2:GUI.getDownloads()){
-//                if (dl1.equals(dl2))
+//                System.out.println(1);
+//                if (dl1.equals(dl2)){
 //                    isDeleted=false;
+//                    System.out.println(dl1.getName()+"="+dl2.getName());
+//                }
 //            }
 //            if (isDeleted){
-//                downloadPanels.remove(downloadsQueue.indexOf(it));
-//                downloadsQueue.remove(it);
+//                System.out.println("x");
+//                downloadPanels.remove(downloadsQueue.indexOf(dl1));
+//                it.remove();
 //                downloadPanels.validate();
 //                downloadPanels.repaint();
+//                queueFrame.setVisible(false);
+//                queueFrame.setVisible(true);
 //
 //            }
 //            System.out.println("!");

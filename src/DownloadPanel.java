@@ -3,8 +3,16 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.IOException;
-
+/**
+ * DownloadPanel Class
+ * @author Alireza Abedini
+ * @version 2018-05-18
+ */
 public class DownloadPanel {
+    /**
+     * downloadPanel fields
+     */
+    private Download download;
     private JProgressBar progressBar;
     private JLabel iconOfDownload;
     private String nameOfDownload;
@@ -15,7 +23,12 @@ public class DownloadPanel {
     private JButton addToQueue;
     private JRadioButton isSelected;
 
+    /**
+     * constructor
+     * @param input download
+     */
     public DownloadPanel(Download input){
+
         GUI.getDownloadLayout().setRows(GUI.getDownloadLayout().getRows()+1);
 
         JPanel downloadPanel=new JPanel();
@@ -90,10 +103,10 @@ public class DownloadPanel {
         queue1.setToolTipText("queue");
         queue1.setBackground(new Color(238,238,238));
 
-//        isSelected=new JRadioButton();
-//        isSelected.setBackground(new Color(238,238,238));
-//        isSelected.setForeground(EventHandler.getBlue());
-//        southPanel.add(isSelected);
+        isSelected=new JRadioButton();
+        isSelected.setBackground(new Color(238,238,238));
+        isSelected.setForeground(EventHandler.getBlue());
+        southPanel.add(isSelected);
 
 
         JLabel speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
@@ -160,9 +173,17 @@ public class DownloadPanel {
             }
         });
 
-
+        EventHandler.downloadPanelsArrayList.add(this);
 
         GUI.getMainFrame().setVisible(false);
         GUI.showGui();
+    }
+
+    /**
+     * getter
+     * @return JRadioButton
+     */
+    public JRadioButton getIsSelected() {
+        return isSelected;
     }
 }

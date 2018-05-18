@@ -2,17 +2,34 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.util.ArrayList;
+import java.util.Iterator;
 
+/**
+ * EventHandler Class
+ * @author Alireza Abedini
+ * @version 2018-05-18
+ */
 public class EventHandler implements ActionListener{
+    /**
+     * eventHandler fields
+     */
+    public static ArrayList<DownloadPanel> downloadPanelsArrayList=new ArrayList<DownloadPanel>();
     private Color backGround=new Color(238,238,238);
     private static Color blue=new Color(56,161,244);
     private JDialog dialog=new JDialog();
     private static String fileADD="C:\\Users\\Alireza\\Desktop";
 
-
+    /**
+     * constructor
+     */
     public EventHandler() {
     }
 
+    /**
+     * actions perform here
+     * @param event event
+     */
     @Override
     public void actionPerformed(ActionEvent event) {
 
@@ -29,6 +46,10 @@ public class EventHandler implements ActionListener{
 
     }
 
+    /**
+     * button pressed
+     * @param pressed pressed button
+     */
     private void buttonPressed (JButton pressed){
 //        System.out.println(pressed.getName());
         switch (pressed.getName()){
@@ -72,6 +93,10 @@ public class EventHandler implements ActionListener{
         }
     }
 
+    /**
+     * menu item pressed
+     * @param pressed menu item
+     */
     private void menuItemPressed(JMenuItem pressed){
         switch (pressed.getText()){
             case "New Download":{
@@ -122,6 +147,9 @@ public class EventHandler implements ActionListener{
         }
     }
 
+    /**
+     * new Download frame
+     */
     private void newDownload(){
         JFrame newDlFrame=new JFrame("new Download");
         newDlFrame.setVisible(true);
@@ -235,45 +263,93 @@ public class EventHandler implements ActionListener{
 
     }
 
+    /**
+     * resume
+     */
     private void resume(){
-        JOptionPane.showMessageDialog(null,"Last Download Resumed");
+
+        if (isAnyThingSelected())
+            JOptionPane.showMessageDialog(null,"Download Resumed");
+        else
+            JOptionPane.showMessageDialog(null,"No item is selected");
     }
 
+    /**
+     * pause
+     */
     private void pause(){
-        JOptionPane.showMessageDialog(null,"Last Download Paused");
+
+        if (isAnyThingSelected())
+            JOptionPane.showMessageDialog(null,"Download Paused");
+        else
+            JOptionPane.showMessageDialog(null,"No item is selected");
     }
 
+    /**
+     * cancel
+     */
     private void cancel(){
-        try {
-            GUI.getDownloadPanels().remove(GUI.getDownloads().size() - 1);
-            GUI.getDownloads().remove(GUI.getDownloads().size() - 1);
-            GUI.getDownloadPanels().validate();
-            GUI.getDownloadPanels().repaint();
-            JOptionPane.showMessageDialog(null,"Last Download canceled");
-
+        if (isAnyThingSelected()){
+        DownloadPanel dlp=null;
+        Iterator it=downloadPanelsArrayList.iterator();
+        while (it.hasNext()){
+            dlp=(DownloadPanel)it.next();
+            if(dlp.getIsSelected().isSelected()){
+                GUI.getDownloadPanels().remove(downloadPanelsArrayList.indexOf(dlp));
+                GUI.getDownloads().remove(downloadPanelsArrayList.indexOf(dlp));
+                it.remove();
+            }
         }
-        catch (ArrayIndexOutOfBoundsException ex){
-            JOptionPane.showMessageDialog(null,"No Download is remain");
+        GUI.getDownloadPanels().validate();
+        GUI.getDownloadPanels().repaint();
+        JOptionPane.showMessageDialog(null,"Items canceled");
         }
+        else {
+            JOptionPane.showMessageDialog(null,"No item is selected");
+        }
+//        try {
+//            GUI.getDownloadPanels().remove(GUI.getDownloads().size() - 1);
+//            GUI.getDownloads().remove(GUI.getDownloads().size() - 1);
+//            GUI.getDownloadPanels().validate();
+//            GUI.getDownloadPanels().repaint();
+//            JOptionPane.showMessageDialog(null,"Last Download canceled");
+//
+//        }
+//        catch (ArrayIndexOutOfBoundsException ex){
+//            JOptionPane.showMessageDialog(null,"No Download is remain");
+//        }
 
 
 
     }
 
+    /**
+     * remove
+     */
     private void remove(){
-        try {
-            GUI.getDownloadPanels().remove(GUI.getDownloads().size() - 1);
-            GUI.getDownloads().remove(GUI.getDownloads().size() - 1);
+        if (isAnyThingSelected()){
+            DownloadPanel dlp=null;
+            Iterator it=downloadPanelsArrayList.iterator();
+            while (it.hasNext()){
+                dlp=(DownloadPanel)it.next();
+                if(dlp.getIsSelected().isSelected()){
+                    GUI.getDownloadPanels().remove(downloadPanelsArrayList.indexOf(dlp));
+                    GUI.getDownloads().remove(downloadPanelsArrayList.indexOf(dlp));
+                    it.remove();
+                }
+            }
             GUI.getDownloadPanels().validate();
             GUI.getDownloadPanels().repaint();
-            JOptionPane.showMessageDialog(null,"Last Download removed");
-
+            JOptionPane.showMessageDialog(null,"Items Removed");
         }
-        catch (ArrayIndexOutOfBoundsException ex){
-            JOptionPane.showMessageDialog(null,"No Download is remain");
+        else {
+            JOptionPane.showMessageDialog(null,"No item is selected");
         }
     }
 
+    /**
+     * about frame
+     */
     private void about(){
         JFrame aboutFrame=new JFrame("About");
         aboutFrame.setVisible(true);
@@ -321,6 +397,9 @@ public class EventHandler implements ActionListener{
 
     }
 
+    /**
+     * settings
+     */
     private void settings(){
         JFrame mainFrame=new JFrame("Settings");
         mainFrame.setVisible(true);
@@ -463,10 +542,24 @@ public class EventHandler implements ActionListener{
         });
     }
 
+    /**
+     * is Any download selected
+     * @return true or false
+     */
+    private boolean isAnyThingSelected(){
+        boolean flag =false;
+        for (DownloadPanel dlp:downloadPanelsArrayList){
+            if (dlp.getIsSelected().isSelected()){
+                flag=true;
+            }
+        }
+        return flag;
+    }
 
-
-
-
+    /**
+     * the blue color
+     * @return color
+     */
     public static Color getBlue() {
         return blue;
     }

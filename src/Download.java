@@ -3,7 +3,15 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
+/**
+ * Downloads Class
+ * @author Alireza Abedini
+ * @version 2018-05-18
+ */
 public class Download {
+    /**
+     * fields of Download
+     */
     private String name;
     private JProgressBar progressBar;
     private int size;
@@ -14,6 +22,15 @@ public class Download {
     private String dateOfStart;
     private static String fileAdd="C:\\Users\\Alireza\\Desktop";
 
+    /**
+     * constructor
+     * @param name name
+     * @param size size
+     * @param downloadSpeed speed
+     * @param value value
+     * @param link link
+     * @param fileAdd address
+     */
     public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd) {
         this.name = name;
         dateOfStart="2018,4,2";
@@ -34,34 +51,65 @@ public class Download {
         DownloadPanel dlp=new DownloadPanel(this);
     }
 
+    /**
+     * getter
+     * @return name
+     */
     public String getName() {
         return name;
     }
 
+    /**
+     * getter
+     * @return progressBar
+     */
     public JProgressBar getProgressBar() {
         return progressBar;
     }
 
+    /**
+     * getter
+     * @return size
+     */
     public float getSize() {
         return size;
     }
 
+    /**
+     * getter
+     * @return downloadedAmount
+     */
     public float getDownloadedAmount() {
         return downloadedAmount;
     }
 
+    /**
+     * getter
+     * @return speed
+     */
     public float getDownloadSpeed() {
         return downloadSpeed;
     }
 
+    /**
+     * getter
+     * @return download percent
+     */
     public float getDownloadPercent() {
         return downloadPercent;
     }
 
+    /**
+     * getter
+     * @return date of start
+     */
     public String getDateOfStart() {
         return dateOfStart;
     }
 
+    /**
+     * creates download informationFrame
+     */
     public void dlFrame(){
         JFrame newDlFrame=new JFrame("Download information");
         newDlFrame.setVisible(true);
@@ -153,14 +201,27 @@ public class Download {
         newDlFrame.setVisible(true);
     }
 
+    /**
+     * setter
+     * @param fileAddd file address
+     */
     public static void setFileAdd(String fileAddd) {
         fileAdd = fileAddd;
     }
 
+    /**
+     * getter
+     * @return file address
+     */
     public static String getFileAdd() {
         return fileAdd;
     }
 
+    /**
+     * override equals
+     * @param obj object
+     * @return true or false
+     */
     @Override
     public boolean equals(Object obj) {
         Download in= (Download) obj;
@@ -171,5 +232,3 @@ public class Download {
             return false;
     }
 }
-
-

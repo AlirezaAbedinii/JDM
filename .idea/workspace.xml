@@ -2,8 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="8cbd3760-a3a1-4b4e-8047-8bb954913d75" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change beforePath="$PROJECT_DIR$/src/Download.java" afterPath="$PROJECT_DIR$/src/Download.java" />
+      <change beforePath="$PROJECT_DIR$/src/DownloadPanel.java" afterPath="$PROJECT_DIR$/src/DownloadPanel.java" />
+      <change beforePath="$PROJECT_DIR$/src/DownloadQueue.java" afterPath="$PROJECT_DIR$/src/DownloadQueue.java" />
       <change beforePath="$PROJECT_DIR$/src/EventHandler.java" afterPath="$PROJECT_DIR$/src/EventHandler.java" />
       <change beforePath="$PROJECT_DIR$/src/GUI.java" afterPath="$PROJECT_DIR$/src/GUI.java" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" afterPath="$PROJECT_DIR$/src/Main.java" />
@@ -24,30 +25,46 @@
       <file leaf-file-name="Main.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/Main.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="105">
-              <caret line="5" column="46" lean-forward="false" selection-start-line="5" selection-start-column="46" selection-end-line="5" selection-end-column="46" />
+            <state relative-caret-position="378">
+              <caret line="18" column="93" lean-forward="false" selection-start-line="18" selection-start-column="93" selection-end-line="18" selection-end-column="93" />
               <folding />
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="GUI.java" pinned="false" current-in-tab="false">
+      <file leaf-file-name="GUI.java" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/src/GUI.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="136">
-              <caret line="258" column="0" lean-forward="false" selection-start-line="258" selection-start-column="0" selection-end-line="258" selection-end-column="0" />
+            <state relative-caret-position="126">
+              <caret line="39" column="33" lean-forward="false" selection-start-line="39" selection-start-column="33" selection-end-line="39" selection-end-column="33" />
               <folding>
                 <element signature="imports" expanded="true" />
-                <element signature="method#GUI#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
                 <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
                 <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
                 <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-                <element signature="e#10501#10502#0" expanded="true" />
+                <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+                <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+                <element signature="class#10722:10886" expanded="false" />
+                <element signature="e#10818#10819#0" expanded="true" />
+                <element signature="e#10875#10876#0" expanded="true" />
+                <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
                 <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
                 <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+                <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
                 <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-                <element signature="e#15301#15302#0" expanded="true" />
-                <element signature="e#15359#15360#0" expanded="true" />
+                <element signature="e#16201#16202#0" expanded="true" />
+                <element signature="e#16259#16260#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -56,31 +73,31 @@
       <file leaf-file-name="Download.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/Download.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="404">
-              <caret line="170" column="25" lean-forward="false" selection-start-line="170" selection-start-column="25" selection-end-line="170" selection-end-column="25" />
+            <state relative-caret-position="2331">
+              <caret line="220" column="15" lean-forward="false" selection-start-line="220" selection-start-column="15" selection-end-line="220" selection-end-column="15" />
               <folding>
                 <element signature="imports" expanded="true" />
-                <element signature="e#1235#1236#0" expanded="true" />
-                <element signature="e#1262#1263#0" expanded="true" />
-                <element signature="e#1306#1307#0" expanded="true" />
-                <element signature="e#1340#1341#0" expanded="true" />
-                <element signature="e#1370#1371#0" expanded="true" />
-                <element signature="e#1397#1398#0" expanded="true" />
-                <element signature="e#1439#1440#0" expanded="true" />
-                <element signature="e#1478#1479#0" expanded="true" />
-                <element signature="e#1517#1518#0" expanded="true" />
-                <element signature="e#1553#1554#0" expanded="true" />
-                <element signature="e#1594#1595#0" expanded="true" />
-                <element signature="e#1632#1633#0" expanded="true" />
-                <element signature="e#1670#1671#0" expanded="true" />
-                <element signature="e#1704#1705#0" expanded="true" />
+                <element signature="method#Download#0;class#Download#0" expanded="false" />
+                <element signature="e#1729#1730#0" expanded="true" />
+                <element signature="e#1763#1764#0" expanded="true" />
+                <element signature="e#1843#1844#0" expanded="true" />
+                <element signature="e#1870#1871#0" expanded="true" />
+                <element signature="e#1974#1975#0" expanded="true" />
+                <element signature="e#2013#2014#0" expanded="true" />
+                <element signature="e#2103#2104#0" expanded="true" />
+                <element signature="e#2139#2140#0" expanded="true" />
+                <element signature="e#2242#2243#0" expanded="true" />
+                <element signature="e#2280#2281#0" expanded="true" />
+                <element signature="e#2377#2378#0" expanded="true" />
+                <element signature="e#2411#2412#0" expanded="true" />
                 <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-                <element signature="e#5093#5094#0" expanded="true" />
-                <element signature="e#5153#5154#0" expanded="true" />
-                <element signature="e#5265#5266#0" expanded="true" />
-                <element signature="e#5299#5300#0" expanded="true" />
-                <element signature="e#5340#5341#0" expanded="true" />
-                <element signature="e#5370#5371#0" expanded="true" />
+                <element signature="e#5857#5858#0" expanded="true" />
+                <element signature="e#5917#5918#0" expanded="true" />
+                <element signature="e#6095#6096#0" expanded="true" />
+                <element signature="e#6129#6130#0" expanded="true" />
+                <element signature="e#6228#6229#0" expanded="true" />
+                <element signature="e#6258#6259#0" expanded="true" />
+                <element signature="method#equals#0;class#Download#0" expanded="false" />
               </folding>
             </state>
           </provider>
@@ -89,35 +106,43 @@
       <file leaf-file-name="EventHandler.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="291">
-              <caret line="249" column="47" lean-forward="true" selection-start-line="249" selection-start-column="47" selection-end-line="249" selection-end-column="47" />
+            <state relative-caret-position="351">
+              <caret line="560" column="20" lean-forward="false" selection-start-line="560" selection-start-column="20" selection-end-line="560" selection-end-column="20" />
               <folding>
                 <element signature="imports" expanded="true" />
+                <element signature="e#426#441#0" expanded="true" />
+                <element signature="method#actionPerformed#0;class#EventHandler#0" expanded="false" />
+                <element signature="method#buttonPressed#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#7349#7350#0" expanded="true" />
-                <element signature="e#7409#7410#0" expanded="true" />
+                <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+                <element signature="e#7920#7921#0" expanded="true" />
+                <element signature="e#7980#7981#0" expanded="true" />
+                <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
+                <element signature="method#pause#0;class#EventHandler#0" expanded="false" />
+                <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#about#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#10751#10752#0" expanded="true" />
-                <element signature="e#10811#10812#0" expanded="true" />
+                <element signature="e#12753#12754#0" expanded="true" />
+                <element signature="e#12813#12814#0" expanded="true" />
                 <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
-                <element signature="class#13457:13823" expanded="false" />
-                <element signature="class#13995:14425" expanded="false" />
-                <element signature="class#14577:14976" expanded="false" />
-                <element signature="e#16524#16525#0" expanded="true" />
-                <element signature="e#16551#16552#0" expanded="true" />
+                <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
+                <element signature="e#18948#18949#0" expanded="true" />
+                <element signature="e#18975#18976#0" expanded="true" />
               </folding>
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="DownloadPanel.java" pinned="false" current-in-tab="true">
+      <file leaf-file-name="DownloadPanel.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="231">
-              <caret line="95" column="37" lean-forward="false" selection-start-line="92" selection-start-column="9" selection-end-line="95" selection-end-column="37" />
+            <state relative-caret-position="309">
+              <caret line="183" column="20" lean-forward="false" selection-start-line="183" selection-start-column="20" selection-end-line="183" selection-end-column="20" />
               <folding>
                 <element signature="imports" expanded="true" />
+                <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
+                <element signature="e#6740#6741#0" expanded="true" />
+                <element signature="e#6773#6774#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -126,21 +151,21 @@
       <file leaf-file-name="DownloadQueue.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/DownloadQueue.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="462">
-              <caret line="88" column="40" lean-forward="false" selection-start-line="88" selection-start-column="40" selection-end-line="88" selection-end-column="40" />
+            <state relative-caret-position="330">
+              <caret line="134" column="22" lean-forward="false" selection-start-line="134" selection-start-column="22" selection-end-line="134" selection-end-column="22" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="method#DownloadQueue#0;class#DownloadQueue#0" expanded="false" />
                 <element signature="method#enqueue#0;class#DownloadQueue#0" expanded="false" />
                 <element signature="method#createPanel#0;class#DownloadQueue#0" expanded="false" />
-                <element signature="class#1774:1925" expanded="false" />
-                <element signature="e#1870#1871#0" expanded="true" />
-                <element signature="e#1914#1915#0" expanded="true" />
+                <element signature="class#1987:2138" expanded="false" />
+                <element signature="e#2083#2084#0" expanded="true" />
+                <element signature="e#2127#2128#0" expanded="true" />
                 <element signature="method#dequeueDownload#0;class#DownloadQueue#0" expanded="false" />
-                <element signature="e#2731#2732#0" expanded="true" />
-                <element signature="e#2768#2769#0" expanded="true" />
-                <element signature="e#2811#2812#0" expanded="true" />
-                <element signature="e#2843#2844#0" expanded="true" />
+                <element signature="e#3043#3044#0" expanded="true" />
+                <element signature="e#3080#3081#0" expanded="true" />
+                <element signature="e#3178#3179#0" expanded="true" />
+                <element signature="e#3210#3211#0" expanded="true" />
                 <element signature="method#showQueue#0;class#DownloadQueue#0" expanded="false" />
               </folding>
             </state>
@@ -175,12 +200,12 @@
       <list>
         <option value="$PROJECT_DIR$/src/ButtonsEventHandler.java" />
         <option value="$PROJECT_DIR$/src/HideToSystemTray.java" />
-        <option value="$PROJECT_DIR$/src/EventHandler.java" />
-        <option value="$PROJECT_DIR$/src/GUI.java" />
         <option value="$PROJECT_DIR$/src/Main.java" />
-        <option value="$PROJECT_DIR$/src/Download.java" />
-        <option value="$PROJECT_DIR$/src/DownloadQueue.java" />
+        <option value="$PROJECT_DIR$/src/EventHandler.java" />
         <option value="$PROJECT_DIR$/src/DownloadPanel.java" />
+        <option value="$PROJECT_DIR$/src/DownloadQueue.java" />
+        <option value="$PROJECT_DIR$/src/Download.java" />
+        <option value="$PROJECT_DIR$/src/GUI.java" />
       </list>
     </option>
   </component>
@@ -190,7 +215,7 @@
     <detection-done>true</detection-done>
     <sorting>DEFINITION_ORDER</sorting>
   </component>
-  <component name="ProjectFrameBounds">
+  <component name="ProjectFrameBounds" extendedState="6">
     <option name="x" value="-8" />
     <option name="width" value="976" />
     <option name="height" value="1038" />
@@ -304,12 +329,12 @@
       <workItem from="1526215887197" duration="40629000" />
       <workItem from="1526405586830" duration="12143000" />
       <workItem from="1526478630060" duration="27000" />
-      <workItem from="1526543143282" duration="52006000" />
+      <workItem from="1526543143282" duration="56017000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="104805000" />
+    <option name="totallyTimeSpent" value="108816000" />
   </component>
   <component name="TodoView" selected-index="2">
     <todo-panel id="selected-file">
@@ -321,7 +346,7 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="-8" y="0" width="976" height="1038" extended-state="0" />
+    <frame x="-9" y="-9" width="1938" height="1048" extended-state="6" />
     <layout>
       <window_info id="Palette" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32930845" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
@@ -333,10 +358,10 @@
       <window_info id="Maven Projects" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3172338" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
       <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
-      <window_info id="Terminal" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.32852387" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.32491767" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
       <window_info id="Capture Tool" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
       <window_info id="Designer" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.28392485" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.14166667" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
       <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
@@ -408,27 +433,27 @@
           <caret line="22" column="48" lean-forward="false" selection-start-line="22" selection-start-column="48" selection-end-line="22" selection-end-column="48" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="e#1235#1236#0" expanded="true" />
-            <element signature="e#1262#1263#0" expanded="true" />
-            <element signature="e#1306#1307#0" expanded="true" />
-            <element signature="e#1340#1341#0" expanded="true" />
-            <element signature="e#1370#1371#0" expanded="true" />
-            <element signature="e#1397#1398#0" expanded="true" />
-            <element signature="e#1439#1440#0" expanded="true" />
-            <element signature="e#1478#1479#0" expanded="true" />
-            <element signature="e#1517#1518#0" expanded="true" />
-            <element signature="e#1553#1554#0" expanded="true" />
-            <element signature="e#1594#1595#0" expanded="true" />
-            <element signature="e#1632#1633#0" expanded="true" />
-            <element signature="e#1670#1671#0" expanded="true" />
-            <element signature="e#1704#1705#0" expanded="true" />
+            <element signature="method#Download#0;class#Download#0" expanded="false" />
+            <element signature="e#1729#1730#0" expanded="true" />
+            <element signature="e#1763#1764#0" expanded="true" />
+            <element signature="e#1843#1844#0" expanded="true" />
+            <element signature="e#1870#1871#0" expanded="true" />
+            <element signature="e#1974#1975#0" expanded="true" />
+            <element signature="e#2013#2014#0" expanded="true" />
+            <element signature="e#2103#2104#0" expanded="true" />
+            <element signature="e#2139#2140#0" expanded="true" />
+            <element signature="e#2242#2243#0" expanded="true" />
+            <element signature="e#2280#2281#0" expanded="true" />
+            <element signature="e#2377#2378#0" expanded="true" />
+            <element signature="e#2411#2412#0" expanded="true" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#5093#5094#0" expanded="true" />
-            <element signature="e#5153#5154#0" expanded="true" />
-            <element signature="e#5265#5266#0" expanded="true" />
-            <element signature="e#5299#5300#0" expanded="true" />
-            <element signature="e#5340#5341#0" expanded="true" />
-            <element signature="e#5370#5371#0" expanded="true" />
+            <element signature="e#5857#5858#0" expanded="true" />
+            <element signature="e#5917#5918#0" expanded="true" />
+            <element signature="e#6095#6096#0" expanded="true" />
+            <element signature="e#6129#6130#0" expanded="true" />
+            <element signature="e#6228#6229#0" expanded="true" />
+            <element signature="e#6258#6259#0" expanded="true" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -439,16 +464,32 @@
           <caret line="155" column="10" lean-forward="false" selection-start-line="155" selection-start-column="10" selection-end-line="155" selection-end-column="10" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
             <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="e#10501#10502#0" expanded="true" />
+            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="class#10722:10886" expanded="false" />
+            <element signature="e#10818#10819#0" expanded="true" />
+            <element signature="e#10875#10876#0" expanded="true" />
+            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#15301#15302#0" expanded="true" />
-            <element signature="e#15359#15360#0" expanded="true" />
+            <element signature="e#16201#16202#0" expanded="true" />
+            <element signature="e#16259#16260#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -467,27 +508,27 @@
           <caret line="22" column="48" lean-forward="false" selection-start-line="22" selection-start-column="48" selection-end-line="22" selection-end-column="48" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="e#1235#1236#0" expanded="true" />
-            <element signature="e#1262#1263#0" expanded="true" />
-            <element signature="e#1306#1307#0" expanded="true" />
-            <element signature="e#1340#1341#0" expanded="true" />
-            <element signature="e#1370#1371#0" expanded="true" />
-            <element signature="e#1397#1398#0" expanded="true" />
-            <element signature="e#1439#1440#0" expanded="true" />
-            <element signature="e#1478#1479#0" expanded="true" />
-            <element signature="e#1517#1518#0" expanded="true" />
-            <element signature="e#1553#1554#0" expanded="true" />
-            <element signature="e#1594#1595#0" expanded="true" />
-            <element signature="e#1632#1633#0" expanded="true" />
-            <element signature="e#1670#1671#0" expanded="true" />
-            <element signature="e#1704#1705#0" expanded="true" />
+            <element signature="method#Download#0;class#Download#0" expanded="false" />
+            <element signature="e#1729#1730#0" expanded="true" />
+            <element signature="e#1763#1764#0" expanded="true" />
+            <element signature="e#1843#1844#0" expanded="true" />
+            <element signature="e#1870#1871#0" expanded="true" />
+            <element signature="e#1974#1975#0" expanded="true" />
+            <element signature="e#2013#2014#0" expanded="true" />
+            <element signature="e#2103#2104#0" expanded="true" />
+            <element signature="e#2139#2140#0" expanded="true" />
+            <element signature="e#2242#2243#0" expanded="true" />
+            <element signature="e#2280#2281#0" expanded="true" />
+            <element signature="e#2377#2378#0" expanded="true" />
+            <element signature="e#2411#2412#0" expanded="true" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#5093#5094#0" expanded="true" />
-            <element signature="e#5153#5154#0" expanded="true" />
-            <element signature="e#5265#5266#0" expanded="true" />
-            <element signature="e#5299#5300#0" expanded="true" />
-            <element signature="e#5340#5341#0" expanded="true" />
-            <element signature="e#5370#5371#0" expanded="true" />
+            <element signature="e#5857#5858#0" expanded="true" />
+            <element signature="e#5917#5918#0" expanded="true" />
+            <element signature="e#6095#6096#0" expanded="true" />
+            <element signature="e#6129#6130#0" expanded="true" />
+            <element signature="e#6228#6229#0" expanded="true" />
+            <element signature="e#6258#6259#0" expanded="true" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -498,16 +539,32 @@
           <caret line="155" column="10" lean-forward="false" selection-start-line="155" selection-start-column="10" selection-end-line="155" selection-end-column="10" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
             <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="e#10501#10502#0" expanded="true" />
+            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="class#10722:10886" expanded="false" />
+            <element signature="e#10818#10819#0" expanded="true" />
+            <element signature="e#10875#10876#0" expanded="true" />
+            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#15301#15302#0" expanded="true" />
-            <element signature="e#15359#15360#0" expanded="true" />
+            <element signature="e#16201#16202#0" expanded="true" />
+            <element signature="e#16259#16260#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -526,16 +583,32 @@
           <caret line="24" column="38" lean-forward="false" selection-start-line="24" selection-start-column="38" selection-end-line="24" selection-end-column="38" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
             <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="e#10501#10502#0" expanded="true" />
+            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="class#10722:10886" expanded="false" />
+            <element signature="e#10818#10819#0" expanded="true" />
+            <element signature="e#10875#10876#0" expanded="true" />
+            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#15301#15302#0" expanded="true" />
-            <element signature="e#15359#15360#0" expanded="true" />
+            <element signature="e#16201#16202#0" expanded="true" />
+            <element signature="e#16259#16260#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -546,27 +619,27 @@
           <caret line="24" column="12" lean-forward="true" selection-start-line="24" selection-start-column="12" selection-end-line="24" selection-end-column="12" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="e#1235#1236#0" expanded="true" />
-            <element signature="e#1262#1263#0" expanded="true" />
-            <element signature="e#1306#1307#0" expanded="true" />
-            <element signature="e#1340#1341#0" expanded="true" />
-            <element signature="e#1370#1371#0" expanded="true" />
-            <element signature="e#1397#1398#0" expanded="true" />
-            <element signature="e#1439#1440#0" expanded="true" />
-            <element signature="e#1478#1479#0" expanded="true" />
-            <element signature="e#1517#1518#0" expanded="true" />
-            <element signature="e#1553#1554#0" expanded="true" />
-            <element signature="e#1594#1595#0" expanded="true" />
-            <element signature="e#1632#1633#0" expanded="true" />
-            <element signature="e#1670#1671#0" expanded="true" />
-            <element signature="e#1704#1705#0" expanded="true" />
+            <element signature="method#Download#0;class#Download#0" expanded="false" />
+            <element signature="e#1729#1730#0" expanded="true" />
+            <element signature="e#1763#1764#0" expanded="true" />
+            <element signature="e#1843#1844#0" expanded="true" />
+            <element signature="e#1870#1871#0" expanded="true" />
+            <element signature="e#1974#1975#0" expanded="true" />
+            <element signature="e#2013#2014#0" expanded="true" />
+            <element signature="e#2103#2104#0" expanded="true" />
+            <element signature="e#2139#2140#0" expanded="true" />
+            <element signature="e#2242#2243#0" expanded="true" />
+            <element signature="e#2280#2281#0" expanded="true" />
+            <element signature="e#2377#2378#0" expanded="true" />
+            <element signature="e#2411#2412#0" expanded="true" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#5093#5094#0" expanded="true" />
-            <element signature="e#5153#5154#0" expanded="true" />
-            <element signature="e#5265#5266#0" expanded="true" />
-            <element signature="e#5299#5300#0" expanded="true" />
-            <element signature="e#5340#5341#0" expanded="true" />
-            <element signature="e#5370#5371#0" expanded="true" />
+            <element signature="e#5857#5858#0" expanded="true" />
+            <element signature="e#5917#5918#0" expanded="true" />
+            <element signature="e#6095#6096#0" expanded="true" />
+            <element signature="e#6129#6130#0" expanded="true" />
+            <element signature="e#6228#6229#0" expanded="true" />
+            <element signature="e#6258#6259#0" expanded="true" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -600,45 +673,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/Main.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="105">
-          <caret line="5" column="46" lean-forward="false" selection-start-line="5" selection-start-column="46" selection-end-line="5" selection-end-column="46" />
-          <folding />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/Download.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="404">
-          <caret line="170" column="25" lean-forward="false" selection-start-line="170" selection-start-column="25" selection-end-line="170" selection-end-column="25" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="e#1235#1236#0" expanded="true" />
-            <element signature="e#1262#1263#0" expanded="true" />
-            <element signature="e#1306#1307#0" expanded="true" />
-            <element signature="e#1340#1341#0" expanded="true" />
-            <element signature="e#1370#1371#0" expanded="true" />
-            <element signature="e#1397#1398#0" expanded="true" />
-            <element signature="e#1439#1440#0" expanded="true" />
-            <element signature="e#1478#1479#0" expanded="true" />
-            <element signature="e#1517#1518#0" expanded="true" />
-            <element signature="e#1553#1554#0" expanded="true" />
-            <element signature="e#1594#1595#0" expanded="true" />
-            <element signature="e#1632#1633#0" expanded="true" />
-            <element signature="e#1670#1671#0" expanded="true" />
-            <element signature="e#1704#1705#0" expanded="true" />
-            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#5093#5094#0" expanded="true" />
-            <element signature="e#5153#5154#0" expanded="true" />
-            <element signature="e#5265#5266#0" expanded="true" />
-            <element signature="e#5299#5300#0" expanded="true" />
-            <element signature="e#5340#5341#0" expanded="true" />
-            <element signature="e#5370#5371#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/../queue/src/Queue.java">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="0">
@@ -647,77 +681,140 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/GUI.java">
+    <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="136">
-          <caret line="258" column="0" lean-forward="false" selection-start-line="258" selection-start-column="0" selection-end-line="258" selection-end-column="0" />
+        <state relative-caret-position="309">
+          <caret line="183" column="20" lean-forward="false" selection-start-line="183" selection-start-column="20" selection-end-line="183" selection-end-column="20" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
-            <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
-            <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="e#10501#10502#0" expanded="true" />
-            <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
-            <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
-            <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#15301#15302#0" expanded="true" />
-            <element signature="e#15359#15360#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="291">
-          <caret line="249" column="47" lean-forward="true" selection-start-line="249" selection-start-column="47" selection-end-line="249" selection-end-column="47" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#7349#7350#0" expanded="true" />
-            <element signature="e#7409#7410#0" expanded="true" />
-            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#10751#10752#0" expanded="true" />
-            <element signature="e#10811#10812#0" expanded="true" />
-            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
-            <element signature="class#13457:13823" expanded="false" />
-            <element signature="class#13995:14425" expanded="false" />
-            <element signature="class#14577:14976" expanded="false" />
-            <element signature="e#16524#16525#0" expanded="true" />
-            <element signature="e#16551#16552#0" expanded="true" />
+            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
+            <element signature="e#6740#6741#0" expanded="true" />
+            <element signature="e#6773#6774#0" expanded="true" />
           </folding>
         </state>
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/src/DownloadQueue.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="462">
-          <caret line="88" column="40" lean-forward="false" selection-start-line="88" selection-start-column="40" selection-end-line="88" selection-end-column="40" />
+        <state relative-caret-position="330">
+          <caret line="134" column="22" lean-forward="false" selection-start-line="134" selection-start-column="22" selection-end-line="134" selection-end-column="22" />
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="method#DownloadQueue#0;class#DownloadQueue#0" expanded="false" />
             <element signature="method#enqueue#0;class#DownloadQueue#0" expanded="false" />
             <element signature="method#createPanel#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="class#1774:1925" expanded="false" />
-            <element signature="e#1870#1871#0" expanded="true" />
-            <element signature="e#1914#1915#0" expanded="true" />
+            <element signature="class#1987:2138" expanded="false" />
+            <element signature="e#2083#2084#0" expanded="true" />
+            <element signature="e#2127#2128#0" expanded="true" />
             <element signature="method#dequeueDownload#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="e#2731#2732#0" expanded="true" />
-            <element signature="e#2768#2769#0" expanded="true" />
-            <element signature="e#2811#2812#0" expanded="true" />
-            <element signature="e#2843#2844#0" expanded="true" />
+            <element signature="e#3043#3044#0" expanded="true" />
+            <element signature="e#3080#3081#0" expanded="true" />
+            <element signature="e#3178#3179#0" expanded="true" />
+            <element signature="e#3210#3211#0" expanded="true" />
             <element signature="method#showQueue#0;class#DownloadQueue#0" expanded="false" />
           </folding>
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
+    <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="231">
-          <caret line="95" column="37" lean-forward="false" selection-start-line="92" selection-start-column="9" selection-end-line="95" selection-end-column="37" />
+        <state relative-caret-position="351">
+          <caret line="560" column="20" lean-forward="false" selection-start-line="560" selection-start-column="20" selection-end-line="560" selection-end-column="20" />
           <folding>
             <element signature="imports" expanded="true" />
+            <element signature="e#426#441#0" expanded="true" />
+            <element signature="method#actionPerformed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#buttonPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#7920#7921#0" expanded="true" />
+            <element signature="e#7980#7981#0" expanded="true" />
+            <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#pause#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#12753#12754#0" expanded="true" />
+            <element signature="e#12813#12814#0" expanded="true" />
+            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#18948#18949#0" expanded="true" />
+            <element signature="e#18975#18976#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Main.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="378">
+          <caret line="18" column="93" lean-forward="false" selection-start-line="18" selection-start-column="93" selection-end-line="18" selection-end-column="93" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Download.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="2331">
+          <caret line="220" column="15" lean-forward="false" selection-start-line="220" selection-start-column="15" selection-end-line="220" selection-end-column="15" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="method#Download#0;class#Download#0" expanded="false" />
+            <element signature="e#1729#1730#0" expanded="true" />
+            <element signature="e#1763#1764#0" expanded="true" />
+            <element signature="e#1843#1844#0" expanded="true" />
+            <element signature="e#1870#1871#0" expanded="true" />
+            <element signature="e#1974#1975#0" expanded="true" />
+            <element signature="e#2013#2014#0" expanded="true" />
+            <element signature="e#2103#2104#0" expanded="true" />
+            <element signature="e#2139#2140#0" expanded="true" />
+            <element signature="e#2242#2243#0" expanded="true" />
+            <element signature="e#2280#2281#0" expanded="true" />
+            <element signature="e#2377#2378#0" expanded="true" />
+            <element signature="e#2411#2412#0" expanded="true" />
+            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
+            <element signature="e#5857#5858#0" expanded="true" />
+            <element signature="e#5917#5918#0" expanded="true" />
+            <element signature="e#6095#6096#0" expanded="true" />
+            <element signature="e#6129#6130#0" expanded="true" />
+            <element signature="e#6228#6229#0" expanded="true" />
+            <element signature="e#6258#6259#0" expanded="true" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/GUI.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="126">
+          <caret line="39" column="33" lean-forward="false" selection-start-line="39" selection-start-column="33" selection-end-line="39" selection-end-column="33" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
+            <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="class#10722:10886" expanded="false" />
+            <element signature="e#10818#10819#0" expanded="true" />
+            <element signature="e#10875#10876#0" expanded="true" />
+            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
+            <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
+            <element signature="e#16201#16202#0" expanded="true" />
+            <element signature="e#16259#16260#0" expanded="true" />
           </folding>
         </state>
       </provider>
