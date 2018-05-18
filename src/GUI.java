@@ -1,16 +1,12 @@
-import com.sun.xml.internal.messaging.saaj.soap.JpegDataContentHandler;
-
-import javax.imageio.ImageIO;
 import javax.swing.*;
-import javax.swing.border.Border;
-import javax.swing.filechooser.FileNameExtensionFilter;
 import java.awt.*;
-import java.io.File;
-import java.io.IOException;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.awt.event.KeyEvent;
 import java.util.ArrayList;
 
 public class GUI {
-    private JFrame mainFrame;
+    private static JFrame mainFrame;
     private JPanel mainPanel;
     private static JPanel centerPanel;
     private JPanel westPanel;
@@ -24,10 +20,16 @@ public class GUI {
     private static ArrayList<Download> downloads;
     private static GridLayout downloadLayout;
     private static ArrayList<JButton> buttons;
-    public GUI() {
+    private static EventHandler listener;
+
+    public GUI() throws AWTException {
+        listener=new EventHandler();
         mainFrame=new JFrame("JDM");
         mainFrame.setSize(400,400);
         mainFrame.setLayout(new BorderLayout());
+        mainFrame.setDefaultCloseOperation(WindowConstants.HIDE_ON_CLOSE);
+        systemTray();
+
         menus=new ArrayList<JMenu>();
         menuItems=new ArrayList<JMenuItem>();
         createMenu();
@@ -56,19 +58,18 @@ public class GUI {
         outerDownloadPanels=new JPanel();
         outerDownloadPanels.setLayout(new BorderLayout());
         outerDownloadPanels.add(downloadPanels,BorderLayout.NORTH);
-        downloadLayout=new GridLayout(1,1,40,0);
+        downloadLayout=new GridLayout(3,1,40,0);
         downloadPanels.setLayout(downloadLayout);
         downloads=new ArrayList<Download>();
 
-//        Download dl1=new Download("File1.exe","2018,2,4",2000,2,289);
-//        Download dl2=new Download("File2.exe","2018,2,4",2000,2,865);
-        Download dl1=new Download("File1.exe","2018,2,4",2000,2,289);
-        Download dl2=new Download("File2.exe","2018,2,4",2000,2,865);
-        Download dl3=new Download("file3.txt","2012,1,21",1000,1,123);
+        Download dl1=new Download("File1.exe",2000,2,289,"ceit.com","Desktop");
+        Download dl2=new Download("File2.exe",2000,2,865,"ceit.com","Desktop");
+        Download dl3=new Download("file3.txt",1000,1,123,"google.com","Desktop");
         JScrollPane scrollPane=new JScrollPane(downloadPanels,ScrollPaneConstants.VERTICAL_SCROLLBAR_AS_NEEDED,ScrollPaneConstants.HORIZONTAL_SCROLLBAR_AS_NEEDED);
         centerPanel.add(outerDownloadPanels,BorderLayout.CENTER);
         outerDownloadPanels.add(scrollPane,BorderLayout.CENTER);
         mainFrame.setSize(900,700);
+        addActionListenerToButtons();
         showGui();
     }
 
@@ -80,27 +81,45 @@ public class GUI {
         menus.add(download);
         menus.add(help);
         //menu items
-        JMenuItem newDownload=new JMenuItem("New Download");
+        JMenuItem newDownload=new JMenuItem("New Download",KeyEvent.VK_N);
         menuItems.add(newDownload);
-        newDownload.setMnemonic('n');
-        JMenuItem pause=new JMenuItem("Pause");
+        newDownload.setMnemonic(KeyEvent.VK_N);
+        newDownload.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_N, ActionEvent.ALT_MASK));
+
+        JMenuItem pause=new JMenuItem("Pause",KeyEvent.VK_P);
         menuItems.add(pause);
-        pause.setMnemonic('p');
-        JMenuItem resume=new JMenuItem("Resume");
+        pause.setMnemonic(KeyEvent.VK_P);
+        pause.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_P, ActionEvent.ALT_MASK));
+
+        JMenuItem resume=new JMenuItem("Resume",KeyEvent.VK_R);
         menuItems.add(resume);
-        resume.setMnemonic('r');
-        JMenuItem cancel=new JMenuItem("Cancel");
+        resume.setMnemonic(KeyEvent.VK_R);
+        resume.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_R,ActionEvent.ALT_MASK));
+
+        JMenuItem cancel=new JMenuItem("Cancel",KeyEvent.VK_C);
         menuItems.add(cancel);
-        cancel.setMnemonic('c');
-        JMenuItem settings=new JMenuItem("Settings");
+        cancel.setMnemonic(KeyEvent.VK_C);
+        cancel.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_C,ActionEvent.ALT_MASK));
+
+        JMenuItem remove=new JMenuItem("Remove",KeyEvent.VK_M);
+        menuItems.add(remove);
+        remove.setMnemonic(KeyEvent.VK_M);
+        remove.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_M,ActionEvent.ALT_MASK));
+
+        JMenuItem settings=new JMenuItem("Settings",KeyEvent.VK_S);
         menuItems.add(settings);
-        settings.setMnemonic('s');
-        JMenuItem exit=new JMenuItem("Exit");
+        settings.setMnemonic(KeyEvent.VK_S);
+        settings.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_S,ActionEvent.ALT_MASK));
+
+        JMenuItem exit=new JMenuItem("Exit",KeyEvent.VK_E);
         menuItems.add(exit);
-        exit.setMnemonic('e');
-        JMenuItem about=new JMenuItem("About");
+        exit.setMnemonic(KeyEvent.VK_E);
+        exit.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_E,ActionEvent.ALT_MASK));
+
+        JMenuItem about=new JMenuItem("About",KeyEvent.VK_A);
         menuItems.add(about);
-        about.setMnemonic('a');
+        about.setMnemonic(KeyEvent.VK_A);
+        about.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_A,ActionEvent.ALT_MASK));
         help.add(about);
         download.add(newDownload);
         download.add(pause);
@@ -111,10 +130,10 @@ public class GUI {
         menuBar.add(download);
         menuBar.add(help);
 
+        for (JMenuItem item:menuItems){
+            item.addActionListener((ActionListener)listener);
+        }
         mainFrame.setJMenuBar(menuBar);
-
-
-
     }
 
     private void createToolbar(){
@@ -123,27 +142,33 @@ public class GUI {
 
         JButton newDownload=new JButton("|"/*"New Download"*/);
         newDownload.setIcon(setIConSize("src/newDownload.png"));
+        newDownload.setName("newDownload");
         newDownload.setToolTipText("add new download");
         toolbarButtons.add(newDownload);
         toolbar.add(newDownload);
         JButton pause=new JButton();
         pause.setIcon(setIConSize("src/pause.png"));
+        pause.setName("pause");
         pause.setToolTipText("to pause an active download");
         toolbarButtons.add(pause);
         JButton resume=new JButton();
         resume.setIcon(setIConSize("src/resume.png"));
+        resume.setName("resume");
         resume.setToolTipText("to resume a download");
         toolbarButtons.add(resume);
         JButton cancel=new JButton("|");
         cancel.setIcon(setIConSize("src/cancel.png"));
+        cancel.setName("cancel");
         cancel.setToolTipText("to cancel a download");
         toolbarButtons.add(cancel);
         JButton remove=new JButton();
         remove.setIcon(setIConSize("src/remove.png"));
+        remove.setName("remove");
         remove.setToolTipText("to remove a download");
         toolbarButtons.add(remove);
         JButton settings=new JButton();
         settings.setIcon(setIConSize("src/settings.png"));
+        settings.setName("settings");
         settings.setToolTipText("setting of the app");
         toolbarButtons.add(settings);
         for (JButton button:toolbarButtons){
@@ -151,13 +176,15 @@ public class GUI {
             toolbar.add(Box.createRigidArea(new Dimension(5,0)));
         }
         //toolbar.setBackground(new Color(207, 227, 196));
-        toolbar.setBackground(new Color(205, 236, 221));
+        //toolbar.setBackground(new Color(205, 236, 221));
+        toolbar.setBackground(new Color(178,220,244));
         toolbar.setBounds(20,20,50,50);
         centerPanel.add(toolbar,BorderLayout.NORTH);
         mainPanel.add(centerPanel,BorderLayout.CENTER);
         for (JButton button1 : toolbarButtons){
-            button1.setBackground(new Color(205, 236, 221));
-
+           // button1.setBackground(new Color(205, 236, 221));
+            button1.setBackground(new Color(178,220,244));
+            button1.addActionListener((ActionListener)listener);
             //button1.setContentAreaFilled(false);
             //button1.setFocusPainted(false);
             button1.setBorderPainted(false);
@@ -188,42 +215,50 @@ public class GUI {
         picLabel.setIcon(img);
         westPanel.add(picLabel);
         westPanel.add(buttonsPanel);
-        westPanel.setBackground(new Color(50, 54, 63));
-
+        //westPanel.setBackground(new Color(50, 54, 63));
+        westPanel.setBackground(new Color(10,10,10));
         JButton processing=new JButton("Processing");
+        processing.setName("processing");
         img=new ImageIcon("src/processing.png");
         processing.setIcon(img);
         buttonsPanel.add(processing);
-        processing.setForeground(new Color(239,239,239));
-        processing.setBackground(new Color(50, 54, 63));
+        processing.setForeground(new Color(255,255,255));
+      //  processing.setBackground(new Color(50, 54, 63));
+        processing.setBackground(new Color(10,10,10));
         processing.setBorderPainted(false);
         buttons.add(processing);
 
         JButton completed=new JButton("Completed");
+        completed.setName("completed");
         img=new ImageIcon("src/completed.png");
         completed.setIcon(img);
         buttonsPanel.add(completed);
-        completed.setForeground(new Color(239,239,239));
-        completed.setBackground(new Color(50, 54, 63));
+        completed.setForeground(new Color(255,255,255));
+        //completed.setBackground(new Color(50, 54, 63));
+        completed.setBackground(new Color(10,10,10));
         completed.setBorderPainted(false);
         completed.setSize(300,100);
         buttons.add(completed);
 
         JButton queue=new JButton("  queue       ");
+        queue.setName("queue");
         img=new ImageIcon("src/queue.png");
         queue.setIcon(img);
         buttonsPanel.add(queue);
         queue.setForeground(new Color(239,239,239));
-        queue.setBackground(new Color(50, 54, 63));
+        //queue.setBackground(new Color(50, 54, 63));
+        queue.setBackground(new Color(10,10,10));
         queue.setBorderPainted(false);
         queue.setSize(300,100);
         buttons.add(queue);
-        buttonsPanel.setBackground(new Color(50, 54, 63));
+        //buttonsPanel.setBackground(new Color(50, 54, 63));
+        buttonsPanel.setBackground(new Color(10,10,10));
+
     }
 
     public static void CreateDownloadPanel(Download input){
-        downloadLayout.setRows(downloads.size());
-        downloads.add(input);
+        downloadLayout.setRows(downloadLayout.getRows()+1);
+
         JPanel downloadPanel=new JPanel();
         downloadPanel.setLayout(new BorderLayout(35,5));
         JLabel downloadName=new JLabel(input.getName());
@@ -234,40 +269,62 @@ public class GUI {
         JButton info=new JButton();
         img=new ImageIcon("src/info.png");
         info.setToolTipText("information");
+        info.setBorderPainted(false);
+        info.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                input.dlFrame();
+
+            }
+        });
         info.setIcon(img);
         info.setBackground(new Color(238,238,238));
-        buttons.add(info);
+       // buttons.add(info);
         JPanel outerSouthPanel=new JPanel();
         outerSouthPanel.setLayout(new BorderLayout());
         JPanel southPanel=new JPanel();
         southPanel.setLayout(new GridLayout(1,4,10,10));
         JButton get=new JButton();
+        String name=downloads.indexOf(input)+"";
+        get.setName(name+"get");
         img=new ImageIcon("src/get.png");
         get.setIcon(img);
         get.setToolTipText("open");
         get.setBackground(new Color(238,238,238));
         southPanel.add(get);
-        buttons.add(get);
+        //buttons.add(get);
 
         JButton open=new JButton();
         img=new ImageIcon("src/open.png");
         open.setIcon(img);
         open.setToolTipText("open folder");
+        open.setName(name+"open");
         southPanel.add(open);
         open.setBackground(new Color(238,238,238));
-        buttons.add(open);
+//        open.addActionListener(new ActionListener() {
+//            @Override
+//            public void actionPerformed(ActionEvent e) {
+//                String FolderName=Download.getFileAdd();//Write your complete path here
+//                try {
+//                    Runtime.getRuntime().exec("rundll32 url.dll,FileProtocolHandler " + FolderName);
+//                } catch (IOException ex) {
+//                    ex.printStackTrace();
+//                }
+//            }
+//        });
+        //buttons.add(open);
 
         JButton cancel=new JButton();
         img=new ImageIcon("src/icons8-multiply-16.png");
         cancel.setIcon(img);
         southPanel.add(cancel);
+        cancel.setName(name+"cancel");
         cancel.setToolTipText("Cancel");
         cancel.setBackground(new Color(238,238,238));
-        buttons.add(cancel);
+        //buttons.add(cancel);
 
         JLabel speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
         southPanel.add(speed);
-
         JLabel downloadSize=new JLabel(input.getDownloadedAmount()+"mb/"+input.getSize()+"mb");
         outerSouthPanel.add(downloadSize,BorderLayout.EAST);
         downloadPanel.setBorder(BorderFactory.createEmptyBorder(0,0,30,0));
@@ -279,16 +336,12 @@ public class GUI {
         downloadPanel.add(input.getProgressBar(),BorderLayout.CENTER);
         downloadPanel.add(outerSouthPanel,BorderLayout.SOUTH);
         downloadPanels.add(downloadPanel);
+
+        GUI.getMainFrame().setVisible(false);
+        GUI.showGui();
     }
 
-//    private JScrollPane createScrollPane(){
-//        JScrollPane vertical;
-//        vertical = new JScrollPane();
-//        vertical.setVerticalScrollBarPolicy(JScrollPane.VERTICAL_SCROLLBAR_ALWAYS);
-//        return vertical;
-//    }
-
-    public JPanel getCenterPanel() {
+    public static JPanel getCenterPanel() {
         return centerPanel;
     }
 
@@ -296,9 +349,39 @@ public class GUI {
         return downloads;
     }
 
-    private void showGui(){
+    private static void showGui(){
         mainFrame.setVisible(true);
     }
 
+    public static JFrame getMainFrame() {
+        return mainFrame;
+    }
+
+    public static GridLayout getDownloadLayout() {
+        return downloadLayout;
+    }
+
+    private void addActionListenerToButtons(){
+        for (JButton button:buttons){
+            button.addActionListener(listener);
+        }
+    }
+
+    public static JPanel getDownloadPanels() {
+        return downloadPanels;
+    }
+
+    private void systemTray() throws AWTException {
+        SystemTray tray = SystemTray.getSystemTray();
+        TrayIcon trayIcon = new TrayIcon(new ImageIcon("src/tray.png").getImage());
+        tray.add(trayIcon);
+        trayIcon.setToolTip("JDM");
+        trayIcon.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                mainFrame.setVisible(true);
+            }
+        });
+    }
 }
 

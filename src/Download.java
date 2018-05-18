@@ -1,5 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 
 public class Download {
     private String name;
@@ -8,19 +10,25 @@ public class Download {
     private int downloadedAmount;
     private int downloadSpeed;
     private int downloadPercent;
+    private String link;
     private String dateOfStart;
-    public Download(String name,String dateOfStart, int size, int downloadSpeed,int value) {
+    private static String fileAdd="C:\\Users\\Alireza\\Desktop";
+
+    public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd) {
         this.name = name;
-        this.dateOfStart=dateOfStart;
+        dateOfStart="2018,4,2";
+        //this.dateOfStart=dateOfStart;
         this.size = size;
         this.downloadSpeed = downloadSpeed;
+        this.link=link;
+        this.fileAdd=fileAdd;
         downloadedAmount=value;
         downloadPercent=downloadedAmount/size;
         progressBar=new JProgressBar(0,size);
         progressBar.setVisible(true);
         progressBar.setValue(value);
         progressBar.setStringPainted(true);
-        progressBar.setForeground(new Color(0,200,0));
+        progressBar.setForeground(new Color(52,152,219));
         GUI.getDownloads().add(this);
         GUI.CreateDownloadPanel(this);
 
@@ -54,6 +62,104 @@ public class Download {
         return dateOfStart;
     }
 
+    public void dlFrame(){
+        JFrame newDlFrame=new JFrame("Download information");
+        newDlFrame.setVisible(true);
+        newDlFrame.setSize(500,400);
+
+        JPanel mainPanel=new JPanel();
+        JPanel outerMainPanel=new JPanel();
+        outerMainPanel.setLayout(new BorderLayout());
+        outerMainPanel.add(mainPanel,BorderLayout.CENTER);
+        mainPanel.setLayout(new GridLayout(7,1,5,5));
+        newDlFrame.add(outerMainPanel);
+
+        JPanel linkPanel=new JPanel();
+        linkPanel.setLayout(new BorderLayout());
+        JLabel  linkIcon=new JLabel("Download Link:");
+        ImageIcon img=new ImageIcon("src/link.png");
+        linkIcon.setIcon(img);
+        linkIcon.setOpaque(true);
+        linkPanel.add(linkIcon,BorderLayout.WEST);
+        JLabel downloadLink=new JLabel(link);
+        linkPanel.add(downloadLink,BorderLayout.CENTER);
+        mainPanel.add(linkPanel);
+
+        JPanel filePanel=new JPanel();
+        filePanel.setLayout(new BorderLayout());
+        JLabel  fileIcon=new JLabel("File Address:");
+        img=new ImageIcon("src/file.png");
+        fileIcon.setIcon(img);
+        fileIcon.setOpaque(true);
+        filePanel.add(fileIcon,BorderLayout.WEST);
+        JLabel downloadFile=new JLabel("Desktop");
+        filePanel.add(downloadFile,BorderLayout.CENTER);
+        mainPanel.add(filePanel);
+
+        JPanel namePanel=new JPanel();
+        namePanel.setLayout(new BorderLayout());
+        JLabel  nameIcon=new JLabel("Name:");
+        img=new ImageIcon("src/name.png");
+        nameIcon.setIcon(img);
+        nameIcon.setOpaque(true);
+        namePanel.add(nameIcon,BorderLayout.WEST);
+        JLabel downloadName=new JLabel(name);
+        namePanel.add(downloadName,BorderLayout.CENTER);
+        mainPanel.add(namePanel);
+
+        JPanel sizePanel=new JPanel();
+        sizePanel.setLayout(new BorderLayout());
+        JLabel  sizeIcon=new JLabel("Size:");
+        img=new ImageIcon("src/size.png");
+        sizeIcon.setIcon(img);
+        sizeIcon.setOpaque(true);
+        //fileIcon.setBackground(backGround);
+        sizePanel.add(sizeIcon,BorderLayout.WEST);
+        JLabel downloadSize=new JLabel(size+"mb");
+        sizePanel.add(downloadSize,BorderLayout.CENTER);
+        mainPanel.add(sizePanel);
+
+        JPanel speedPanel=new JPanel();
+        speedPanel.setLayout(new BorderLayout());
+        JLabel  speedIcon=new JLabel("Speed:");
+        img=new ImageIcon("src/speed.png");
+        speedIcon.setIcon(img);
+        speedIcon.setOpaque(true);
+        speedPanel.add(speedIcon,BorderLayout.WEST);
+        JLabel downloadSpeed=new JLabel((int) getDownloadSpeed()*1000+"kb/sec");
+        speedPanel.add(downloadSpeed,BorderLayout.CENTER);
+        mainPanel.add(speedPanel);
+
+        JPanel southPanel=new JPanel();
+        southPanel.setLayout(new BorderLayout());
+        JPanel buttonsPanel=new JPanel();
+        buttonsPanel.setLayout(new GridLayout(1,2,5,5));
+        outerMainPanel.add(southPanel,BorderLayout.SOUTH);
+        southPanel.add(buttonsPanel,BorderLayout.EAST);
+
+        JButton okNewDownload=new JButton("OK");
+        okNewDownload.setBackground(EventHandler.getBlue());
+        okNewDownload.setForeground(Color.WHITE);
+        buttonsPanel.add(okNewDownload);
+        okNewDownload.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                newDlFrame.setVisible(false);
+            }
+        });
+
+
+
+        newDlFrame.setVisible(true);
+    }
+
+    public static void setFileAdd(String fileAddd) {
+        fileAdd = fileAddd;
+    }
+
+    public static String getFileAdd() {
+        return fileAdd;
+    }
 }
 
 

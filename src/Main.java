@@ -1,8 +1,8 @@
-import java.io.DataOutput;
+import java.awt.*;
 
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws AWTException {
 
         GUI gui=new GUI();
 //        Download dl1=new Download("File1.exe","2018,2,4",2000,2,289);
