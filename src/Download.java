@@ -30,8 +30,8 @@ public class Download {
         progressBar.setStringPainted(true);
         progressBar.setForeground(new Color(52,152,219));
         GUI.getDownloads().add(this);
-        GUI.CreateDownloadPanel(this);
-
+        //GUI.CreateDownloadPanel(this);
+        DownloadPanel dlp=new DownloadPanel(this);
     }
 
     public String getName() {
@@ -159,6 +159,16 @@ public class Download {
 
     public static String getFileAdd() {
         return fileAdd;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        Download in= (Download) obj;
+        if(name.equals(in.getName()) && size==in.getSize()){
+            return true;
+        }
+        else
+            return false;
     }
 }
 

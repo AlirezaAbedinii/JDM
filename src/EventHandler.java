@@ -7,7 +7,7 @@ public class EventHandler implements ActionListener{
     private Color backGround=new Color(238,238,238);
     private static Color blue=new Color(56,161,244);
     private JDialog dialog=new JDialog();
-    private static String fileADD="Desktop";
+    private static String fileADD="C:\\Users\\Alireza\\Desktop";
 
 
     public EventHandler() {
@@ -155,7 +155,7 @@ public class EventHandler implements ActionListener{
         fileIcon.setOpaque(true);
         //fileIcon.setBackground(backGround);
         filePanel.add(fileIcon,BorderLayout.WEST);
-        JTextField downloadFile=new JTextField("Desktop");
+        JTextField downloadFile=new JTextField(fileADD);
         downloadFile.setBackground(Color.WHITE);
         downloadFile.setEditable(false);
         filePanel.add(downloadFile,BorderLayout.CENTER);
@@ -349,8 +349,8 @@ public class EventHandler implements ActionListener{
         img=new ImageIcon("src/fileSelect.png");
         fileSelect.setIcon(img);
         file.add(fileSelect,BorderLayout.WEST);
-        JTextField fileAdd=new JTextField("Desktop");
-        file.add(fileAdd,BorderLayout.CENTER);
+        JTextField fileAddd=new JTextField(fileADD);
+        file.add(fileAddd,BorderLayout.CENTER);
         JButton browse=new JButton("Browse");
         browse.setBackground(blue);
         browse.setForeground(Color.WHITE);
@@ -366,7 +366,7 @@ public class EventHandler implements ActionListener{
                     System.out.println("You chose to open this file: " +
                             chooser.getSelectedFile().getName());
                 }
-                fileAdd.setText(String.valueOf(chooser.getCurrentDirectory()));
+                fileAddd.setText(String.valueOf(chooser.getCurrentDirectory()));
 
             }
         });
@@ -440,15 +440,18 @@ public class EventHandler implements ActionListener{
             public void actionPerformed(ActionEvent e) {
                 try{
                     if (limitNumber.getText().equals("Unlimited")){
+                        Download.setFileAdd(fileAddd.getText());
+                        System.out.println(Download.getFileAdd());
+
                         JOptionPane.showMessageDialog(null,"Done");
                         mainFrame.setVisible(false);
                     }
                     else if( Integer.parseInt(limitNumber.getText())<1){
-                        System.out.println(limitNumber.getX());
                         JOptionPane.showMessageDialog(null,"Bad Input Try Again1");
                     }
                     else {
-                        Download.setFileAdd(fileAdd.getText());
+                        Download.setFileAdd(fileAddd.getText());
+                        System.out.println(Download.getFileAdd());
                         JOptionPane.showMessageDialog(null,"Done");
                         mainFrame.setVisible(false);
                     }
