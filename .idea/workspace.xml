@@ -3,28 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="8cbd3760-a3a1-4b4e-8047-8bb954913d75" name="Default" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadQueue.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadQueue.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$4.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$4.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$5.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$5.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$6.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$6.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$7.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$7.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Main.class" afterPath="" />
-      <change beforePath="$PROJECT_DIR$/src/Download.java" afterPath="$PROJECT_DIR$/src/Download.java" />
-      <change beforePath="$PROJECT_DIR$/src/DownloadQueue.java" afterPath="$PROJECT_DIR$/src/DownloadQueue.java" />
-      <change beforePath="$PROJECT_DIR$/src/EventHandler.java" afterPath="$PROJECT_DIR$/src/EventHandler.java" />
-      <change beforePath="$PROJECT_DIR$/src/GUI.java" afterPath="$PROJECT_DIR$/src/GUI.java" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" afterPath="$PROJECT_DIR$/src/Main.java" />
     </list>
     <ignored path="$PROJECT_DIR$/out/" />
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -394,12 +372,12 @@
       <workItem from="1526715427560" duration="1614000" />
       <workItem from="1526912153669" duration="104000" />
       <workItem from="1527323105401" duration="18371000" />
-      <workItem from="1527521749045" duration="9597000" />
+      <workItem from="1527521749045" duration="9922000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="138629000" />
+    <option name="totallyTimeSpent" value="138954000" />
   </component>
   <component name="TodoView" selected-index="2">
     <todo-panel id="selected-file">
@@ -423,10 +401,10 @@
       <window_info id="Maven Projects" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
       <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3172338" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
-      <window_info id="Terminal" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.32741398" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32741398" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
       <window_info id="Capture Tool" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
       <window_info id="Designer" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.28392485" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.28392485" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
       <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
