@@ -3,6 +3,10 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.awt.event.KeyEvent;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.ObjectInputStream;
 import java.util.ArrayList;
 
 /**
@@ -255,17 +259,39 @@ public class GUI {
         processing.setBorderPainted(false);
         buttons.add(processing);
 
-        JButton completed=new JButton("Completed");
-        completed.setName("completed");
-        img=new ImageIcon("src/completed.png");
-        completed.setIcon(img);
-        buttonsPanel.add(completed);
-        completed.setForeground(new Color(255,255,255));
+        JButton removed=new JButton("Removed");
+        removed.setName("removed");
+        img=new ImageIcon("src/removed.png");
+        removed.setIcon(img);
+        buttonsPanel.add(removed);
+        removed.setForeground(new Color(255,255,255));
         //completed.setBackground(new Color(50, 54, 63));
-        completed.setBackground(new Color(10,10,10));
-        completed.setBorderPainted(false);
-        completed.setSize(300,100);
-        buttons.add(completed);
+        removed.setBackground(new Color(10,10,10));
+        removed.setBorderPainted(false);
+        removed.setSize(300,100);
+       // buttons.add(completed);
+        removed.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                try (FileInputStream fi = new FileInputStream("removed.jdm")) {
+                    ObjectInputStream os = new ObjectInputStream(fi);
+                    try {
+                        RmvQueue removedDownloads= (RmvQueue) os.readObject();
+                        for (Download dl:removedDownloads.getRemoved()){
+                            RemovedDownloads.addToRemoved(dl);
+                            RemovedDownloads.createPanel(dl);
+                        }
+                        RemovedDownloads.showRemovedFrame();
+                    } catch (Exception ex) {
+                        System.out.println(ex);
+                    }
+
+                } catch (FileNotFoundException ex) {
+                } catch (IOException ex) {
+                    System.out.println(ex);
+                }
+            }
+        });
 
         JButton queue=new JButton("  queue       ");
         queue.setName("queue");
@@ -434,6 +460,7 @@ public class GUI {
     public static JPanel getDownloadPanels() {
         return downloadPanels;
     }
+
 
     /**
      * minimizing in system tray

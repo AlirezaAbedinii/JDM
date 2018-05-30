@@ -2,6 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.*;
 import java.util.ArrayList;
 import java.util.Iterator;
 
@@ -124,7 +125,9 @@ public class EventHandler implements ActionListener{
                 break;
             }
             case "Exit":{
-                System.exit(0);
+                exit();
+
+                //System.exit(0);
                 break;
             }
             case "Settings":{
@@ -333,6 +336,11 @@ public class EventHandler implements ActionListener{
             while (it.hasNext()){
                 dlp=(DownloadPanel)it.next();
                 if(dlp.getIsSelected().isSelected()){
+//                    RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
+                    RemovedDownloads.createPanel(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
+                    RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
+                    //System.out.println(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)).getName());
+                    //System.out.println(RemovedDownloads.getRemovedDownloads().size());
                     GUI.getDownloadPanels().remove(downloadPanelsArrayList.indexOf(dlp));
                     GUI.getDownloads().remove(downloadPanelsArrayList.indexOf(dlp));
                     it.remove();
@@ -341,9 +349,21 @@ public class EventHandler implements ActionListener{
             GUI.getDownloadPanels().validate();
             GUI.getDownloadPanels().repaint();
             JOptionPane.showMessageDialog(null,"Items Removed");
+
         }
         else {
             JOptionPane.showMessageDialog(null,"No item is selected");
+        }
+
+
+        try (FileOutputStream fs = new FileOutputStream("removed.jdm")) {
+            ObjectOutputStream os = new ObjectOutputStream(fs);
+            os.writeObject(new RmvQueue());
+           // System.out.println("removed");
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();
+        } catch (IOException e) {
+            e.printStackTrace();
         }
     }
 
@@ -428,7 +448,7 @@ public class EventHandler implements ActionListener{
         img=new ImageIcon("src/fileSelect.png");
         fileSelect.setIcon(img);
         file.add(fileSelect,BorderLayout.WEST);
-        JTextField fileAddd=new JTextField(fileADD);
+        JTextField fileAddd=new JTextField(Download.getFileAdd());
         file.add(fileAddd,BorderLayout.CENTER);
         JButton browse=new JButton("Browse");
         browse.setBackground(blue);
@@ -540,6 +560,28 @@ public class EventHandler implements ActionListener{
                 }
             }
         });
+    }
+
+    private void exit(){
+            try (FileOutputStream fs = new FileOutputStream("list.jdm")) {
+                ObjectOutputStream os = new ObjectOutputStream(fs);
+                os.writeObject(new DownloadList());
+            } catch (FileNotFoundException e) {
+                e.printStackTrace();
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+
+            try(FileOutputStream fs2=new FileOutputStream("queue.jdm")) {
+                ObjectOutputStream os2=new ObjectOutputStream(fs2);
+                os2.writeObject(new DlQueue());
+            } catch (FileNotFoundException e) {
+                e.printStackTrace();
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+
+        System.exit(0);
     }
 
     /**

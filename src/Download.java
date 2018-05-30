@@ -2,13 +2,14 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.Serializable;
 
 /**
  * Downloads Class
  * @author Alireza Abedini
  * @version 2018-05-18
  */
-public class Download {
+public class Download implements Serializable {
     /**
      * fields of Download
      */
@@ -49,6 +50,7 @@ public class Download {
         GUI.getDownloads().add(this);
         //GUI.CreateDownloadPanel(this);
         DownloadPanel dlp=new DownloadPanel(this);
+       // System.out.println("2");
     }
 
     /**
@@ -71,7 +73,7 @@ public class Download {
      * getter
      * @return size
      */
-    public float getSize() {
+    public int getSize() {
         return size;
     }
 
@@ -79,7 +81,7 @@ public class Download {
      * getter
      * @return downloadedAmount
      */
-    public float getDownloadedAmount() {
+    public int getDownloadedAmount() {
         return downloadedAmount;
     }
 
@@ -87,7 +89,7 @@ public class Download {
      * getter
      * @return speed
      */
-    public float getDownloadSpeed() {
+    public int getDownloadSpeed() {
         return downloadSpeed;
     }
 
@@ -95,7 +97,7 @@ public class Download {
      * getter
      * @return download percent
      */
-    public float getDownloadPercent() {
+    public int getDownloadPercent() {
         return downloadPercent;
     }
 
@@ -215,6 +217,10 @@ public class Download {
      */
     public static String getFileAdd() {
         return fileAdd;
+    }
+
+    public String getLink() {
+        return link;
     }
 
     /**

@@ -1,0 +1,114 @@
+import javax.swing.*;
+import java.awt.*;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+import java.io.Serializable;
+import java.util.ArrayList;
+
+public class RemovedDownloads implements Serializable {
+    private static ArrayList<Download> removedDownloads = new ArrayList<>();
+    private static JFrame removedFrame;
+    private static JPanel mainPanel;
+    private static JPanel downloadPanels;
+    private static GridLayout layout;
+    private JPanel southPanel;
+
+
+    public RemovedDownloads() {
+        //removedDownloads=new ArrayList<>();
+        removedFrame = new JFrame();
+        removedFrame.setSize(400, 200);
+
+        mainPanel = new JPanel();
+        mainPanel.setLayout(new BorderLayout());
+
+        layout = new GridLayout(3, 1, 0, 0);
+
+
+        downloadPanels = new JPanel();
+        downloadPanels.setLayout(layout);
+
+        southPanel = new JPanel();
+
+        removedFrame.setContentPane(mainPanel);
+
+        mainPanel.add(downloadPanels, BorderLayout.CENTER);
+
+        JScrollPane scrollPane=new JScrollPane(downloadPanels,ScrollPaneConstants.VERTICAL_SCROLLBAR_AS_NEEDED,ScrollPaneConstants.HORIZONTAL_SCROLLBAR_AS_NEEDED);
+        mainPanel.add(scrollPane);
+
+    }
+
+    public static ArrayList<Download> getRemovedDownloads() {
+        return removedDownloads;
+    }
+
+    public static void addToRemoved(Download rmv) {
+        if (!isAdded(rmv))
+            removedDownloads.add(rmv);
+    }
+
+    private static boolean isAdded(Download in){
+        boolean isAdded=false;
+        for (Download dl:removedDownloads){
+            if (in.equals(dl)){
+                isAdded=true;
+            }
+        }
+        return isAdded;
+    }
+
+    public static void createPanel(Download in) {
+//        if (isAdded(in)){
+//            return;
+//        }
+        layout.setRows(layout.getRows() + 1);
+
+        JPanel downloadPanel = new JPanel();
+        downloadPanel.setLayout(new BorderLayout());
+        downloadPanels.add(downloadPanel);
+
+        downloadPanel.add(in.getProgressBar(), BorderLayout.CENTER);
+
+        JLabel name = new JLabel(in.getName());
+        downloadPanel.add(name, BorderLayout.NORTH);
+
+        JButton info = new JButton();
+        ImageIcon img = new ImageIcon("src/info.png");
+        info.setIcon(img);
+        info.setToolTipText("information");
+        info.setBorderPainted(false);
+        info.setBackground(new Color(238, 238, 238));
+        downloadPanel.add(info, BorderLayout.EAST);
+        info.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                in.dlFrame();
+            }
+        });
+
+
+//          downloadPanels.validate();
+//          downloadPanels.repaint();
+
+
+        JButton dequeue = new JButton("Ok");
+        dequeue.setBackground(EventHandler.getBlue());
+        dequeue.setForeground(Color.WHITE);
+        mainPanel.add(dequeue, BorderLayout.SOUTH);
+        dequeue.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                removedFrame.setVisible(false);
+//                  downloadPanels.validate();
+//                  downloadPanels.repaint();
+            }
+        });
+    }
+
+    public static void showRemovedFrame() {
+        removedFrame.setVisible(true);
+    }
+
+
+}

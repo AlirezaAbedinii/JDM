@@ -1,21 +1,67 @@
 import java.awt.*;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import java.io.ObjectInputStream;
 
 /**
  * Main Class
+ *
  * @author Alireza Abedini
- * @version  2018-05-18
+ * @version 2018-05-18
  */
 public class Main {
-    /**
-     * main
-     * @param args nu used
-     * @throws AWTException exception
-     */
+
+    private static void createDownload(DownloadList dlList) {
+        for (Download dl1 : dlList.getDownloads()) {
+        Download newDl=new Download(dl1.getName(),dl1.getSize(),dl1.getDownloadSpeed(),dl1.getDownloadedAmount(),dl1.getLink(),Download.getFileAdd());
+        }
+    }
+
+    private static void createDownloadQueue(DlQueue dlQueue){
+        DownloadQueue dlQ = new DownloadQueue();
+
+        //System.out.println(DownloadQueue.getDownloadsQueue().size());
+        for (Download dl:dlQueue.getQueue()){
+            DownloadQueue.enqueue(dl);
+        }
+    }
+
     public static void main(String[] args) throws AWTException {
-        DownloadQueue dlQ=new DownloadQueue();
-        GUI gui=new GUI();
-        Download dl1=new Download("File1.exe",2000,2,289,"ceit.com",Download.getFileAdd());
-        Download dl2=new Download("File2.exe",2000,2,865,"ceit.com",Download.getFileAdd());
-        Download dl3=new Download("file3.txt",1000,1,123,"google.com",Download.getFileAdd());
+        DownloadQueue dlQueue=new DownloadQueue();
+        RemovedDownloads removedDls=new RemovedDownloads();
+        GUI gui = new GUI();
+        try (FileInputStream fi = new FileInputStream("list.jdm")) {
+            ObjectInputStream os = new ObjectInputStream(fi);
+            try {
+                DownloadList dlList = (DownloadList) os.readObject();
+                createDownload(dlList);
+                os.close();
+            } catch (Exception e) {
+                System.out.println(e);
+            }
+
+        } catch (FileNotFoundException e) {
+        } catch (IOException e) {
+            System.out.println(e);
+        }
+
+        try(FileInputStream fi=new FileInputStream("queue.jdm")) {
+            ObjectInputStream os=new ObjectInputStream(fi);
+            try {
+                DlQueue fileQueue= (DlQueue) os.readObject();
+                createDownloadQueue(fileQueue);
+
+            } catch (ClassNotFoundException e) {
+                e.printStackTrace();
+            }
+            os.close();
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+
     }
 }

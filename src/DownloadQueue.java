@@ -2,6 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.Serializable;
 import java.util.ArrayList;
 
 /**
@@ -9,11 +10,11 @@ import java.util.ArrayList;
  * @author Alireza Abedini
  * @version 2018-05-18
  */
-public class DownloadQueue {
+public class DownloadQueue implements Serializable{
     /**
      * fields of DownloadQueue
      */
-    private static ArrayList<Download> downloadsQueue;
+    private static ArrayList<Download> downloadsQueue=new ArrayList<>();
     private static JFrame queueFrame;
     private static JPanel mainPanel;
     private static JPanel downloadPanels;
@@ -24,7 +25,6 @@ public class DownloadQueue {
      * constructor
      */
     public DownloadQueue() {
-        this.downloadsQueue = new ArrayList<Download>();
 
         queueFrame=new JFrame();
         queueFrame.setSize(400,400);
@@ -104,7 +104,7 @@ public class DownloadQueue {
     /**
      * dequeueDownload
      */
-    public static void dequeueDownload(){
+    public  static void dequeueDownload(){
         try {
             downloadPanels.remove(0);
             downloadsQueue.remove(0);
