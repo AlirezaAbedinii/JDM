@@ -39,7 +39,7 @@ public class Download implements Serializable {
         this.size = size;
         this.downloadSpeed = downloadSpeed;
         this.link=link;
-        this.fileAdd=fileAdd;
+        this.fileAdd=EventHandler.getFileADD();
         downloadedAmount=value;
         downloadPercent=downloadedAmount/size;
         progressBar=new JProgressBar(0,size);
@@ -51,6 +51,27 @@ public class Download implements Serializable {
         //GUI.CreateDownloadPanel(this);
         DownloadPanel dlp=new DownloadPanel(this);
        // System.out.println("2");
+    }
+
+    public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd,boolean addToDownloads) {
+        this.name = name;
+        dateOfStart="2018,4,2";
+        //this.dateOfStart=dateOfStart;
+        this.size = size;
+        this.downloadSpeed = downloadSpeed;
+        this.link=link;
+        this.fileAdd=EventHandler.getFileADD();
+        downloadedAmount=value;
+        downloadPercent=downloadedAmount/size;
+        progressBar=new JProgressBar(0,size);
+        progressBar.setVisible(true);
+        progressBar.setValue(value);
+        progressBar.setStringPainted(true);
+        progressBar.setForeground(new Color(52,152,219));
+//        GUI.getDownloads().add(this);
+        //GUI.CreateDownloadPanel(this);
+        DownloadPanel dlp=new DownloadPanel(this,false);
+        // System.out.println("2");
     }
 
     /**
@@ -201,6 +222,17 @@ public class Download implements Serializable {
 
 
         newDlFrame.setVisible(true);
+    }
+
+    public boolean isMoreThanOne(){
+        int numberOfIn=0;
+        for (Download dl:GUI.getDownloads()){
+            if (this.equals(dl))
+                numberOfIn++;
+        }
+        if (numberOfIn>1)
+            return true;
+        return false;
     }
 
     /**

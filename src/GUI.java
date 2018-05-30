@@ -33,6 +33,7 @@ public class GUI {
     private static GridLayout downloadLayout;
     private static ArrayList<JButton> buttons;
     private static EventHandler listener;
+    private static JTextField searchString;
 
     /**
      * constructor
@@ -189,15 +190,33 @@ public class GUI {
         remove.setName("remove");
         remove.setToolTipText("to remove a download");
         toolbarButtons.add(remove);
-        JButton settings=new JButton();
+
+        JButton settings=new JButton("|");
         settings.setIcon(setIConSize("src/settings.png"));
         settings.setName("settings");
         settings.setToolTipText("setting of the app");
         toolbarButtons.add(settings);
+
+        JButton sort=new JButton();
+        sort.setIcon(setIConSize("src/sort.png"));
+        sort.setName("sort");
+        sort.setToolTipText("sort Downloads");
+        toolbarButtons.add(sort);
+
+        JButton search=new JButton();
+        search.setIcon(setIConSize("src/search.png"));
+        search.setToolTipText("searching");
+        search.setName("search");
+        toolbarButtons.add(search);
+
         for (JButton button:toolbarButtons){
             toolbar.add(button);
             toolbar.add(Box.createRigidArea(new Dimension(5,0)));
         }
+        searchString=new JTextField("search something");
+        searchString.setSize(20,20);
+        searchString.setBackground(new Color(238,238,238));
+        toolbar.add(searchString);
         //toolbar.setBackground(new Color(207, 227, 196));
         //toolbar.setBackground(new Color(205, 236, 221));
         toolbar.setBackground(new Color(178,220,244));
@@ -461,6 +480,9 @@ public class GUI {
         return downloadPanels;
     }
 
+    public static JTextField getSearchString() {
+        return searchString;
+    }
 
     /**
      * minimizing in system tray
