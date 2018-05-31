@@ -292,6 +292,7 @@ public class GUI {
         removed.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
+                RemovedDownloads.getDownloadPanels().removeAll();
                 try (FileInputStream fi = new FileInputStream("removed.jdm")) {
                     ObjectInputStream os = new ObjectInputStream(fi);
                     try {
@@ -480,6 +481,10 @@ public class GUI {
         return downloadPanels;
     }
 
+    /**
+     * getter for search string
+     * @return search
+     */
     public static JTextField getSearchString() {
         return searchString;
     }

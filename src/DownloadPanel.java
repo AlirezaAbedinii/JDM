@@ -179,6 +179,11 @@ public class DownloadPanel {
         GUI.showGui();
     }
 
+    /**
+     * second constructor without adding in arraylist
+     * @param input download
+     * @param flag
+     */
     public DownloadPanel(Download input,boolean flag){
 
         GUI.getDownloadLayout().setRows(GUI.getDownloadLayout().getRows()+1);
@@ -340,10 +345,18 @@ public class DownloadPanel {
         return isSelected;
     }
 
+    /**
+     * getter for download
+     * @return download
+     */
     public Download getDownload() {
         return download;
     }
 
+    /**
+     * toString
+     * @return
+     */
     @Override
     public String toString() {
         return "DownloadPanel{" +

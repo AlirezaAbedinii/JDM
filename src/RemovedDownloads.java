@@ -5,6 +5,11 @@ import java.awt.event.ActionListener;
 import java.io.Serializable;
 import java.util.ArrayList;
 
+/**
+ * removed Download Class
+ * @author Alireza Abedini
+ * @version 1.0
+ */
 public class RemovedDownloads implements Serializable {
     private static ArrayList<Download> removedDownloads = new ArrayList<>();
     private static JFrame removedFrame;
@@ -14,6 +19,9 @@ public class RemovedDownloads implements Serializable {
     private JPanel southPanel;
 
 
+    /**
+     * constructor
+     */
     public RemovedDownloads() {
         //removedDownloads=new ArrayList<>();
         removedFrame = new JFrame();
@@ -39,15 +47,28 @@ public class RemovedDownloads implements Serializable {
 
     }
 
+    /**
+     * getter for removed downloads
+     * @return download
+     */
     public static ArrayList<Download> getRemovedDownloads() {
         return removedDownloads;
     }
 
+    /**
+     * add
+     * @param rmv
+     */
     public static void addToRemoved(Download rmv) {
         if (!isAdded(rmv))
             removedDownloads.add(rmv);
     }
 
+    /**
+     * is added a download or not
+     * @param in
+     * @return
+     */
     private static boolean isAdded(Download in){
         boolean isAdded=false;
         for (Download dl:removedDownloads){
@@ -58,6 +79,10 @@ public class RemovedDownloads implements Serializable {
         return isAdded;
     }
 
+    /**
+     * create panel
+     * @param in dl
+     */
     public static void createPanel(Download in) {
 //        if (isAdded(in)){
 //            return;
@@ -106,6 +131,17 @@ public class RemovedDownloads implements Serializable {
         });
     }
 
+    /**
+     * getter for download panels
+     * @return
+     */
+    public static JPanel getDownloadPanels() {
+        return downloadPanels;
+    }
+
+    /**
+     * show the frame
+     */
     public static void showRemovedFrame() {
         removedFrame.setVisible(true);
     }

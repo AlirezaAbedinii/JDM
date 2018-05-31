@@ -11,13 +11,19 @@ import java.io.ObjectInputStream;
  * @version 2018-05-18
  */
 public class Main {
-
+    /**
+     * creates DownloadList
+     * @param dlList downloadList
+     */
     private static void createDownload(DownloadList dlList) {
         for (Download dl1 : dlList.getDownloads()) {
         Download newDl=new Download(dl1.getName(),dl1.getSize(),dl1.getDownloadSpeed(),dl1.getDownloadedAmount(),dl1.getLink(),Download.getFileAdd());
         }
     }
 
+    /**
+     * create download queue
+     **/
     private static void createDownloadQueue(DlQueue dlQueue){
         DownloadQueue dlQ = new DownloadQueue();
 
@@ -27,6 +33,11 @@ public class Main {
         }
     }
 
+    /**
+     * main method
+     * @param args not used
+     * @throws AWTException
+     */
     public static void main(String[] args) throws AWTException {
         DownloadQueue dlQueue=new DownloadQueue();
         RemovedDownloads removedDls=new RemovedDownloads();

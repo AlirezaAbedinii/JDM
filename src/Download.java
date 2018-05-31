@@ -3,6 +3,11 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.Serializable;
+import java.text.DateFormat;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import java.util.Comparator;
+import java.util.Date;
 
 /**
  * Downloads Class
@@ -48,11 +53,25 @@ public class Download implements Serializable {
         progressBar.setStringPainted(true);
         progressBar.setForeground(new Color(52,152,219));
         GUI.getDownloads().add(this);
+        Calendar cal=Calendar.getInstance();
+        cal.setTime(new Date());
+        DateFormat df=new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
+        this.dateOfStart=df.format(cal.getTime());
         //GUI.CreateDownloadPanel(this);
         DownloadPanel dlp=new DownloadPanel(this);
        // System.out.println("2");
     }
 
+    /**
+     * second constructor without adding in arraylist
+     * @param name
+     * @param size
+     * @param downloadSpeed
+     * @param value
+     * @param link
+     * @param fileAdd
+     * @param addToDownloads
+     */
     public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd,boolean addToDownloads) {
         this.name = name;
         dateOfStart="2018,4,2";
@@ -68,6 +87,10 @@ public class Download implements Serializable {
         progressBar.setValue(value);
         progressBar.setStringPainted(true);
         progressBar.setForeground(new Color(52,152,219));
+        Calendar cal=Calendar.getInstance();
+        cal.setTime(new Date());
+        DateFormat df=new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
+        this.dateOfStart=df.format(cal.getTime());
 //        GUI.getDownloads().add(this);
         //GUI.CreateDownloadPanel(this);
         DownloadPanel dlp=new DownloadPanel(this,false);
@@ -224,6 +247,10 @@ public class Download implements Serializable {
         newDlFrame.setVisible(true);
     }
 
+    /**
+     * checks if the dl is more than one
+     * @return
+     */
     public boolean isMoreThanOne(){
         int numberOfIn=0;
         for (Download dl:GUI.getDownloads()){
@@ -251,9 +278,43 @@ public class Download implements Serializable {
         return fileAdd;
     }
 
+    /**
+     * getter for link
+     * @return link
+     */
     public String getLink() {
         return link;
     }
+
+    /**
+     * Comparator for setting by name
+     */
+    public static Comparator<Download> byName=new Comparator<Download>() {
+        @Override
+        public int compare(Download o1, Download o2) {
+            return o1.getName().toLowerCase().compareTo(o2.getName().toLowerCase());
+        }
+    };
+
+    /**
+     * comparator for by date sorting
+     */
+    public static Comparator<Download> byDate=new Comparator<Download>() {
+        @Override
+        public int compare(Download o1, Download o2) {
+            return o1.getDateOfStart().toLowerCase().compareTo(o2.getDateOfStart().toLowerCase());
+        }
+    };
+
+    /**
+     * comparator for sorting by size
+     */
+    public static Comparator<Download> bySize=new Comparator<Download>() {
+        @Override
+        public int compare(Download o1, Download o2) {
+            return (int)o1.getSize()-(int)o2.getSize();
+        }
+    };
 
     /**
      * override equals

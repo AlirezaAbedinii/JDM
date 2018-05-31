@@ -2,8 +2,11 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.awt.event.MouseEvent;
+import java.awt.event.MouseListener;
 import java.io.*;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Iterator;
 
 /**
@@ -23,7 +26,11 @@ public class EventHandler implements ActionListener {
     private static String fileADD = "C:\\Users\\Alireza\\Desktop";
     private static String lookAndFeelString = UIManager.getSystemLookAndFeelClassName();
     private static int limit;
-
+    private static ArrayList<String> filteredStrings=new ArrayList<>();
+    private static GridLayout filterLayout=new GridLayout(3,1,3,3);
+    private static ArrayList<String> sortBy=new ArrayList<>();
+    private static ArrayList<Download> sorted=new ArrayList<>();
+    private static boolean isAscending=true;
     /**
      * constructor
      */
@@ -268,6 +275,19 @@ public class EventHandler implements ActionListener {
             @Override
             public void actionPerformed(ActionEvent e) {
                 try {
+                    try (FileInputStream fi = new FileInputStream("settings.jdm")) {
+                        ObjectInputStream os = new ObjectInputStream(fi);
+                        SettingsInfo sInfo = (SettingsInfo) os.readObject();
+                        filteredStrings = sInfo.getFiltered();
+                    }
+                    System.out.println(filteredStrings.size());
+                    for (String str:filteredStrings){
+                        System.out.println(str);
+                        if (downloadLink.getText().indexOf(str)==0){
+                            JOptionPane.showMessageDialog(null,"filtered link");
+                            return;
+                        }
+                    }
                     Download dl = new Download(downloadName.getText(), Integer.parseInt(downloadSize.getText()), Integer.parseInt(downloadSpeed.getText()), 0, downloadLink.getText(), downloadFile.getText());
                     newDlFrame.setVisible(false);
                 } catch (Exception ex) {
@@ -431,14 +451,18 @@ public class EventHandler implements ActionListener {
      * settings
      */
     private void settings() {
-
+        SettingsInfo sInfo=new SettingsInfo();
         try (FileInputStream fi = new FileInputStream("settings.jdm")) {
             ObjectInputStream os = new ObjectInputStream(fi);
-            SettingsInfo sInfo = (SettingsInfo) os.readObject();
+            sInfo = (SettingsInfo) os.readObject();
             if (sInfo != null) {
                 System.out.println("!null");
                 limit = sInfo.getLimit();
-                lookAndFeelString = getLookAndFeelString();
+                lookAndFeelString = sInfo.getLookAndFeel();
+                for (String str:sInfo.getFiltered()){
+                    filteredStrings.add(str);
+                }
+
                 UIManager.setLookAndFeel(lookAndFeelString);
                 fileADD = sInfo.getFileAddress();
             } else {
@@ -446,6 +470,7 @@ public class EventHandler implements ActionListener {
                 lookAndFeelString = "javax.swing.plaf.metal.MetalLookAndFeel";
                 fileADD = "C:\\Users\\Alireza\\Desktop";
             }
+            System.out.println("read:"+lookAndFeelString);
         } catch (IOException e) {
             e.printStackTrace();
         } catch (ClassNotFoundException e) {
@@ -457,6 +482,7 @@ public class EventHandler implements ActionListener {
         } catch (UnsupportedLookAndFeelException e) {
             e.printStackTrace();
         }
+
 
         JFrame mainFrame = new JFrame("Settings");
         mainFrame.setVisible(true);
@@ -520,8 +546,8 @@ public class EventHandler implements ActionListener {
         JPanel buttonsGroup = new JPanel();
         lookAndFeel.add(buttonsGroup, BorderLayout.SOUTH);
         buttonsGroup.setLayout(new GridLayout(1, 3, 5, 5));
-
-        JRadioButton system = new JRadioButton("System", true);
+        boolean isThisTheLookAndFeel = false;
+        JRadioButton system = new JRadioButton("System", isLookAndFeel("javax.swing.plaf.metal.MetalLookAndFeel"));
         system.setForeground(blue);
         buttonsGroup.add(system);
         system.addActionListener(new ActionListener() {
@@ -537,7 +563,7 @@ public class EventHandler implements ActionListener {
             }
         });
 
-        JRadioButton windows = new JRadioButton("Windows");
+        JRadioButton windows = new JRadioButton("Windows", isLookAndFeel(UIManager.getSystemLookAndFeelClassName()));
         windows.setForeground(blue);
         buttonsGroup.add(windows);
         windows.addActionListener(new ActionListener() {
@@ -552,10 +578,10 @@ public class EventHandler implements ActionListener {
             }
         });
 
-        JRadioButton mac = new JRadioButton("Mac");
-        mac.setForeground(blue);
-        buttonsGroup.add(mac);
-        mac.addActionListener(new ActionListener() {
+        JRadioButton motif = new JRadioButton("Motif", isLookAndFeel("com.sun.java.swing.plaf.motif.MotifLookAndFeel"));
+        motif.setForeground(blue);
+        buttonsGroup.add(motif);
+        motif.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
                 try {
@@ -563,7 +589,7 @@ public class EventHandler implements ActionListener {
                     UIManager.setLookAndFeel
                             ("com.sun.java.swing.plaf.motif.MotifLookAndFeel");
                 } catch (Exception ex) {
-                    System.out.println("Couldn't load Mac L&F" + e);
+                    System.out.println("Couldn't load Motif L&F" + e);
                 }
             }
         });
@@ -571,30 +597,56 @@ public class EventHandler implements ActionListener {
         ButtonGroup choices = new ButtonGroup();
         choices.add(system);
         choices.add(windows);
-        choices.add(mac);
+        choices.add(motif);
+
+        JPanel buttonsPanel=new JPanel();
+        mainPanel.add(buttonsPanel);
+
+        JButton filtering=new JButton("Filtering");
+        filtering.setBackground(blue);
+        filtering.setForeground(Color.white);
+        buttonsPanel.add(filtering);
+        filtering.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+
+                filter();
+            }
+        });
 
         JButton okNewDownload = new JButton("OK");
         okNewDownload.setBackground(EventHandler.getBlue());
         okNewDownload.setForeground(Color.WHITE);
-        mainPanel.add(okNewDownload);
+        buttonsPanel.add(okNewDownload);
+        //mainPanel.add(okNewDownload);
         okNewDownload.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
                 try {
-                    if (limitNumber.getText().equals("Unlimited")) {
-                        Download.setFileAdd(fileAddd.getText());
-                        System.out.println(Download.getFileAdd());
-                        limit = -1;
-                        JOptionPane.showMessageDialog(null, "Done");
-                        mainFrame.setVisible(false);
-                    } else if (Integer.parseInt(limitNumber.getText()) < 1) {
+                    if (Integer.parseInt(limitNumber.getText()) < 1) {
                         JOptionPane.showMessageDialog(null, "Bad Input Try Again1");
                     } else {
-                        Download.setFileAdd(fileAddd.getText());
-                        limit = Integer.parseInt(limitNumber.getText());
-                        System.out.println(Download.getFileAdd());
-                        JOptionPane.showMessageDialog(null, "Done");
-                        mainFrame.setVisible(false);
+                        if (limitNumber.getText().equals("Unlimited")) {
+                            Download.setFileAdd(fileAddd.getText());
+                            System.out.println(Download.getFileAdd());
+                            limit = -1;
+                            JOptionPane.showMessageDialog(null, "Done");
+                            mainFrame.setVisible(false);
+                        } else {
+                            Download.setFileAdd(fileAddd.getText());
+                            limit = Integer.parseInt(limitNumber.getText());
+                            System.out.println(Download.getFileAdd());
+                            JOptionPane.showMessageDialog(null, "Done");
+                            mainFrame.setVisible(false);
+                        }
+                        try (FileOutputStream fs = new FileOutputStream("settings.jdm")) {
+                            ObjectOutputStream os = new ObjectOutputStream(fs);
+                            os.writeObject(new SettingsInfo());
+                        } catch (IOException ex) {
+                            ex.printStackTrace();
+                        }
+
+
                     }
                 } catch (Exception ex) {
                     JOptionPane.showMessageDialog(null, "Bad Input Try Again2");
@@ -603,7 +655,9 @@ public class EventHandler implements ActionListener {
         });
     }
 
-
+    /**
+     * exit method
+     */
     private void exit() {
         try (FileOutputStream fs = new FileOutputStream("list.jdm")) {
             ObjectOutputStream os = new ObjectOutputStream(fs);
@@ -629,14 +683,114 @@ public class EventHandler implements ActionListener {
         } catch (IOException e) {
             e.printStackTrace();
         }
+        System.out.println("look and feel:"+lookAndFeelString);
 
         System.exit(0);
     }
 
+    /**
+     * sort method
+     */
     private void sort() {
-        //Todo:fill this
+        sorted.clear();
+        sorted.addAll(GUI.getDownloads());
+        JFrame mainFrame=new JFrame();
+        mainFrame.setSize(100,200);
+
+        JPanel mainPanel=new JPanel();
+        mainFrame.add(mainPanel);
+        mainPanel.setLayout(new GridLayout(5,1,3,3));
+
+        JCheckBox byName=new JCheckBox("by name");
+        mainPanel.add(byName);
+        byName.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                sortBy.add("byName");
+            }
+        });
+
+        JCheckBox byDate=new JCheckBox("by date");
+        mainPanel.add(byDate);
+        byDate.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                sortBy.add("byDate");
+            }
+        });
+
+        JCheckBox bySize=new JCheckBox("by size");
+        mainPanel.add(bySize);
+        bySize.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                sortBy.add("bySize");
+            }
+        });
+
+        JCheckBox isAscending=new JCheckBox("is ascending");
+        mainPanel.add(isAscending);
+        isAscending.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                EventHandler.isAscending=true;
+            }
+        });
+
+        JButton sortButton=new JButton("Sort");
+        mainPanel.add(sortButton);
+        sortButton.setBackground(blue);
+        sortButton.setForeground(Color.white);
+        sortButton.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                sortDownloads();
+            }
+
+        });
+
+
+
+
+        mainFrame.setVisible(true);
     }
 
+    /**
+     * sort downloads
+     */
+    private void sortDownloads(){
+        for (int i=sortBy.size()-1;i>=0;i--) {
+            if (sortBy.get(i).equals("byName")){
+                Collections.sort(sorted,Download.byName);
+                System.out.println("sorted");
+            }
+            else if (sortBy.get(i).equals("byDate"))
+                Collections.sort(sorted,Download.byDate);
+            else if (sortBy.get(i).equals("bySize"))
+                Collections.sort(sorted,Download.bySize);
+        }
+        GUI.getDownloadPanels().removeAll();
+
+        if (this.isAscending){
+            for(int i=0;i<sorted.size();i++){
+                System.out.println(i);
+                Download newDl = new Download(sorted.get(i).getName(),sorted.get(i).getSize(),sorted.get(i).getDownloadSpeed(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
+
+            }
+        }
+        else
+            for (int i=sorted.size()-1;i>=0;i--){
+                Download newDl = new Download(sorted.get(i).getName(),sorted.get(i).getSize(),sorted.get(i).getDownloadSpeed(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
+            }
+
+        GUI.getMainFrame().repaint();
+        GUI.getMainFrame().validate();
+    }
+
+    /**
+     * search method
+     * @param search search
+     */
     private void search(String search) {
         GUI.getDownloadPanels().removeAll();
         System.out.println("removedPanel");
@@ -662,6 +816,131 @@ public class EventHandler implements ActionListener {
     }
 
     /**
+     * filter method
+     */
+    private void filter(){
+        JFrame filterFrame=new JFrame();
+        filterFrame.setLayout(new BorderLayout());
+        filterFrame.setSize(300,400);
+
+        JPanel mainPanel=new JPanel();
+        mainPanel.setLayout(new BorderLayout());
+        filterFrame.add(mainPanel);
+
+        JPanel northPanel=new JPanel();
+        northPanel.setLayout(new BorderLayout());
+        mainPanel.add(northPanel,BorderLayout.NORTH);
+
+        JTextField filteredLink=new JTextField();
+        northPanel.add(filteredLink,BorderLayout.CENTER);
+
+        JPanel filteredPanels=new JPanel();
+        filteredPanels.setLayout(new GridLayout(15,1,3,3));
+        mainPanel.add(filteredPanels,BorderLayout.CENTER);
+
+        JButton filter=new JButton("Filter");
+        filter.setForeground(Color.white);
+        filter.setBackground(blue);
+        northPanel.add(filter,BorderLayout.EAST);
+        filter.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                filteredPanels.removeAll();
+
+                for (String str:filteredStrings){
+                    JTextField address2=new JTextField(str);
+                    address2.setEditable(false);
+                    filteredPanels.add(address2);
+                    address2.addMouseListener(new MouseListener() {
+                        @Override
+                        public void mouseClicked(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mousePressed(MouseEvent e) {
+                            if (e.getClickCount()==2){
+                                filteredPanels.remove(filteredStrings.indexOf(address2.getText()));
+                                filteredStrings.remove(address2.getText());
+                                filterFrame.repaint();
+                                filterFrame.validate();
+                            }
+                        }
+
+                        @Override
+                        public void mouseReleased(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mouseEntered(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mouseExited(MouseEvent e) {
+
+                        }
+                    });
+                }
+                if (filteredLink.getText()!=null) {
+                    filteredStrings.add(filteredLink.getText());
+                    filterLayout.setRows(filterLayout.getRows()+1);
+                    JTextField address=new JTextField(filteredLink.getText());
+                    address.setEditable(false);
+                    address.addMouseListener(new MouseListener() {
+                        @Override
+                        public void mouseClicked(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mousePressed(MouseEvent e) {
+                            if (e.getClickCount()==2){
+                                filteredPanels.remove(filteredStrings.indexOf(address.getText()));
+                                filteredStrings.remove(address.getText());
+                                filterFrame.repaint();
+                                filterFrame.validate();
+                            }
+                        }
+
+                        @Override
+                        public void mouseReleased(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mouseEntered(MouseEvent e) {
+
+                        }
+
+                        @Override
+                        public void mouseExited(MouseEvent e) {
+
+                        }
+                    });
+                    filteredPanels.add(address);
+                    System.out.println(filteredStrings.size());
+
+                    filterFrame.repaint();
+                    filterFrame.validate();
+                }
+                System.out.println();
+            }
+
+        });
+
+
+
+
+
+        filterFrame.setVisible(true);
+
+    }
+
+
+
+    /**
      * is Any download selected
      *
      * @return true or false
@@ -677,6 +956,17 @@ public class EventHandler implements ActionListener {
     }
 
     /**
+     * checks look and feel
+     * @param lookAndFeel lookAndFeel
+     * @return true false
+     */
+    private boolean isLookAndFeel(String lookAndFeel) {
+        if (lookAndFeelString.equals(lookAndFeel))
+            return true;
+        return false;
+    }
+
+    /**
      * the blue color
      *
      * @return color
@@ -685,15 +975,35 @@ public class EventHandler implements ActionListener {
         return blue;
     }
 
+    /**
+     * getter for look and feel
+     * @return look and feel
+     */
     public static String getLookAndFeelString() {
         return lookAndFeelString;
     }
 
+    /**
+     * getter for limit
+     * @return
+     */
     public static int getLimit() {
         return limit;
     }
 
+    /**
+     * getter for file addres
+     * @return
+     */
     public static String getFileADD() {
         return fileADD;
+    }
+
+    /**
+     * getter for filtered string
+     * @return filtered string
+     */
+    public static ArrayList<String> getFilteredStrings() {
+        return filteredStrings;
     }
 }
