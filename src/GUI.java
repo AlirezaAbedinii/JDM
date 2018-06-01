@@ -209,6 +209,12 @@ public class GUI {
         search.setName("search");
         toolbarButtons.add(search);
 
+        JButton export=new JButton();
+        export.setIcon(setIConSize("src/export.png"));
+        export.setToolTipText("Add files to a zip file");
+        export.setName("export");
+        toolbarButtons.add(export);
+
         for (JButton button:toolbarButtons){
             toolbar.add(button);
             toolbar.add(Box.createRigidArea(new Dimension(5,0)));
@@ -217,6 +223,7 @@ public class GUI {
         searchString.setSize(20,20);
         searchString.setBackground(new Color(238,238,238));
         toolbar.add(searchString);
+
         //toolbar.setBackground(new Color(207, 227, 196));
         //toolbar.setBackground(new Color(205, 236, 221));
         toolbar.setBackground(new Color(178,220,244));
