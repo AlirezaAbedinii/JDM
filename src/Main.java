@@ -16,8 +16,8 @@ public class Main {
      * @param dlList downloadList
      */
     private static void createDownload(DownloadList dlList) {
-        for (Download dl1 : dlList.getDownloads()) {
-        Download newDl=new Download(dl1.getName(),dl1.getSize(),dl1.getDownloadSpeed(),dl1.getDownloadedAmount(),dl1.getLink(),Download.getFileAdd());
+        for (DownloadsInfo dl1 : dlList.getDownloads()) {
+        Download newDl=new Download(dl1);
         }
     }
 

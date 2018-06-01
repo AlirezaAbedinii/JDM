@@ -2,12 +2,20 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
 import java.io.Serializable;
+import java.net.HttpURLConnection;
+import java.net.MalformedURLException;
+import java.net.URL;
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Comparator;
 import java.util.Date;
+
+import static java.lang.Thread.sleep;
 
 /**
  * Downloads Class
@@ -19,7 +27,7 @@ public class Download implements Serializable {
      * fields of Download
      */
     private String name;
-    private JProgressBar progressBar;
+    private static JProgressBar progressBar;
     private int size;
     private int downloadedAmount;
     private int downloadSpeed;
@@ -27,26 +35,38 @@ public class Download implements Serializable {
     private String link;
     private String dateOfStart;
     private static String fileAdd="C:\\Users\\Alireza\\Desktop";
+    private Thread downloadThread;
 
     /**
      * constructor
      * @param name name
-     * @param size size
-     * @param downloadSpeed speed
      * @param value value
      * @param link link
      * @param fileAdd address
      */
-    public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd) {
+    public Download(String name,int value,String link,String fileAdd) {
+
+        try {
+            URL url=new URL(link);
+            try {
+                HttpURLConnection connection= (HttpURLConnection) url.openConnection();
+                connection.setRequestMethod("GET");
+                this.size=Integer.parseInt(connection.getHeaderField("Content-length"));
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        } catch (MalformedURLException e) {
+            e.printStackTrace();
+        }
+
         this.name = name;
-        dateOfStart="2018,4,2";
         //this.dateOfStart=dateOfStart;
-        this.size = size;
-        this.downloadSpeed = downloadSpeed;
+        //this.size = size;
+        //this.downloadSpeed = downloadSpeed;
         this.link=link;
         this.fileAdd=EventHandler.getFileADD();
         downloadedAmount=value;
-        downloadPercent=downloadedAmount/size;
+       // downloadPercent=downloadedAmount/size;
         progressBar=new JProgressBar(0,size);
         progressBar.setVisible(true);
         progressBar.setValue(value);
@@ -58,6 +78,8 @@ public class Download implements Serializable {
         DateFormat df=new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
         this.dateOfStart=df.format(cal.getTime());
         //GUI.CreateDownloadPanel(this);
+//        startDownloading();
+
         DownloadPanel dlp=new DownloadPanel(this);
        // System.out.println("2");
     }
@@ -65,23 +87,34 @@ public class Download implements Serializable {
     /**
      * second constructor without adding in arraylist
      * @param name
-     * @param size
-     * @param downloadSpeed
+
      * @param value
      * @param link
      * @param fileAdd
      * @param addToDownloads
      */
-    public Download(String name, int size, int downloadSpeed,int value,String link,String fileAdd,boolean addToDownloads) {
+    public Download(String name,int value,String link,String fileAdd,boolean addToDownloads) {
+        try {
+            URL url=new URL(link);
+            try {
+                HttpURLConnection connection= (HttpURLConnection) url.openConnection();
+                connection.setRequestMethod("GET");
+                this.size=Integer.parseInt(connection.getHeaderField("Content-length"));
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        } catch (MalformedURLException e) {
+            e.printStackTrace();
+        }
+
         this.name = name;
-        dateOfStart="2018,4,2";
         //this.dateOfStart=dateOfStart;
-        this.size = size;
-        this.downloadSpeed = downloadSpeed;
+       // this.size = size;
+        //this.downloadSpeed = downloadSpeed;
         this.link=link;
         this.fileAdd=EventHandler.getFileADD();
         downloadedAmount=value;
-        downloadPercent=downloadedAmount/size;
+        //downloadPercent=downloadedAmount/size;
         progressBar=new JProgressBar(0,size);
         progressBar.setVisible(true);
         progressBar.setValue(value);
@@ -93,8 +126,17 @@ public class Download implements Serializable {
         this.dateOfStart=df.format(cal.getTime());
 //        GUI.getDownloads().add(this);
         //GUI.CreateDownloadPanel(this);
+//        startDownloading();
+
         DownloadPanel dlp=new DownloadPanel(this,false);
         // System.out.println("2");
+    }
+
+    public Download(DownloadsInfo dlI){
+        Download dl=new Download(dlI.getNameInfo(),dlI.getDownloadedAmountInfo(),dlI.getLink(),dlI.getFileAddInfo());
+        dl.downloadedAmount=dlI.getDownloadedAmountInfo();
+        dl.getProgressBar().setValue(dl.downloadedAmount);
+        System.out.println(dl.downloadedAmount);
     }
 
     /**
@@ -315,6 +357,96 @@ public class Download implements Serializable {
             return (int)o1.getSize()-(int)o2.getSize();
         }
     };
+
+
+
+    public void startDownloading(){
+        downloadThread = new Thread(){
+            public void run(){
+                URL url= null;
+                try {
+                    url = new URL(link);
+                } catch (MalformedURLException e) {
+                    e.printStackTrace();
+                }
+                try {
+                    downloadFromUrl(url);
+                } catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+        };
+        downloadThread.start();//start the thread
+    }
+
+    public void downloadFromUrl(URL url) throws IOException {
+        InputStream is = null;
+        FileOutputStream fos = null;
+
+        try {
+            HttpURLConnection urlConn;
+
+            urlConn = (HttpURLConnection) url.openConnection();//connect
+
+            urlConn.setConnectTimeout(100000);
+            is = urlConn.getInputStream();               //get connection inputstream
+            fos = new FileOutputStream(fileAdd+"\\"+name);   //open outputstream to local file
+
+            byte[] buffer = new byte[4096];              //declare 4KB buffer
+            int len;
+
+            //while we have availble data, continue downloading and storing to local file
+            while ((len = is.read(buffer)) > 0) {
+                fos.write(buffer, 0, len);
+                size=urlConn.getContentLength();
+                downloadedAmount=downloadedAmount+len;
+                sleep(40);
+//                System.out.println(downloadedAmount);
+
+                SwingUtilities.invokeLater(new Runnable() {
+                    @Override
+                    public void run() {
+
+                        size=urlConn.getContentLength();
+                        progressBar.setValue(downloadedAmount);
+                        System.out.println(downloadedAmount);
+                        getTheDownloadPanel().update();
+                        GUI.getMainFrame().repaint();
+                        GUI.getMainFrame().validate();
+
+                    }
+                });
+
+                //getTheDownloadPanel().setProgressBarValue(urlConn.getContentLength());
+            }
+        } catch (IOException e) {
+            e.printStackTrace();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        } finally {
+            try {
+                if (is != null) {
+                    is.close();
+                }
+            } catch (IOException e) {
+                e.printStackTrace();
+            } finally {
+                if (fos != null) {
+                    fos.close();
+                }
+            }
+        }
+    }
+
+    private DownloadPanel getTheDownloadPanel(){
+        for (DownloadPanel dlP:EventHandler.downloadPanelsArrayList){
+            if (dlP.getDownload().equals(this)){
+                return dlP;
+            }
+        }
+        return null;
+    }
+
 
     /**
      * override equals

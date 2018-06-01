@@ -30,6 +30,7 @@ public class GUI {
     private static JPanel downloadPanels;
     private static JPanel outerDownloadPanels;
     private static ArrayList<Download> downloads;
+    private static ArrayList<DownloadsInfo> downloadsInfos;
     private static GridLayout downloadLayout;
     private static ArrayList<JButton> buttons;
     private static EventHandler listener;
@@ -78,6 +79,7 @@ public class GUI {
         downloadLayout=new GridLayout(3,1,40,0);
         downloadPanels.setLayout(downloadLayout);
         downloads=new ArrayList<Download>();
+        downloadsInfos=new ArrayList<DownloadsInfo>();
 
 //        Download dl1=new Download("File1.exe",2000,2,289,"ceit.com","Desktop");
 //        Download dl2=new Download("File2.exe",2000,2,865,"ceit.com","Desktop");
@@ -494,6 +496,10 @@ public class GUI {
      */
     public static JTextField getSearchString() {
         return searchString;
+    }
+
+    public static ArrayList<DownloadsInfo> getDownloadsInfos() {
+        return downloadsInfos;
     }
 
     /**

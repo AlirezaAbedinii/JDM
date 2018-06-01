@@ -9,13 +9,6 @@
       <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$3.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$4.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$4.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/Download.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadList.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadList.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$5.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$5.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$6.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$6.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$7.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$7.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$8.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$8.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$10.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$10.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$11.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$11.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$12.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$12.class" />
@@ -33,20 +26,15 @@
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$9.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$9.class" />
       <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Main.class" afterPath="$PROJECT_DIR$/out/production/JDM/Main.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/SettingsInfo.class" afterPath="$PROJECT_DIR$/out/production/JDM/SettingsInfo.class" />
       <change beforePath="$PROJECT_DIR$/queue.jdm" afterPath="$PROJECT_DIR$/queue.jdm" />
       <change beforePath="$PROJECT_DIR$/removed.jdm" afterPath="$PROJECT_DIR$/removed.jdm" />
       <change beforePath="$PROJECT_DIR$/settings.jdm" afterPath="$PROJECT_DIR$/settings.jdm" />
+      <change beforePath="$PROJECT_DIR$/src/Download.java" afterPath="$PROJECT_DIR$/src/Download.java" />
+      <change beforePath="$PROJECT_DIR$/src/DownloadList.java" afterPath="$PROJECT_DIR$/src/DownloadList.java" />
+      <change beforePath="$PROJECT_DIR$/src/DownloadPanel.java" afterPath="$PROJECT_DIR$/src/DownloadPanel.java" />
       <change beforePath="$PROJECT_DIR$/src/EventHandler.java" afterPath="$PROJECT_DIR$/src/EventHandler.java" />
       <change beforePath="$PROJECT_DIR$/src/GUI.java" afterPath="$PROJECT_DIR$/src/GUI.java" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" afterPath="$PROJECT_DIR$/src/Main.java" />
     </list>
     <ignored path="$PROJECT_DIR$/out/" />
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -64,13 +52,10 @@
       <file leaf-file-name="Main.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/Main.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="441">
-              <caret line="38" column="26" lean-forward="false" selection-start-line="38" selection-start-column="26" selection-end-line="38" selection-end-column="26" />
+            <state relative-caret-position="126">
+              <caret line="10" column="15" lean-forward="false" selection-start-line="10" selection-start-column="15" selection-end-line="10" selection-end-column="15" />
               <folding>
-                <element signature="imports" expanded="true" />
-                <element signature="method#createDownload#0;class#Main#0" expanded="false" />
                 <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-                <element signature="method#main#0;class#Main#0" expanded="false" />
               </folding>
             </state>
           </provider>
@@ -79,12 +64,11 @@
       <file leaf-file-name="GUI.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/GUI.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="409">
-              <caret line="215" column="35" lean-forward="false" selection-start-line="215" selection-start-column="35" selection-end-line="215" selection-end-column="35" />
+            <state relative-caret-position="1813">
+              <caret line="500" column="64" lean-forward="false" selection-start-line="500" selection-start-column="64" selection-end-line="500" selection-end-column="64" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-                <element signature="method#GUI#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
                 <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -92,8 +76,8 @@
                 <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
                 <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-                <element signature="e#12840#12841#0" expanded="true" />
-                <element signature="e#12897#12898#0" expanded="true" />
+                <element signature="e#12955#12956#0" expanded="true" />
+                <element signature="e#13012#13013#0" expanded="true" />
                 <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
                 <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -105,12 +89,13 @@
                 <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
                 <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-                <element signature="e#17864#17865#0" expanded="true" />
-                <element signature="e#17899#17900#0" expanded="true" />
+                <element signature="e#17979#17980#0" expanded="true" />
+                <element signature="e#18014#18015#0" expanded="true" />
+                <element signature="e#18117#18118#0" expanded="true" />
                 <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
                 <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-                <element signature="e#18378#18379#0" expanded="true" />
-                <element signature="e#18436#18437#0" expanded="true" />
+                <element signature="e#18596#18597#0" expanded="true" />
+                <element signature="e#18654#18655#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -119,8 +104,8 @@
       <file leaf-file-name="EventHandler.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="427">
-              <caret line="662" column="21" lean-forward="false" selection-start-line="662" selection-start-column="21" selection-end-line="662" selection-end-column="21" />
+            <state relative-caret-position="199">
+              <caret line="431" column="55" lean-forward="false" selection-start-line="431" selection-start-column="53" selection-end-line="431" selection-end-column="55" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="docComment;method#actionPerformed#0;class#EventHandler#0" expanded="false" />
@@ -131,6 +116,7 @@
                 <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+                <element signature="class#9160:10419" expanded="false" />
                 <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
@@ -138,25 +124,24 @@
                 <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
-                <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
-                <element signature="method#about#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
+                <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#26617#26618#0" expanded="true" />
-                <element signature="e#26669#26670#0" expanded="true" />
-                <element signature="e#26901#26902#0" expanded="true" />
-                <element signature="e#26953#26954#0" expanded="true" />
-                <element signature="e#27185#27186#0" expanded="true" />
-                <element signature="e#27237#27238#0" expanded="true" />
-                <element signature="e#27489#27490#0" expanded="true" />
-                <element signature="e#27552#27553#0" expanded="true" />
-                <element signature="class#27780:27935" expanded="false" />
-                <element signature="e#27876#27877#0" expanded="true" />
-                <element signature="e#27923#27924#0" expanded="true" />
+                <element signature="e#26683#26684#0" expanded="true" />
+                <element signature="e#26735#26736#0" expanded="true" />
+                <element signature="e#26967#26968#0" expanded="true" />
+                <element signature="e#27019#27020#0" expanded="true" />
+                <element signature="e#27251#27252#0" expanded="true" />
+                <element signature="e#27303#27304#0" expanded="true" />
+                <element signature="e#27555#27556#0" expanded="true" />
+                <element signature="e#27618#27619#0" expanded="true" />
+                <element signature="class#27846:28001" expanded="false" />
+                <element signature="e#27942#27943#0" expanded="true" />
+                <element signature="e#27989#27990#0" expanded="true" />
                 <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
@@ -165,76 +150,101 @@
                 <element signature="method#export#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
-                <element signature="class#32650:33697" expanded="false" />
-                <element signature="class#34085:35130" expanded="false" />
+                <element signature="class#32515:33562" expanded="false" />
+                <element signature="class#33950:34995" expanded="false" />
                 <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
                 <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
                 <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#36192#36193#0" expanded="true" />
-                <element signature="e#36219#36220#0" expanded="true" />
+                <element signature="e#36057#36058#0" expanded="true" />
+                <element signature="e#36084#36085#0" expanded="true" />
                 <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#36354#36355#0" expanded="true" />
-                <element signature="e#36394#36395#0" expanded="true" />
+                <element signature="e#36219#36220#0" expanded="true" />
+                <element signature="e#36259#36260#0" expanded="true" />
                 <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#36492#36493#0" expanded="true" />
-                <element signature="e#36520#36521#0" expanded="true" />
+                <element signature="e#36357#36358#0" expanded="true" />
+                <element signature="e#36385#36386#0" expanded="true" />
                 <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#36629#36630#0" expanded="true" />
-                <element signature="e#36659#36660#0" expanded="true" />
+                <element signature="e#36494#36495#0" expanded="true" />
+                <element signature="e#36524#36525#0" expanded="true" />
                 <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
-                <element signature="e#36807#36808#0" expanded="true" />
-                <element signature="e#36845#36846#0" expanded="true" />
+                <element signature="e#36672#36673#0" expanded="true" />
+                <element signature="e#36710#36711#0" expanded="true" />
               </folding>
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Download.java" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Download.java" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/src/Download.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="385">
-              <caret line="308" column="4" lean-forward="false" selection-start-line="308" selection-start-column="4" selection-end-line="308" selection-end-column="4" />
+            <state relative-caret-position="409">
+              <caret line="411" column="28" lean-forward="false" selection-start-line="411" selection-start-column="28" selection-end-line="411" selection-end-column="48" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-                <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-                <element signature="method#Download#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-                <element signature="method#Download#1;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-                <element signature="e#3443#3444#0" expanded="true" />
-                <element signature="e#3477#3478#0" expanded="true" />
+                <element signature="e#4835#4836#0" expanded="true" />
+                <element signature="e#4869#4870#0" expanded="true" />
                 <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-                <element signature="e#3555#3556#0" expanded="true" />
-                <element signature="e#3582#3583#0" expanded="true" />
+                <element signature="e#4947#4948#0" expanded="true" />
+                <element signature="e#4974#4975#0" expanded="true" />
                 <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
                 <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-                <element signature="e#7563#7564#0" expanded="true" />
-                <element signature="e#7623#7624#0" expanded="true" />
+                <element signature="e#8955#8956#0" expanded="true" />
+                <element signature="e#9015#9016#0" expanded="true" />
                 <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
                 <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-                <element signature="e#8134#8135#0" expanded="true" />
-                <element signature="e#8168#8169#0" expanded="true" />
+                <element signature="e#9526#9527#0" expanded="true" />
+                <element signature="e#9560#9561#0" expanded="true" />
                 <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
                 <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
                 <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-                <element signature="class#8521:8719" expanded="false" />
+                <element signature="class#9913:10111" expanded="false" />
                 <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-                <element signature="class#8826:9038" expanded="false" />
+                <element signature="class#10218:10430" expanded="false" />
                 <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-                <element signature="class#9145:9314" expanded="false" />
-                <element signature="e#9241#9242#0" expanded="true" />
-                <element signature="e#9307#9308#0" expanded="true" />
+                <element signature="class#10537:10706" expanded="false" />
+                <element signature="e#10633#10634#0" expanded="true" />
+                <element signature="e#10699#10700#0" expanded="true" />
+                <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+                <element signature="e#10772#11210#0" expanded="true" />
+                <element signature="e#11209#11210#0" expanded="true" />
                 <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
                 <element signature="method#equals#0;class#Download#0" expanded="false" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="DownloadsInfo.java" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/DownloadsInfo.java">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="427">
+              <caret line="45" column="21" lean-forward="false" selection-start-line="45" selection-start-column="21" selection-end-line="45" selection-end-column="21" />
+              <folding>
+                <element signature="e#706#707#0" expanded="true" />
+                <element signature="e#737#738#0" expanded="true" />
+                <element signature="e#769#770#0" expanded="true" />
+                <element signature="e#800#801#0" expanded="true" />
+                <element signature="e#844#845#0" expanded="true" />
+                <element signature="e#887#888#0" expanded="true" />
+                <element signature="e#928#929#0" expanded="true" />
+                <element signature="e#968#969#0" expanded="true" />
+                <element signature="e#999#1000#0" expanded="true" />
+                <element signature="e#1026#1027#0" expanded="true" />
+                <element signature="e#1064#1065#0" expanded="true" />
+                <element signature="e#1098#1099#0" expanded="true" />
+                <element signature="e#1143#1144#0" expanded="true" />
+                <element signature="e#1177#1178#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -243,15 +253,17 @@
       <file leaf-file-name="DownloadList.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/DownloadList.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="315">
-              <caret line="21" column="4" lean-forward="false" selection-start-line="21" selection-start-column="4" selection-end-line="21" selection-end-column="4" />
+            <state relative-caret-position="399">
+              <caret line="26" column="24" lean-forward="false" selection-start-line="26" selection-start-column="24" selection-end-line="26" selection-end-column="24" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="docComment;field#downloads#0;class#DownloadList#0" expanded="false" />
                 <element signature="docComment;method#DownloadList#0;class#DownloadList#0" expanded="false" />
+                <element signature="e#323#324#0" expanded="true" />
+                <element signature="e#372#373#0" expanded="true" />
                 <element signature="docComment;method#getDownloads#0;class#DownloadList#0" expanded="false" />
-                <element signature="e#470#471#0" expanded="true" />
-                <element signature="e#502#503#0" expanded="true" />
+                <element signature="e#485#486#0" expanded="true" />
+                <element signature="e#517#518#0" expanded="true" />
               </folding>
             </state>
           </provider>
@@ -260,25 +272,24 @@
       <file leaf-file-name="DownloadPanel.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="449">
-              <caret line="355" column="4" lean-forward="false" selection-start-line="355" selection-start-column="4" selection-end-line="355" selection-end-column="4" />
+            <state relative-caret-position="420">
+              <caret line="32" column="23" lean-forward="false" selection-start-line="32" selection-start-column="23" selection-end-line="32" selection-end-column="23" />
               <folding>
                 <element signature="imports" expanded="true" />
-                <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-                <element signature="e#2430#2485#0" expanded="false" />
-                <element signature="class#4876:5297" expanded="false" />
-                <element signature="class#5348:6004" expanded="false" />
-                <element signature="class#6049:6505" expanded="false" />
-                <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
+                <element signature="e#2527#2582#0" expanded="false" />
+                <element signature="class#4961:5382" expanded="false" />
+                <element signature="class#5433:6089" expanded="false" />
+                <element signature="class#6134:6590" expanded="false" />
+                <element signature="method#actionPerformed#0;class#6134:6590" expanded="false" />
                 <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
                 <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-                <element signature="e#8489#8544#0" expanded="false" />
-                <element signature="class#10935:11356" expanded="false" />
-                <element signature="class#11407:12063" expanded="false" />
-                <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
+                <element signature="e#8574#8629#0" expanded="false" />
+                <element signature="class#11020:11441" expanded="false" />
+                <element signature="class#11492:12148" expanded="false" />
+                <element signature="method#actionPerformed#0;class#12193:12649" expanded="false" />
                 <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-                <element signature="e#12802#12803#0" expanded="true" />
-                <element signature="e#12835#12836#0" expanded="true" />
+                <element signature="e#12887#12888#0" expanded="true" />
+                <element signature="e#12920#12921#0" expanded="true" />
                 <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
                 <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
                 <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
@@ -340,7 +351,7 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="SettingsInfo.java" pinned="false" current-in-tab="true">
+      <file leaf-file-name="SettingsInfo.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/SettingsInfo.java">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="567">
@@ -380,6 +391,8 @@
       <find>RemovedFrame</find>
       <find>println</find>
       <find>downloadPanelsArray</find>
+      <find>urlConn</find>
+      <find>1024</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -399,14 +412,15 @@
         <option value="$PROJECT_DIR$/src/DownloadQueue.java" />
         <option value="$PROJECT_DIR$/src/DlQueue.java" />
         <option value="$PROJECT_DIR$/src/RmvQueue.java" />
-        <option value="$PROJECT_DIR$/src/Main.java" />
-        <option value="$PROJECT_DIR$/src/Download.java" />
-        <option value="$PROJECT_DIR$/src/DownloadList.java" />
-        <option value="$PROJECT_DIR$/src/DownloadPanel.java" />
         <option value="$PROJECT_DIR$/src/RemovedDownloads.java" />
         <option value="$PROJECT_DIR$/src/SettingsInfo.java" />
         <option value="$PROJECT_DIR$/src/GUI.java" />
+        <option value="$PROJECT_DIR$/src/DownloadList.java" />
+        <option value="$PROJECT_DIR$/src/DownloadsInfo.java" />
+        <option value="$PROJECT_DIR$/src/Main.java" />
         <option value="$PROJECT_DIR$/src/EventHandler.java" />
+        <option value="$PROJECT_DIR$/src/DownloadPanel.java" />
+        <option value="$PROJECT_DIR$/src/Download.java" />
       </list>
     </option>
   </component>
@@ -417,7 +431,7 @@
     <sorting>DEFINITION_ORDER</sorting>
   </component>
   <component name="ProjectFrameBounds" extendedState="6">
-    <option name="x" value="-8" />
+    <option name="x" value="952" />
     <option name="width" value="976" />
     <option name="height" value="1038" />
   </component>
@@ -536,12 +550,12 @@
       <workItem from="1526912153669" duration="104000" />
       <workItem from="1527323105401" duration="18371000" />
       <workItem from="1527521749045" duration="24505000" />
-      <workItem from="1527743134217" duration="18709000" />
+      <workItem from="1527743134217" duration="36289000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="172246000" />
+    <option name="totallyTimeSpent" value="189826000" />
   </component>
   <component name="TodoView" selected-index="2">
     <todo-panel id="selected-file">
@@ -554,6 +568,7 @@
   </component>
   <component name="ToolWindowManager">
     <frame x="-9" y="-9" width="1938" height="1048" extended-state="6" />
+    <editor active="true" />
     <layout>
       <window_info id="Palette" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32930845" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
@@ -564,8 +579,8 @@
       <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
       <window_info id="Maven Projects" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
-      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.233809" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
-      <window_info id="Terminal" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.3172338" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.233809" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3172338" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
       <window_info id="Capture Tool" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
       <window_info id="Designer" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
       <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.14166667" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
@@ -626,107 +641,12 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/src/DownloadList.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="105">
-          <caret line="8" column="5" lean-forward="true" selection-start-line="8" selection-start-column="5" selection-end-line="8" selection-end-column="5" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;field#downloads#0;class#DownloadList#0" expanded="false" />
-            <element signature="docComment;method#DownloadList#0;class#DownloadList#0" expanded="false" />
-            <element signature="docComment;method#getDownloads#0;class#DownloadList#0" expanded="false" />
-            <element signature="e#470#471#0" expanded="true" />
-            <element signature="e#502#503#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="3507">
-          <caret line="171" column="19" lean-forward="false" selection-start-line="171" selection-start-column="19" selection-end-line="171" selection-end-column="19" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#2430#2485#0" expanded="false" />
-            <element signature="class#4876:5297" expanded="false" />
-            <element signature="class#5348:6004" expanded="false" />
-            <element signature="class#6049:6505" expanded="false" />
-            <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
-            <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#8489#8544#0" expanded="false" />
-            <element signature="class#10935:11356" expanded="false" />
-            <element signature="class#11407:12063" expanded="false" />
-            <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
-            <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#12802#12803#0" expanded="true" />
-            <element signature="e#12835#12836#0" expanded="true" />
-            <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/DownloadQueue.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="441">
-          <caret line="27" column="0" lean-forward="false" selection-start-line="27" selection-start-column="0" selection-end-line="27" selection-end-column="0" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;field#downloadsQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#DownloadQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="method#DownloadQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#enqueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="method#enqueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#createPanel#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="method#createPanel#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#dequeueDownload#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="method#dequeueDownload#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#getDownloadsQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#getMainPanel#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="docComment;method#showQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="method#showQueue#0;class#DownloadQueue#0" expanded="false" />
-            <element signature="e#3302#3350#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/RemovedDownloads.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="504">
-          <caret line="30" column="0" lean-forward="true" selection-start-line="30" selection-start-column="0" selection-end-line="30" selection-end-column="0" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#RemovedDownloads#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="method#RemovedDownloads#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#getRemovedDownloads#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#addToRemoved#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="method#addToRemoved#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#isAdded#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="method#isAdded#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#createPanel#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="method#createPanel#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="e#2968#2969#0" expanded="true" />
-            <element signature="e#3012#3013#0" expanded="true" />
-            <element signature="docComment;method#getDownloadPanels#0;class#RemovedDownloads#0" expanded="false" />
-            <element signature="docComment;method#showRemovedFrame#0;class#RemovedDownloads#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/src/Main.java">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="378">
           <caret line="18" column="93" lean-forward="false" selection-start-line="18" selection-start-column="93" selection-end-line="18" selection-end-column="93" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -738,7 +658,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -746,8 +665,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -759,12 +678,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -776,40 +696,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -830,6 +750,7 @@
             <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
             <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="class#9160:10419" expanded="false" />
             <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
@@ -837,25 +758,24 @@
             <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#26617#26618#0" expanded="true" />
-            <element signature="e#26669#26670#0" expanded="true" />
-            <element signature="e#26901#26902#0" expanded="true" />
-            <element signature="e#26953#26954#0" expanded="true" />
-            <element signature="e#27185#27186#0" expanded="true" />
-            <element signature="e#27237#27238#0" expanded="true" />
-            <element signature="e#27489#27490#0" expanded="true" />
-            <element signature="e#27552#27553#0" expanded="true" />
-            <element signature="class#27780:27935" expanded="false" />
-            <element signature="e#27876#27877#0" expanded="true" />
-            <element signature="e#27923#27924#0" expanded="true" />
+            <element signature="e#26683#26684#0" expanded="true" />
+            <element signature="e#26735#26736#0" expanded="true" />
+            <element signature="e#26967#26968#0" expanded="true" />
+            <element signature="e#27019#27020#0" expanded="true" />
+            <element signature="e#27251#27252#0" expanded="true" />
+            <element signature="e#27303#27304#0" expanded="true" />
+            <element signature="e#27555#27556#0" expanded="true" />
+            <element signature="e#27618#27619#0" expanded="true" />
+            <element signature="class#27846:28001" expanded="false" />
+            <element signature="e#27942#27943#0" expanded="true" />
+            <element signature="e#27989#27990#0" expanded="true" />
             <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
@@ -864,27 +784,27 @@
             <element signature="method#export#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
             <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
-            <element signature="class#32650:33697" expanded="false" />
-            <element signature="class#34085:35130" expanded="false" />
+            <element signature="class#32515:33562" expanded="false" />
+            <element signature="class#33950:34995" expanded="false" />
             <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36192#36193#0" expanded="true" />
-            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36057#36058#0" expanded="true" />
+            <element signature="e#36084#36085#0" expanded="true" />
             <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36354#36355#0" expanded="true" />
-            <element signature="e#36394#36395#0" expanded="true" />
+            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36259#36260#0" expanded="true" />
             <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36492#36493#0" expanded="true" />
-            <element signature="e#36520#36521#0" expanded="true" />
+            <element signature="e#36357#36358#0" expanded="true" />
+            <element signature="e#36385#36386#0" expanded="true" />
             <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36629#36630#0" expanded="true" />
-            <element signature="e#36659#36660#0" expanded="true" />
+            <element signature="e#36494#36495#0" expanded="true" />
+            <element signature="e#36524#36525#0" expanded="true" />
             <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36807#36808#0" expanded="true" />
-            <element signature="e#36845#36846#0" expanded="true" />
+            <element signature="e#36672#36673#0" expanded="true" />
+            <element signature="e#36710#36711#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -895,21 +815,20 @@
           <caret line="183" column="20" lean-forward="false" selection-start-line="183" selection-start-column="20" selection-end-line="183" selection-end-column="20" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#2430#2485#0" expanded="false" />
-            <element signature="class#4876:5297" expanded="false" />
-            <element signature="class#5348:6004" expanded="false" />
-            <element signature="class#6049:6505" expanded="false" />
-            <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
+            <element signature="e#2527#2582#0" expanded="false" />
+            <element signature="class#4961:5382" expanded="false" />
+            <element signature="class#5433:6089" expanded="false" />
+            <element signature="class#6134:6590" expanded="false" />
+            <element signature="method#actionPerformed#0;class#6134:6590" expanded="false" />
             <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
             <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#8489#8544#0" expanded="false" />
-            <element signature="class#10935:11356" expanded="false" />
-            <element signature="class#11407:12063" expanded="false" />
-            <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
+            <element signature="e#8574#8629#0" expanded="false" />
+            <element signature="class#11020:11441" expanded="false" />
+            <element signature="class#11492:12148" expanded="false" />
+            <element signature="method#actionPerformed#0;class#12193:12649" expanded="false" />
             <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#12802#12803#0" expanded="true" />
-            <element signature="e#12835#12836#0" expanded="true" />
+            <element signature="e#12887#12888#0" expanded="true" />
+            <element signature="e#12920#12921#0" expanded="true" />
             <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
             <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
             <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
@@ -947,10 +866,7 @@
         <state relative-caret-position="378">
           <caret line="18" column="93" lean-forward="false" selection-start-line="18" selection-start-column="93" selection-end-line="18" selection-end-column="93" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -962,7 +878,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -970,8 +885,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -983,12 +898,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1000,40 +916,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -1054,6 +970,7 @@
             <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
             <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="class#9160:10419" expanded="false" />
             <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
@@ -1061,25 +978,24 @@
             <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#26617#26618#0" expanded="true" />
-            <element signature="e#26669#26670#0" expanded="true" />
-            <element signature="e#26901#26902#0" expanded="true" />
-            <element signature="e#26953#26954#0" expanded="true" />
-            <element signature="e#27185#27186#0" expanded="true" />
-            <element signature="e#27237#27238#0" expanded="true" />
-            <element signature="e#27489#27490#0" expanded="true" />
-            <element signature="e#27552#27553#0" expanded="true" />
-            <element signature="class#27780:27935" expanded="false" />
-            <element signature="e#27876#27877#0" expanded="true" />
-            <element signature="e#27923#27924#0" expanded="true" />
+            <element signature="e#26683#26684#0" expanded="true" />
+            <element signature="e#26735#26736#0" expanded="true" />
+            <element signature="e#26967#26968#0" expanded="true" />
+            <element signature="e#27019#27020#0" expanded="true" />
+            <element signature="e#27251#27252#0" expanded="true" />
+            <element signature="e#27303#27304#0" expanded="true" />
+            <element signature="e#27555#27556#0" expanded="true" />
+            <element signature="e#27618#27619#0" expanded="true" />
+            <element signature="class#27846:28001" expanded="false" />
+            <element signature="e#27942#27943#0" expanded="true" />
+            <element signature="e#27989#27990#0" expanded="true" />
             <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
@@ -1088,27 +1004,27 @@
             <element signature="method#export#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
             <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
-            <element signature="class#32650:33697" expanded="false" />
-            <element signature="class#34085:35130" expanded="false" />
+            <element signature="class#32515:33562" expanded="false" />
+            <element signature="class#33950:34995" expanded="false" />
             <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36192#36193#0" expanded="true" />
-            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36057#36058#0" expanded="true" />
+            <element signature="e#36084#36085#0" expanded="true" />
             <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36354#36355#0" expanded="true" />
-            <element signature="e#36394#36395#0" expanded="true" />
+            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36259#36260#0" expanded="true" />
             <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36492#36493#0" expanded="true" />
-            <element signature="e#36520#36521#0" expanded="true" />
+            <element signature="e#36357#36358#0" expanded="true" />
+            <element signature="e#36385#36386#0" expanded="true" />
             <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36629#36630#0" expanded="true" />
-            <element signature="e#36659#36660#0" expanded="true" />
+            <element signature="e#36494#36495#0" expanded="true" />
+            <element signature="e#36524#36525#0" expanded="true" />
             <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36807#36808#0" expanded="true" />
-            <element signature="e#36845#36846#0" expanded="true" />
+            <element signature="e#36672#36673#0" expanded="true" />
+            <element signature="e#36710#36711#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1119,21 +1035,20 @@
           <caret line="183" column="20" lean-forward="false" selection-start-line="183" selection-start-column="20" selection-end-line="183" selection-end-column="20" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#2430#2485#0" expanded="false" />
-            <element signature="class#4876:5297" expanded="false" />
-            <element signature="class#5348:6004" expanded="false" />
-            <element signature="class#6049:6505" expanded="false" />
-            <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
+            <element signature="e#2527#2582#0" expanded="false" />
+            <element signature="class#4961:5382" expanded="false" />
+            <element signature="class#5433:6089" expanded="false" />
+            <element signature="class#6134:6590" expanded="false" />
+            <element signature="method#actionPerformed#0;class#6134:6590" expanded="false" />
             <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
             <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#8489#8544#0" expanded="false" />
-            <element signature="class#10935:11356" expanded="false" />
-            <element signature="class#11407:12063" expanded="false" />
-            <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
+            <element signature="e#8574#8629#0" expanded="false" />
+            <element signature="class#11020:11441" expanded="false" />
+            <element signature="class#11492:12148" expanded="false" />
+            <element signature="method#actionPerformed#0;class#12193:12649" expanded="false" />
             <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#12802#12803#0" expanded="true" />
-            <element signature="e#12835#12836#0" expanded="true" />
+            <element signature="e#12887#12888#0" expanded="true" />
+            <element signature="e#12920#12921#0" expanded="true" />
             <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
             <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
             <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
@@ -1171,10 +1086,7 @@
         <state relative-caret-position="378">
           <caret line="18" column="93" lean-forward="false" selection-start-line="18" selection-start-column="93" selection-end-line="18" selection-end-column="93" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -1186,7 +1098,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -1194,8 +1105,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -1207,12 +1118,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1224,40 +1136,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -1278,6 +1190,7 @@
             <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
             <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="class#9160:10419" expanded="false" />
             <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
@@ -1285,25 +1198,24 @@
             <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#26617#26618#0" expanded="true" />
-            <element signature="e#26669#26670#0" expanded="true" />
-            <element signature="e#26901#26902#0" expanded="true" />
-            <element signature="e#26953#26954#0" expanded="true" />
-            <element signature="e#27185#27186#0" expanded="true" />
-            <element signature="e#27237#27238#0" expanded="true" />
-            <element signature="e#27489#27490#0" expanded="true" />
-            <element signature="e#27552#27553#0" expanded="true" />
-            <element signature="class#27780:27935" expanded="false" />
-            <element signature="e#27876#27877#0" expanded="true" />
-            <element signature="e#27923#27924#0" expanded="true" />
+            <element signature="e#26683#26684#0" expanded="true" />
+            <element signature="e#26735#26736#0" expanded="true" />
+            <element signature="e#26967#26968#0" expanded="true" />
+            <element signature="e#27019#27020#0" expanded="true" />
+            <element signature="e#27251#27252#0" expanded="true" />
+            <element signature="e#27303#27304#0" expanded="true" />
+            <element signature="e#27555#27556#0" expanded="true" />
+            <element signature="e#27618#27619#0" expanded="true" />
+            <element signature="class#27846:28001" expanded="false" />
+            <element signature="e#27942#27943#0" expanded="true" />
+            <element signature="e#27989#27990#0" expanded="true" />
             <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
@@ -1312,27 +1224,27 @@
             <element signature="method#export#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
             <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
-            <element signature="class#32650:33697" expanded="false" />
-            <element signature="class#34085:35130" expanded="false" />
+            <element signature="class#32515:33562" expanded="false" />
+            <element signature="class#33950:34995" expanded="false" />
             <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
             <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36192#36193#0" expanded="true" />
-            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36057#36058#0" expanded="true" />
+            <element signature="e#36084#36085#0" expanded="true" />
             <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36354#36355#0" expanded="true" />
-            <element signature="e#36394#36395#0" expanded="true" />
+            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36259#36260#0" expanded="true" />
             <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36492#36493#0" expanded="true" />
-            <element signature="e#36520#36521#0" expanded="true" />
+            <element signature="e#36357#36358#0" expanded="true" />
+            <element signature="e#36385#36386#0" expanded="true" />
             <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36629#36630#0" expanded="true" />
-            <element signature="e#36659#36660#0" expanded="true" />
+            <element signature="e#36494#36495#0" expanded="true" />
+            <element signature="e#36524#36525#0" expanded="true" />
             <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36807#36808#0" expanded="true" />
-            <element signature="e#36845#36846#0" expanded="true" />
+            <element signature="e#36672#36673#0" expanded="true" />
+            <element signature="e#36710#36711#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1343,21 +1255,20 @@
           <caret line="183" column="20" lean-forward="false" selection-start-line="183" selection-start-column="20" selection-end-line="183" selection-end-column="20" />
           <folding>
             <element signature="imports" expanded="true" />
-            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#2430#2485#0" expanded="false" />
-            <element signature="class#4876:5297" expanded="false" />
-            <element signature="class#5348:6004" expanded="false" />
-            <element signature="class#6049:6505" expanded="false" />
-            <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
+            <element signature="e#2527#2582#0" expanded="false" />
+            <element signature="class#4961:5382" expanded="false" />
+            <element signature="class#5433:6089" expanded="false" />
+            <element signature="class#6134:6590" expanded="false" />
+            <element signature="method#actionPerformed#0;class#6134:6590" expanded="false" />
             <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
             <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#8489#8544#0" expanded="false" />
-            <element signature="class#10935:11356" expanded="false" />
-            <element signature="class#11407:12063" expanded="false" />
-            <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
+            <element signature="e#8574#8629#0" expanded="false" />
+            <element signature="class#11020:11441" expanded="false" />
+            <element signature="class#11492:12148" expanded="false" />
+            <element signature="method#actionPerformed#0;class#12193:12649" expanded="false" />
             <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#12802#12803#0" expanded="true" />
-            <element signature="e#12835#12836#0" expanded="true" />
+            <element signature="e#12887#12888#0" expanded="true" />
+            <element signature="e#12920#12921#0" expanded="true" />
             <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
             <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
             <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
@@ -1395,10 +1306,7 @@
         <state relative-caret-position="189">
           <caret line="9" column="70" lean-forward="false" selection-start-line="9" selection-start-column="70" selection-end-line="9" selection-end-column="70" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -1410,40 +1318,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -1457,7 +1365,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -1465,8 +1372,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -1478,12 +1385,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1493,10 +1401,7 @@
         <state relative-caret-position="189">
           <caret line="9" column="70" lean-forward="false" selection-start-line="9" selection-start-column="70" selection-end-line="9" selection-end-column="70" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -1508,40 +1413,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -1555,7 +1460,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -1563,8 +1467,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -1576,12 +1480,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1591,10 +1496,7 @@
         <state relative-caret-position="84">
           <caret line="4" column="0" lean-forward="false" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
           <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
           </folding>
         </state>
       </provider>
@@ -1606,7 +1508,6 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
@@ -1614,8 +1515,8 @@
             <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
             <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
@@ -1627,12 +1528,13 @@
             <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
             <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
             <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
             <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
           </folding>
         </state>
       </provider>
@@ -1644,40 +1546,40 @@
           <folding>
             <element signature="imports" expanded="true" />
             <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
             <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
             <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
             <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
             <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
             <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
             <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
             <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
             <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
             <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
             <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
             <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
             <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
@@ -1755,109 +1657,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/Main.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="441">
-          <caret line="38" column="26" lean-forward="false" selection-start-line="38" selection-start-column="26" selection-end-line="38" selection-end-column="26" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#createDownload#0;class#Main#0" expanded="false" />
-            <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
-            <element signature="method#main#0;class#Main#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/Download.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="385">
-          <caret line="308" column="4" lean-forward="false" selection-start-line="308" selection-start-column="4" selection-end-line="308" selection-end-column="4" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#0;class#Download#0" expanded="false" />
-            <element signature="method#Download#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="e#3443#3444#0" expanded="true" />
-            <element signature="e#3477#3478#0" expanded="true" />
-            <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="e#3555#3556#0" expanded="true" />
-            <element signature="e#3582#3583#0" expanded="true" />
-            <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="e#7563#7564#0" expanded="true" />
-            <element signature="e#7623#7624#0" expanded="true" />
-            <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
-            <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="e#8134#8135#0" expanded="true" />
-            <element signature="e#8168#8169#0" expanded="true" />
-            <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
-            <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#8521:8719" expanded="false" />
-            <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#8826:9038" expanded="false" />
-            <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="class#9145:9314" expanded="false" />
-            <element signature="e#9241#9242#0" expanded="true" />
-            <element signature="e#9307#9308#0" expanded="true" />
-            <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
-            <element signature="method#equals#0;class#Download#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/DownloadList.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="315">
-          <caret line="21" column="4" lean-forward="false" selection-start-line="21" selection-start-column="4" selection-end-line="21" selection-end-column="4" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;field#downloads#0;class#DownloadList#0" expanded="false" />
-            <element signature="docComment;method#DownloadList#0;class#DownloadList#0" expanded="false" />
-            <element signature="docComment;method#getDownloads#0;class#DownloadList#0" expanded="false" />
-            <element signature="e#470#471#0" expanded="true" />
-            <element signature="e#502#503#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="449">
-          <caret line="355" column="4" lean-forward="false" selection-start-line="355" selection-start-column="4" selection-end-line="355" selection-end-column="4" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="method#DownloadPanel#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#2430#2485#0" expanded="false" />
-            <element signature="class#4876:5297" expanded="false" />
-            <element signature="class#5348:6004" expanded="false" />
-            <element signature="class#6049:6505" expanded="false" />
-            <element signature="method#actionPerformed#0;class#6049:6505" expanded="false" />
-            <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#8489#8544#0" expanded="false" />
-            <element signature="class#10935:11356" expanded="false" />
-            <element signature="class#11407:12063" expanded="false" />
-            <element signature="method#actionPerformed#0;class#12108:12564" expanded="false" />
-            <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="e#12802#12803#0" expanded="true" />
-            <element signature="e#12835#12836#0" expanded="true" />
-            <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
-            <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/src/DownloadQueue.java">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="420">
@@ -1907,114 +1706,27 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/GUI.java">
+    <entry file="file://$USER_HOME$/Downloads/Compressed/multi-thread-server/networking/Server.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="409">
-          <caret line="215" column="35" lean-forward="false" selection-start-line="215" selection-start-column="35" selection-end-line="215" selection-end-column="35" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="method#GUI#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
-            <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
-            <element signature="e#12840#12841#0" expanded="true" />
-            <element signature="e#12897#12898#0" expanded="true" />
-            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
-            <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
-            <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
-            <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
-            <element signature="e#17864#17865#0" expanded="true" />
-            <element signature="e#17899#17900#0" expanded="true" />
-            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
-            <element signature="e#18378#18379#0" expanded="true" />
-            <element signature="e#18436#18437#0" expanded="true" />
-          </folding>
+        <state relative-caret-position="-252">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
+    <entry file="file://$USER_HOME$/Downloads/Compressed/multi-thread-server/networking/Client.java">
       <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="427">
-          <caret line="662" column="21" lean-forward="false" selection-start-line="662" selection-start-column="21" selection-end-line="662" selection-end-column="21" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;method#actionPerformed#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#actionPerformed#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#buttonPressed#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#buttonPressed#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#pause#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#remove#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#about#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#26617#26618#0" expanded="true" />
-            <element signature="e#26669#26670#0" expanded="true" />
-            <element signature="e#26901#26902#0" expanded="true" />
-            <element signature="e#26953#26954#0" expanded="true" />
-            <element signature="e#27185#27186#0" expanded="true" />
-            <element signature="e#27237#27238#0" expanded="true" />
-            <element signature="e#27489#27490#0" expanded="true" />
-            <element signature="e#27552#27553#0" expanded="true" />
-            <element signature="class#27780:27935" expanded="false" />
-            <element signature="e#27876#27877#0" expanded="true" />
-            <element signature="e#27923#27924#0" expanded="true" />
-            <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#search#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#export#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#export#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
-            <element signature="class#32650:33697" expanded="false" />
-            <element signature="class#34085:35130" expanded="false" />
-            <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
-            <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
-            <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36192#36193#0" expanded="true" />
-            <element signature="e#36219#36220#0" expanded="true" />
-            <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36354#36355#0" expanded="true" />
-            <element signature="e#36394#36395#0" expanded="true" />
-            <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36492#36493#0" expanded="true" />
-            <element signature="e#36520#36521#0" expanded="true" />
-            <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36629#36630#0" expanded="true" />
-            <element signature="e#36659#36660#0" expanded="true" />
-            <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
-            <element signature="e#36807#36808#0" expanded="true" />
-            <element signature="e#36845#36846#0" expanded="true" />
-          </folding>
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="jar://C:/Program Files/Java/jdk1.8.0_161/src.zip!/java/net/URLConnection.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="977">
+          <caret line="159" column="22" lean-forward="false" selection-start-line="159" selection-start-column="22" selection-end-line="159" selection-end-column="22" />
+          <folding />
         </state>
       </provider>
     </entry>
@@ -2033,6 +1745,241 @@
             <element signature="docComment;method#getFiltered#0;class#SettingsInfo#0" expanded="false" />
             <element signature="e#1135#1136#0" expanded="true" />
             <element signature="e#1166#1167#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/DownloadList.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="399">
+          <caret line="26" column="24" lean-forward="false" selection-start-line="26" selection-start-column="24" selection-end-line="26" selection-end-column="24" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;field#downloads#0;class#DownloadList#0" expanded="false" />
+            <element signature="docComment;method#DownloadList#0;class#DownloadList#0" expanded="false" />
+            <element signature="e#323#324#0" expanded="true" />
+            <element signature="e#372#373#0" expanded="true" />
+            <element signature="docComment;method#getDownloads#0;class#DownloadList#0" expanded="false" />
+            <element signature="e#485#486#0" expanded="true" />
+            <element signature="e#517#518#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/DownloadsInfo.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="427">
+          <caret line="45" column="21" lean-forward="false" selection-start-line="45" selection-start-column="21" selection-end-line="45" selection-end-column="21" />
+          <folding>
+            <element signature="e#706#707#0" expanded="true" />
+            <element signature="e#737#738#0" expanded="true" />
+            <element signature="e#769#770#0" expanded="true" />
+            <element signature="e#800#801#0" expanded="true" />
+            <element signature="e#844#845#0" expanded="true" />
+            <element signature="e#887#888#0" expanded="true" />
+            <element signature="e#928#929#0" expanded="true" />
+            <element signature="e#968#969#0" expanded="true" />
+            <element signature="e#999#1000#0" expanded="true" />
+            <element signature="e#1026#1027#0" expanded="true" />
+            <element signature="e#1064#1065#0" expanded="true" />
+            <element signature="e#1098#1099#0" expanded="true" />
+            <element signature="e#1143#1144#0" expanded="true" />
+            <element signature="e#1177#1178#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/DownloadPanel.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="420">
+          <caret line="32" column="23" lean-forward="false" selection-start-line="32" selection-start-column="23" selection-end-line="32" selection-end-column="23" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="e#2527#2582#0" expanded="false" />
+            <element signature="class#4961:5382" expanded="false" />
+            <element signature="class#5433:6089" expanded="false" />
+            <element signature="class#6134:6590" expanded="false" />
+            <element signature="method#actionPerformed#0;class#6134:6590" expanded="false" />
+            <element signature="docComment;method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
+            <element signature="method#DownloadPanel#1;class#DownloadPanel#0" expanded="false" />
+            <element signature="e#8574#8629#0" expanded="false" />
+            <element signature="class#11020:11441" expanded="false" />
+            <element signature="class#11492:12148" expanded="false" />
+            <element signature="method#actionPerformed#0;class#12193:12649" expanded="false" />
+            <element signature="docComment;method#getIsSelected#0;class#DownloadPanel#0" expanded="false" />
+            <element signature="e#12887#12888#0" expanded="true" />
+            <element signature="e#12920#12921#0" expanded="true" />
+            <element signature="docComment;method#getDownload#0;class#DownloadPanel#0" expanded="false" />
+            <element signature="docComment;method#toString#0;class#DownloadPanel#0" expanded="false" />
+            <element signature="method#toString#0;class#DownloadPanel#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/GUI.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="1813">
+          <caret line="500" column="64" lean-forward="false" selection-start-line="500" selection-start-column="64" selection-end-line="500" selection-end-column="64" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;method#GUI#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="method#createMenu#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createToolbar#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#setIConSize#0;class#GUI#0" expanded="false" />
+            <element signature="method#setIConSize#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#createWestPanel#0;class#GUI#0" expanded="false" />
+            <element signature="e#12955#12956#0" expanded="true" />
+            <element signature="e#13012#13013#0" expanded="true" />
+            <element signature="docComment;method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="method#CreateDownloadPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getCenterPanel#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloads#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#showGui#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getMainFrame#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadLayout#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="method#addActionListenerToButtons#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPanels#0;class#GUI#0" expanded="false" />
+            <element signature="docComment;method#getSearchString#0;class#GUI#0" expanded="false" />
+            <element signature="e#17979#17980#0" expanded="true" />
+            <element signature="e#18014#18015#0" expanded="true" />
+            <element signature="e#18117#18118#0" expanded="true" />
+            <element signature="docComment;method#systemTray#0;class#GUI#0" expanded="false" />
+            <element signature="method#systemTray#0;class#GUI#0" expanded="false" />
+            <element signature="e#18596#18597#0" expanded="true" />
+            <element signature="e#18654#18655#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Main.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="126">
+          <caret line="10" column="15" lean-forward="false" selection-start-line="10" selection-start-column="15" selection-end-line="10" selection-end-column="15" />
+          <folding>
+            <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/EventHandler.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="199">
+          <caret line="431" column="55" lean-forward="false" selection-start-line="431" selection-start-column="53" selection-end-line="431" selection-end-column="55" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;method#actionPerformed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#actionPerformed#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#buttonPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#buttonPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#menuItemPressed#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#newDownload#0;class#EventHandler#0" expanded="false" />
+            <element signature="class#9160:10419" expanded="false" />
+            <element signature="docComment;method#resume#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#resume#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#pause#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#pause#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#cancel#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#cancel#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#remove#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#about#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#settings#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#exit#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#exit#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#sort#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#sort#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#26683#26684#0" expanded="true" />
+            <element signature="e#26735#26736#0" expanded="true" />
+            <element signature="e#26967#26968#0" expanded="true" />
+            <element signature="e#27019#27020#0" expanded="true" />
+            <element signature="e#27251#27252#0" expanded="true" />
+            <element signature="e#27303#27304#0" expanded="true" />
+            <element signature="e#27555#27556#0" expanded="true" />
+            <element signature="e#27618#27619#0" expanded="true" />
+            <element signature="class#27846:28001" expanded="false" />
+            <element signature="e#27942#27943#0" expanded="true" />
+            <element signature="e#27989#27990#0" expanded="true" />
+            <element signature="docComment;method#sortDownloads#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#sortDownloads#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#search#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#search#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#export#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#export#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#filter#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#filter#0;class#EventHandler#0" expanded="false" />
+            <element signature="class#32515:33562" expanded="false" />
+            <element signature="class#33950:34995" expanded="false" />
+            <element signature="docComment;method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#isAnyThingSelected#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
+            <element signature="method#isLookAndFeel#0;class#EventHandler#0" expanded="false" />
+            <element signature="docComment;method#getBlue#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#36057#36058#0" expanded="true" />
+            <element signature="e#36084#36085#0" expanded="true" />
+            <element signature="docComment;method#getLookAndFeelString#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#36219#36220#0" expanded="true" />
+            <element signature="e#36259#36260#0" expanded="true" />
+            <element signature="docComment;method#getLimit#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#36357#36358#0" expanded="true" />
+            <element signature="e#36385#36386#0" expanded="true" />
+            <element signature="docComment;method#getFileADD#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#36494#36495#0" expanded="true" />
+            <element signature="e#36524#36525#0" expanded="true" />
+            <element signature="docComment;method#getFilteredStrings#0;class#EventHandler#0" expanded="false" />
+            <element signature="e#36672#36673#0" expanded="true" />
+            <element signature="e#36710#36711#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Download.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="409">
+          <caret line="411" column="28" lean-forward="false" selection-start-line="411" selection-start-column="28" selection-end-line="411" selection-end-column="48" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
+            <element signature="e#4835#4836#0" expanded="true" />
+            <element signature="e#4869#4870#0" expanded="true" />
+            <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
+            <element signature="e#4947#4948#0" expanded="true" />
+            <element signature="e#4974#4975#0" expanded="true" />
+            <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
+            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
+            <element signature="e#8955#8956#0" expanded="true" />
+            <element signature="e#9015#9016#0" expanded="true" />
+            <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
+            <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
+            <element signature="e#9526#9527#0" expanded="true" />
+            <element signature="e#9560#9561#0" expanded="true" />
+            <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
+            <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
+            <element signature="class#9913:10111" expanded="false" />
+            <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
+            <element signature="class#10218:10430" expanded="false" />
+            <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
+            <element signature="class#10537:10706" expanded="false" />
+            <element signature="e#10633#10634#0" expanded="true" />
+            <element signature="e#10699#10700#0" expanded="true" />
+            <element signature="method#startDownloading#0;class#Download#0" expanded="false" />
+            <element signature="e#10772#11210#0" expanded="true" />
+            <element signature="e#11209#11210#0" expanded="true" />
+            <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
           </folding>
         </state>
       </provider>

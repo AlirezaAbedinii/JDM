@@ -10,20 +10,20 @@ public class DownloadList implements Serializable{
     /**
      * fields
      */
-    private ArrayList<Download> downloads;
+    private ArrayList<DownloadsInfo> downloads;
 
     /**
      * constructor
      */
     public DownloadList() {
-        downloads=GUI.getDownloads();
+        downloads=GUI.getDownloadsInfos();
     }
 
     /**
      * getter for downloads
      * @return
      */
-    public ArrayList<Download> getDownloads() {
+    public ArrayList<DownloadsInfo> getDownloads() {
         return downloads;
     }
 }

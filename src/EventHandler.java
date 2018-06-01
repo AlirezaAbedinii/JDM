@@ -193,7 +193,7 @@ public class EventHandler implements ActionListener {
         JPanel outerMainPanel = new JPanel();
         outerMainPanel.setLayout(new BorderLayout());
         outerMainPanel.add(mainPanel, BorderLayout.CENTER);
-        mainPanel.setLayout(new GridLayout(7, 1, 5, 5));
+        mainPanel.setLayout(new GridLayout(9, 1, 5, 5));
         newDlFrame.add(outerMainPanel);
         //mainPanel.setBackground(backGround);
 
@@ -205,7 +205,7 @@ public class EventHandler implements ActionListener {
         linkIcon.setOpaque(true);
         //linkIcon.setBackground(backGround);
         linkPanel.add(linkIcon, BorderLayout.WEST);
-        JTextField downloadLink = new JTextField("\n\nwrite download link here");
+        JTextField downloadLink = new JTextField("");
         linkPanel.add(downloadLink, BorderLayout.CENTER);
         mainPanel.add(linkPanel);
 
@@ -231,33 +231,33 @@ public class EventHandler implements ActionListener {
         nameIcon.setOpaque(true);
         //fileIcon.setBackground(backGround);
         namePanel.add(nameIcon, BorderLayout.WEST);
-        JTextField downloadName = new JTextField("  write the name here");
+        JTextField downloadName = new JTextField("");
         namePanel.add(downloadName, BorderLayout.CENTER);
         mainPanel.add(namePanel);
 
-        JPanel sizePanel = new JPanel();
-        sizePanel.setLayout(new BorderLayout());
-        JLabel sizeIcon = new JLabel();
-        img = new ImageIcon("src/size.png");
-        sizeIcon.setIcon(img);
-        sizeIcon.setOpaque(true);
-        //fileIcon.setBackground(backGround);
-        sizePanel.add(sizeIcon, BorderLayout.WEST);
-        JTextField downloadSize = new JTextField("write the size of download");
-        sizePanel.add(downloadSize, BorderLayout.CENTER);
-        mainPanel.add(sizePanel);
+//        JPanel sizePanel = new JPanel();
+//        sizePanel.setLayout(new BorderLayout());
+//        JLabel sizeIcon = new JLabel();
+//        img = new ImageIcon("src/size.png");
+//        sizeIcon.setIcon(img);
+//        sizeIcon.setOpaque(true);
+//
+//        sizePanel.add(sizeIcon, BorderLayout.WEST);
+//        JTextField downloadSize = new JTextField("write the size of download");
+//        sizePanel.add(downloadSize, BorderLayout.CENTER);
+//        mainPanel.add(sizePanel);
 
-        JPanel speedPanel = new JPanel();
-        speedPanel.setLayout(new BorderLayout());
-        JLabel speedIcon = new JLabel();
-        img = new ImageIcon("src/speed.png");
-        speedIcon.setIcon(img);
-        speedIcon.setOpaque(true);
-        //fileIcon.setBackground(backGround);
-        speedPanel.add(speedIcon, BorderLayout.WEST);
-        JTextField downloadSpeed = new JTextField("write the speed of download");
-        speedPanel.add(downloadSpeed, BorderLayout.CENTER);
-        mainPanel.add(speedPanel);
+//        JPanel speedPanel = new JPanel();
+//        speedPanel.setLayout(new BorderLayout());
+//        JLabel speedIcon = new JLabel();
+//        img = new ImageIcon("src/speed.png");
+//        speedIcon.setIcon(img);
+//        speedIcon.setOpaque(true);
+
+//        speedPanel.add(speedIcon, BorderLayout.WEST);
+//        JTextField downloadSpeed = new JTextField("write the speed of download");
+//        speedPanel.add(downloadSpeed, BorderLayout.CENTER);
+//        mainPanel.add(speedPanel);
 
         JPanel southPanel = new JPanel();
         southPanel.setLayout(new BorderLayout());
@@ -299,13 +299,17 @@ public class EventHandler implements ActionListener {
                             return;
                         }
                     }
-                    Download dl = new Download(downloadName.getText(), Integer.parseInt(downloadSize.getText()), Integer.parseInt(downloadSpeed.getText()), 0, downloadLink.getText(), downloadFile.getText());
+                    Download dl = new Download(downloadName.getText(),  0, downloadLink.getText(), downloadFile.getText());
+                   dl.startDownloading();
                     newDlFrame.setVisible(false);
                 } catch (Exception ex) {
+                    ex.printStackTrace();
                     JOptionPane.showMessageDialog(null, "Bad Input");
                 }
             }
         });
+
+
 
 
     }
@@ -680,6 +684,10 @@ public class EventHandler implements ActionListener {
      * exit method
      */
     private void exit() {
+        GUI.getDownloadsInfos().clear();
+        for (Download dl:GUI.getDownloads()){
+            GUI.getDownloadsInfos().add(new DownloadsInfo(dl));
+        }
         try (FileOutputStream fs = new FileOutputStream("list.jdm")) {
             ObjectOutputStream os = new ObjectOutputStream(fs);
             os.writeObject(new DownloadList());
@@ -792,12 +800,12 @@ public class EventHandler implements ActionListener {
         if (this.isAscending) {
             for (int i = 0; i < sorted.size(); i++) {
                 System.out.println(i);
-                Download newDl = new Download(sorted.get(i).getName(), sorted.get(i).getSize(), sorted.get(i).getDownloadSpeed(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
+                Download newDl = new Download(sorted.get(i).getName(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
 
             }
         } else
             for (int i = sorted.size() - 1; i >= 0; i--) {
-                Download newDl = new Download(sorted.get(i).getName(), sorted.get(i).getSize(), sorted.get(i).getDownloadSpeed(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
+                Download newDl = new Download(sorted.get(i).getName(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
             }
 
         GUI.getMainFrame().repaint();
@@ -827,7 +835,7 @@ public class EventHandler implements ActionListener {
             return;
         }
         for (Integer i : tmp) {
-            Download newDl = new Download(GUI.getDownloads().get(i).getName(), GUI.getDownloads().get(i).getSize(), GUI.getDownloads().get(i).getDownloadSpeed(), GUI.getDownloads().get(i).getDownloadedAmount(), GUI.getDownloads().get(i).getLink(), fileADD, false);
+            Download newDl = new Download(GUI.getDownloads().get(i).getName(), GUI.getDownloads().get(i).getDownloadedAmount(), GUI.getDownloads().get(i).getLink(), fileADD, false);
         }
 
 
@@ -1056,4 +1064,6 @@ public class EventHandler implements ActionListener {
     public static ArrayList<String> getFilteredStrings() {
         return filteredStrings;
     }
+
+
 }

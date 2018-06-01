@@ -22,12 +22,15 @@ public class DownloadPanel {
     private JButton getOfDownload;
     private JButton addToQueue;
     private JRadioButton isSelected;
+    private static JLabel downloadSize;
+    private static JLabel speed;
 
     /**
      * constructor
      * @param input download
      */
     public DownloadPanel(Download input){
+        download=input;
 
         GUI.getDownloadLayout().setRows(GUI.getDownloadLayout().getRows()+1);
 
@@ -109,9 +112,9 @@ public class DownloadPanel {
         southPanel.add(isSelected);
 
 
-        JLabel speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
+         speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
         southPanel.add(speed);
-        JLabel downloadSize=new JLabel(input.getDownloadedAmount()+"mb/"+input.getSize()+"mb");
+         downloadSize=new JLabel(input.getDownloadedAmount()+"kb/"+input.getSize()+"kb");
         outerSouthPanel.add(downloadSize,BorderLayout.EAST);
         downloadPanel.setBorder(BorderFactory.createEmptyBorder(0,0,30,0));
         downloadPanel.setBorder(BorderFactory.createLineBorder(new Color(200,200,200)));
@@ -351,6 +354,16 @@ public class DownloadPanel {
      */
     public Download getDownload() {
         return download;
+    }
+
+    public void setProgressBarValue(int value){
+        progressBar.setValue(value);
+    }
+
+    public void update(){
+        downloadSize.setText(download.getDownloadedAmount()+"kb/"+download.getSize()+"kb");
+        speed.setText(""+download.getDownloadSpeed()*1000+"kb/sec");
+
     }
 
     /**
