@@ -3,6 +3,8 @@ import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.IOException;
+import java.text.DecimalFormat;
+
 /**
  * DownloadPanel Class
  * @author Alireza Abedini
@@ -22,8 +24,8 @@ public class DownloadPanel {
     private JButton getOfDownload;
     private JButton addToQueue;
     private JRadioButton isSelected;
-    private static JLabel downloadSize;
-    private static JLabel speed;
+    private JLabel downloadSize;
+    private JLabel speed;
 
     /**
      * constructor
@@ -110,11 +112,15 @@ public class DownloadPanel {
         isSelected.setBackground(new Color(238,238,238));
         isSelected.setForeground(EventHandler.getBlue());
         southPanel.add(isSelected);
+        DecimalFormat dc=new DecimalFormat("0.00");
 
-
-         speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
+        String formattedSpeed=dc.format((float)download.getDownloadSpeed()/10000);
+         speed=new JLabel(formattedSpeed+"mb/sec");
+        this.speed.setText(""+formattedSpeed+"mb/sec");
         southPanel.add(speed);
-         downloadSize=new JLabel(input.getDownloadedAmount()+"kb/"+input.getSize()+"kb");
+        String formattedDownloadedAmount=dc.format((float)input.getDownloadedAmount()/1024/1024);
+        String formattedSize=dc.format((float)input.getSize()/1024/1024);
+        downloadSize=new JLabel(formattedDownloadedAmount+"mb/"+formattedSize+"mb");
         outerSouthPanel.add(downloadSize,BorderLayout.EAST);
         downloadPanel.setBorder(BorderFactory.createEmptyBorder(0,0,30,0));
         downloadPanel.setBorder(BorderFactory.createLineBorder(new Color(200,200,200)));
@@ -173,6 +179,19 @@ public class DownloadPanel {
                     }
                 }
                 DownloadQueue.enqueue(input);
+            }
+        });
+
+        getOfDownload.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                try {
+                    System.out.println(Download.getFileAdd()+"\\"+download.getName());
+                    Runtime.getRuntime().exec("rundll32 url.dll,FileProtocolHandler " + Download.getFileAdd()+"\\"+download.getName());
+                    System.out.println("1");
+                } catch (IOException ex) {
+                    ex.printStackTrace();
+                }
             }
         });
 
@@ -268,10 +287,18 @@ public class DownloadPanel {
         isSelected.setForeground(EventHandler.getBlue());
         southPanel.add(isSelected);
 
+        DecimalFormat dc=new DecimalFormat("0.00");
 
-        JLabel speed=new JLabel(""+input.getDownloadSpeed()*1000+"kb/sec");
+        String formattedSpeed=dc.format(0/10000);
+        speed=new JLabel(formattedSpeed+"mb/sec");
+
         southPanel.add(speed);
         JLabel downloadSize=new JLabel(input.getDownloadedAmount()+"mb/"+input.getSize()+"mb");
+
+        String formattedDownloadedAmount=dc.format((float)input.getDownloadedAmount()/1024/1024);
+        String formattedSize=dc.format((float)input.getSize()/1024/1024);
+        downloadSize=new JLabel(formattedDownloadedAmount+"mb/"+formattedSize+"mb");
+
         outerSouthPanel.add(downloadSize,BorderLayout.EAST);
         downloadPanel.setBorder(BorderFactory.createEmptyBorder(0,0,30,0));
         downloadPanel.setBorder(BorderFactory.createLineBorder(new Color(200,200,200)));
@@ -333,6 +360,19 @@ public class DownloadPanel {
             }
         });
 
+        get.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                try {
+                    System.out.println(Download.getFileAdd());
+                    Runtime.getRuntime().exec("rundll32 url.dll,FileProtocolHandler " + Download.getFileAdd()+"//"+name);
+                    System.out.println("1");
+                } catch (IOException ex) {
+                    ex.printStackTrace();
+                }
+            }
+        });
+
         //EventHandler.downloadPanelsArrayList.add(this);
 
         GUI.getMainFrame().setVisible(false);
@@ -361,8 +401,12 @@ public class DownloadPanel {
     }
 
     public void update(){
-        downloadSize.setText(download.getDownloadedAmount()+"kb/"+download.getSize()+"kb");
-        speed.setText(""+download.getDownloadSpeed()*1000+"kb/sec");
+        DecimalFormat dc=new DecimalFormat("0.00");
+        String formattedDownloadedAmount=dc.format((float)download.getDownloadedAmount()/1024/1024);
+        String formattedSize=dc.format((float)download.getSize()/1024/1024);
+        this.downloadSize.setText(formattedDownloadedAmount+"mb/"+formattedSize+"mb");
+        String formattedSpeed=dc.format((float)download.getDownloadSpeed()/10000);
+        this.speed.setText(""+formattedSpeed+"mb/sec");
 
     }
 

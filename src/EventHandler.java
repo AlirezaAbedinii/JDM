@@ -319,8 +319,22 @@ public class EventHandler implements ActionListener {
      */
     private void resume() {
 
-        if (isAnyThingSelected())
+        if (isAnyThingSelected()) {
+            try {
+                Iterator it = downloadPanelsArrayList.iterator();
+                DownloadPanel dlP=null;
+                while (it.hasNext()) {
+                    dlP = (DownloadPanel) it.next();
+                    if (dlP.getIsSelected().isSelected()) {
+                        dlP.getDownload().resume();
+                    }
+                }
+            }
+            catch (Exception e){
+                e.printStackTrace();
+            }
             JOptionPane.showMessageDialog(null, "Download Resumed");
+        }
         else
             JOptionPane.showMessageDialog(null, "No item is selected");
     }
@@ -330,8 +344,22 @@ public class EventHandler implements ActionListener {
      */
     private void pause() {
 
-        if (isAnyThingSelected())
+        if (isAnyThingSelected()) {
+            try {
+                Iterator it = downloadPanelsArrayList.iterator();
+                DownloadPanel dlP=null;
+                while (it.hasNext()) {
+                    dlP = (DownloadPanel) it.next();
+                    if (dlP.getIsSelected().isSelected()) {
+                        dlP.getDownload().pause();
+                    }
+                }
+            }
+            catch (Exception e){
+                e.printStackTrace();
+            }
             JOptionPane.showMessageDialog(null, "Download Paused");
+        }
         else
             JOptionPane.showMessageDialog(null, "No item is selected");
     }
@@ -835,7 +863,7 @@ public class EventHandler implements ActionListener {
             return;
         }
         for (Integer i : tmp) {
-            Download newDl = new Download(GUI.getDownloads().get(i).getName(), GUI.getDownloads().get(i).getDownloadedAmount(), GUI.getDownloads().get(i).getLink(), fileADD, false);
+            Download newDl = new Download(GUI.getDownloads().get(i).getName(),GUI.getDownloads().get(i).getDownloadedAmount(),GUI.getDownloads().get(i).getLink(),Download.getFileAdd(),false,GUI.getDownloads().get(i).getDownloadSpeed(),GUI.getDownloads().get(i).getDateOfStart());
         }
 
 

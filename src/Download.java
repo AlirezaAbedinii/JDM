@@ -15,8 +15,6 @@ import java.util.Calendar;
 import java.util.Comparator;
 import java.util.Date;
 
-import static java.lang.Thread.sleep;
-
 /**
  * Downloads Class
  * @author Alireza Abedini
@@ -27,7 +25,7 @@ public class Download implements Serializable {
      * fields of Download
      */
     private String name;
-    private static JProgressBar progressBar;
+    private transient  JProgressBar progressBar;
     private int size;
     private int downloadedAmount;
     private int downloadSpeed;
@@ -35,7 +33,7 @@ public class Download implements Serializable {
     private String link;
     private String dateOfStart;
     private static String fileAdd="C:\\Users\\Alireza\\Desktop";
-    private Thread downloadThread;
+    private transient Thread downloadThread;
 
     /**
      * constructor
@@ -100,6 +98,7 @@ public class Download implements Serializable {
                 HttpURLConnection connection= (HttpURLConnection) url.openConnection();
                 connection.setRequestMethod("GET");
                 this.size=Integer.parseInt(connection.getHeaderField("Content-length"));
+                System.out.println(size);
             } catch (IOException e) {
                 e.printStackTrace();
             }
@@ -137,6 +136,47 @@ public class Download implements Serializable {
         dl.downloadedAmount=dlI.getDownloadedAmountInfo();
         dl.getProgressBar().setValue(dl.downloadedAmount);
         System.out.println(dl.downloadedAmount);
+    }
+
+    public Download(String name,int value,String link,String fileAdd,boolean addToDownloads,int downloadSpeed,String dateOfStart) {
+        try {
+            URL url=new URL(link);
+            try {
+                HttpURLConnection connection= (HttpURLConnection) url.openConnection();
+                connection.setRequestMethod("GET");
+                this.size=Integer.parseInt(connection.getHeaderField("Content-length"));
+                System.out.println(size);
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        } catch (MalformedURLException e) {
+            e.printStackTrace();
+        }
+
+        this.name = name;
+        //this.dateOfStart=dateOfStart;
+         //this.size = size;
+        this.downloadSpeed = downloadSpeed;
+
+        this.link=link;
+        this.fileAdd=EventHandler.getFileADD();
+        downloadedAmount=value;
+        //downloadPercent=downloadedAmount/size;
+        progressBar=new JProgressBar(0,size);
+        progressBar.setVisible(true);
+        progressBar.setValue(value);
+        progressBar.setStringPainted(true);
+        progressBar.setForeground(new Color(52,152,219));
+//        Calendar cal=Calendar.getInstance();
+//        cal.setTime(new Date());
+//        DateFormat df=new SimpleDateFormat("MM/dd/yyyy HH:mm:ss");
+        this.dateOfStart=dateOfStart;
+//        GUI.getDownloads().add(this);
+        //GUI.CreateDownloadPanel(this);
+//        startDownloading();
+
+        DownloadPanel dlp=new DownloadPanel(this,false);
+        // System.out.println("2");
     }
 
     /**
@@ -358,7 +398,13 @@ public class Download implements Serializable {
         }
     };
 
+    public void pause(){
+        downloadThread.suspend();
+    }
 
+    public void resume(){
+        downloadThread.resume();
+    }
 
     public void startDownloading(){
         downloadThread = new Thread(){
@@ -394,34 +440,37 @@ public class Download implements Serializable {
 
             byte[] buffer = new byte[4096];              //declare 4KB buffer
             int len;
-
+            int startTime= (int) System.nanoTime();
+            int deltaT;
             //while we have availble data, continue downloading and storing to local file
             while ((len = is.read(buffer)) > 0) {
+                startTime= (int) System.nanoTime();
                 fos.write(buffer, 0, len);
-                size=urlConn.getContentLength();
+               // size=urlConn.getContentLength();
                 downloadedAmount=downloadedAmount+len;
-                sleep(40);
+                deltaT= (int) System.nanoTime()-startTime;
+                downloadSpeed=len*100000/deltaT;
+//                System.out.println(len);
+//                System.out.println(downloadSpeed);
 //                System.out.println(downloadedAmount);
-
+                //downloadSpeed=len/((int)System.nanoTime()/1000-(int)startTime)/1000;
                 SwingUtilities.invokeLater(new Runnable() {
                     @Override
                     public void run() {
 
                         size=urlConn.getContentLength();
                         progressBar.setValue(downloadedAmount);
-                        System.out.println(downloadedAmount);
                         getTheDownloadPanel().update();
                         GUI.getMainFrame().repaint();
                         GUI.getMainFrame().validate();
 
                     }
                 });
+//                sleep(40);
 
                 //getTheDownloadPanel().setProgressBarValue(urlConn.getContentLength());
             }
         } catch (IOException e) {
-            e.printStackTrace();
-        } catch (InterruptedException e) {
             e.printStackTrace();
         } finally {
             try {
