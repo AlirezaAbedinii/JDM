@@ -499,6 +499,10 @@ public class GUI {
         return searchString;
     }
 
+    /**
+     * get download information arrayList
+     * @return
+     */
     public static ArrayList<DownloadsInfo> getDownloadsInfos() {
         return downloadsInfos;
     }

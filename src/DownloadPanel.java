@@ -130,6 +130,7 @@ public class DownloadPanel {
         downloadPanel.add(info,BorderLayout.EAST);
         downloadPanel.add(downloadIcon,BorderLayout.WEST);
         downloadPanel.add(downloadName,BorderLayout.NORTH);
+
         downloadPanel.add(input.getProgressBar(),BorderLayout.CENTER);
         downloadPanel.add(outerSouthPanel,BorderLayout.SOUTH);
         GUI.getDownloadPanels().add(downloadPanel);
@@ -431,10 +432,17 @@ public class DownloadPanel {
         return download;
     }
 
+    /**
+     * setter for progress bar value
+     * @param value value
+     */
     public void setProgressBarValue(int value){
         progressBar.setValue(value);
     }
 
+    /**
+     * update the download panel
+     */
     public void update(){
         DecimalFormat dc=new DecimalFormat("0.00");
         String formattedDownloadedAmount=dc.format((float)download.getDownloadedAmount()/1024/1024);
@@ -445,6 +453,10 @@ public class DownloadPanel {
 
     }
 
+    /**
+     * getter for progress bar
+     * @return progressbar
+     */
     public JProgressBar getProgressBar() {
         return progressBar;
     }

@@ -145,6 +145,10 @@ public class Download implements Serializable {
         // System.out.println("2");
     }
 
+    /**
+     * constructor
+     * @param dlI download informations
+     */
     public Download(DownloadsInfo dlI){
         Download dl=new Download(dlI.getNameInfo(),dlI.getDownloadedAmountInfo(),dlI.getLink(),dlI.getFileAddInfo());
         dl.downloadedAmount=dlI.getDownloadedAmountInfo();
@@ -152,6 +156,16 @@ public class Download implements Serializable {
         System.out.println(dl.downloadedAmount);
     }
 
+    /**
+     * constructor
+     * @param name
+     * @param value
+     * @param link
+     * @param fileAdd
+     * @param addToDownloads
+     * @param downloadSpeed
+     * @param dateOfStart
+     */
     public Download(String name,int value,String link,String fileAdd,boolean addToDownloads,int downloadSpeed,String dateOfStart) {
         try {
             URL url=new URL(link);
@@ -418,12 +432,22 @@ public class Download implements Serializable {
         }
     };
 
+    /**
+     * pause download
+     */
     public void pause(){
         isDownloading=false;
+        if (downloadThread==null)
+            return;
         downloadThread.suspend();
+        System.out.println("paused");
         EventHandler.setDownloadingFiles(-1);
     }
 
+    /**
+     * resume download
+     * @throws InterruptedException
+     */
     public void resume() throws InterruptedException {
         if (downloadedAmount!=0 && underLimit()){
             isDownloading=true;
@@ -444,11 +468,29 @@ public class Download implements Serializable {
         System.out.println(name+"is downloading"+isDownloading);
     }
 
+    /**
+     * start a download
+     * @throws InterruptedException
+     */
     public void startDownloading() throws InterruptedException {
         if (!underLimit())
             return;
         downloadThread = new Thread(){
             public void run(){
+                isCompleted=false;
+                Boolean isTheFirst=false;
+
+                if (isAddedToQueue()){
+                    System.out.println(name+"addedToQueue");
+                    if (indexInQueue()==0){
+                        isTheFirst=true;
+                        System.out.println(name+"index 0");
+                    }
+                    while (!isTheFirst && !DownloadQueue.getDownloadsQueue().get(indexInQueue()-1).isCompleted){
+
+                    }
+
+                }
 
                 isCompleted=false;
                 isDownloading=true;
@@ -484,6 +526,11 @@ public class Download implements Serializable {
 //        }
     }
 
+    /**
+     * download file from a url
+     * @param url
+     * @throws IOException
+     */
     public void downloadFromUrl(URL url) throws IOException {
         InputStream is = null;
         FileOutputStream fos = null;
@@ -548,7 +595,10 @@ public class Download implements Serializable {
         }
     }
 
-
+    /**
+     * get the download pane
+     * @return
+     */
     public DownloadPanel getTheDownloadPanel(){
         for (DownloadPanel dlP:EventHandler.downloadPanelsArrayList){
             if (dlP.getDownload().equals(this)){
@@ -559,6 +609,10 @@ public class Download implements Serializable {
     }
 
 
+    /**
+     * checks if download is completed
+     * @return true or false
+     */
     public boolean isCompleted(){
         if (downloadedAmount>=size){
             return true;
@@ -582,15 +636,51 @@ public class Download implements Serializable {
             return false;
     }
 
+    /**
+     * checks if the limit is lower than number of downloading files
+     * @return true false
+     */
     public boolean underLimit(){
         return !((EventHandler.getLimit()<=EventHandler.getDownloadingFiles() && EventHandler.getLimit()>0));
     }
 
+    /**
+     * set a download cancel
+     * @param canceled
+     */
     public void setCanceled(boolean canceled) {
         isCanceled = canceled;
     }
 
+    /**
+     * set the downloaded amount
+     * @param downloadedAmount
+     */
     public void setDownloadedAmount(int downloadedAmount) {
         this.downloadedAmount = downloadedAmount;
+    }
+
+    /**
+     * checks if the download is added to the queue
+     * @return true or false
+     */
+    public boolean isAddedToQueue(){
+        for (Download dl:DownloadQueue.getDownloadsQueue()){
+            if (this.equals(dl))
+                return true;
+        }
+        return false;
+    }
+
+    /**
+     * checks the index of a download in the queue
+     * @return index
+     */
+    public int indexInQueue(){
+        for (Download dl:DownloadQueue.getDownloadsQueue()){
+            if (this.equals(dl))
+                return DownloadQueue.getDownloadsQueue().indexOf(dl);
+        }
+        return -1;
     }
 }

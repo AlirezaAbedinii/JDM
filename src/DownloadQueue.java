@@ -66,7 +66,16 @@ public class DownloadQueue implements Serializable{
         downloadPanel.setLayout(new BorderLayout());
         downloadPanels.add(downloadPanel);
 
-        downloadPanel.add(in.getProgressBar(),BorderLayout.CENTER);
+        JProgressBar progress=new JProgressBar(0,in.getSize());
+        progress.setValue(in.getDownloadedAmount());
+        progress.setStringPainted(true);
+        progress.setForeground(EventHandler.getBlue());
+
+        if (in.getProgressBar()==null)
+            downloadPanel.add(progress,BorderLayout.CENTER);
+        else
+            downloadPanel.add(in.getProgressBar(),BorderLayout.CENTER);
+
 
         JLabel name=new JLabel(in.getName());
         downloadPanel.add(name,BorderLayout.NORTH);

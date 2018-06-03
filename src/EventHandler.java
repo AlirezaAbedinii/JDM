@@ -237,6 +237,9 @@ public class EventHandler implements ActionListener {
         namePanel.add(downloadName, BorderLayout.CENTER);
         mainPanel.add(namePanel);
 
+        JRadioButton queue=new JRadioButton("queue");
+        mainPanel.add(queue);
+
 //        JPanel sizePanel = new JPanel();
 //        sizePanel.setLayout(new BorderLayout());
 //        JLabel sizeIcon = new JLabel();
@@ -302,6 +305,8 @@ public class EventHandler implements ActionListener {
                         }
                     }
                     Download dl = new Download(downloadName.getText(),  0, downloadLink.getText(), downloadFile.getText());
+                    if (queue.isSelected())
+                        DownloadQueue.enqueue(dl);
                    dl.startDownloading();
                     newDlFrame.setVisible(false);
                 } catch (Exception ex) {
@@ -353,7 +358,15 @@ public class EventHandler implements ActionListener {
                 while (it.hasNext()) {
                     dlP = (DownloadPanel) it.next();
                     if (dlP.getIsSelected().isSelected()) {
-                        dlP.getDownload().pause();
+                        //System.out.println("is Selected");
+                        //System.out.println(dlP.getDownload());
+                        if (!dlP.getDownload().isAddedToQueue())
+                            dlP.getDownload().pause();
+                        else {
+                            DownloadQueue.getDownloadsQueue().get(dlP.getDownload().indexInQueue()).pause();
+                         //   System.out.println("added to Queue");
+                        }
+                        //System.out.println("bade pause");
                     }
                 }
             }
@@ -417,7 +430,7 @@ public class EventHandler implements ActionListener {
                 if (dlp.getIsSelected().isSelected()) {
                     if (EventHandler.getDownloadingFiles()>=1)
                         EventHandler.setDownloadingFiles(-1);
-
+                    cancel();
 //                  RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
                     RemovedDownloads.createPanel(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
                     RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
@@ -1101,10 +1114,18 @@ public class EventHandler implements ActionListener {
         return filteredStrings;
     }
 
+    /**
+     * getter for is downloading files
+     * @return int
+     */
     public static int getDownloadingFiles() {
         return downloadingFiles;
     }
 
+    /**
+     * setter for is downloading files
+     * @param downloadingFiles int
+     */
     public static void setDownloadingFiles(int downloadingFiles) {
         EventHandler.downloadingFiles +=downloadingFiles;
     }
