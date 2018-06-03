@@ -3,59 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="8cbd3760-a3a1-4b4e-8047-8bb954913d75" name="Default" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change beforePath="$PROJECT_DIR$/list.jdm" afterPath="$PROJECT_DIR$/list.jdm" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$4.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$4.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$5.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$5.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download$6.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download$6.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Download.class" afterPath="$PROJECT_DIR$/out/production/JDM/Download.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$10.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$10.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$4.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$4.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$5.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$5.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$6.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$6.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$7.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$7.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$8.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$8.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$9.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel$9.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" afterPath="$PROJECT_DIR$/out/production/JDM/DownloadPanel.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$10.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$10.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$11.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$11.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$12.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$12.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$13.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$13.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$14.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$14.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$15$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$15$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$15$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$15$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$15.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$15.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$4.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$4.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$5.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$5.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$6.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$6.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$7.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$7.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$8.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler$9.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler$9.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" afterPath="$PROJECT_DIR$/out/production/JDM/EventHandler.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI$3.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI$3.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/GUI.class" afterPath="$PROJECT_DIR$/out/production/JDM/GUI.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/Main.class" afterPath="$PROJECT_DIR$/out/production/JDM/Main.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$1.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$1.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$2.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads$2.class" />
-      <change beforePath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads.class" afterPath="$PROJECT_DIR$/out/production/JDM/RemovedDownloads.class" />
-      <change beforePath="$PROJECT_DIR$/removed.jdm" afterPath="$PROJECT_DIR$/removed.jdm" />
-      <change beforePath="$PROJECT_DIR$/settings.jdm" afterPath="$PROJECT_DIR$/settings.jdm" />
-      <change beforePath="$PROJECT_DIR$/src/Download.java" afterPath="$PROJECT_DIR$/src/Download.java" />
-      <change beforePath="$PROJECT_DIR$/src/DownloadPanel.java" afterPath="$PROJECT_DIR$/src/DownloadPanel.java" />
-      <change beforePath="$PROJECT_DIR$/src/EventHandler.java" afterPath="$PROJECT_DIR$/src/EventHandler.java" />
-      <change beforePath="$PROJECT_DIR$/src/GUI.java" afterPath="$PROJECT_DIR$/src/GUI.java" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" afterPath="$PROJECT_DIR$/src/Main.java" />
-      <change beforePath="$PROJECT_DIR$/src/RemovedDownloads.java" afterPath="$PROJECT_DIR$/src/RemovedDownloads.java" />
     </list>
     <ignored path="$PROJECT_DIR$/out/" />
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
@@ -70,7 +17,7 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="375">
-      <file leaf-file-name="Main.java" pinned="false" current-in-tab="true">
+      <file leaf-file-name="Main.java" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/src/Main.java">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="301">
@@ -202,11 +149,11 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Download.java" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Download.java" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/src/Download.java">
           <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="147">
-              <caret line="448" column="19" lean-forward="false" selection-start-line="448" selection-start-column="19" selection-end-line="448" selection-end-column="19" />
+            <state relative-caret-position="380">
+              <caret line="501" column="51" lean-forward="true" selection-start-line="501" selection-start-column="51" selection-end-line="501" selection-end-column="51" />
               <folding>
                 <element signature="imports" expanded="true" />
                 <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
@@ -459,8 +406,8 @@
     <detection-done>true</detection-done>
     <sorting>DEFINITION_ORDER</sorting>
   </component>
-  <component name="ProjectFrameBounds" extendedState="6">
-    <option name="x" value="952" />
+  <component name="ProjectFrameBounds">
+    <option name="x" value="-8" />
     <option name="width" value="976" />
     <option name="height" value="1038" />
   </component>
@@ -580,12 +527,12 @@
       <workItem from="1527323105401" duration="18371000" />
       <workItem from="1527521749045" duration="24505000" />
       <workItem from="1527743134217" duration="56144000" />
-      <workItem from="1528006009977" duration="8141000" />
+      <workItem from="1528006009977" duration="8327000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="217822000" />
+    <option name="totallyTimeSpent" value="218008000" />
   </component>
   <component name="TodoView" selected-index="2">
     <todo-panel id="selected-file">
@@ -597,8 +544,7 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="-9" y="-9" width="1938" height="1048" extended-state="6" />
-    <editor active="true" />
+    <frame x="-8" y="0" width="976" height="1038" extended-state="0" />
     <layout>
       <window_info id="Palette" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32930845" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
@@ -609,11 +555,11 @@
       <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
       <window_info id="Maven Projects" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="8" side_tool="false" content_ui="tabs" />
-      <window_info id="Run" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.233809" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
-      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3172338" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
+      <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.233809" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Terminal" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.3207547" sideWeight="0.5" order="9" side_tool="false" content_ui="tabs" />
       <window_info id="Capture Tool" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
       <window_info id="Designer" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.065625" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.13152401" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
       <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
@@ -1865,53 +1811,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/Download.java">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="147">
-          <caret line="448" column="19" lean-forward="false" selection-start-line="448" selection-start-column="19" selection-end-line="448" selection-end-column="19" />
-          <folding>
-            <element signature="imports" expanded="true" />
-            <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#1;class#Download#0" expanded="false" />
-            <element signature="method#Download#2;class#Download#0" expanded="false" />
-            <element signature="method#Download#3;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
-            <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
-            <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
-            <element signature="class#12135:12333" expanded="false" />
-            <element signature="method#compare#0;class#12135:12333" expanded="false" />
-            <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
-            <element signature="class#12440:12652" expanded="false" />
-            <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
-            <element signature="method#pause#0;class#Download#0" expanded="false" />
-            <element signature="method#resume#0;class#Download#0" expanded="false" />
-            <element signature="e#14039#15133#0" expanded="true" />
-            <element signature="e#15132#15133#0" expanded="true" />
-            <element signature="method#getTheDownloadPanel#0;class#Download#0" expanded="false" />
-            <element signature="method#isCompleted#0;class#Download#0" expanded="false" />
-            <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
-            <element signature="method#equals#0;class#Download#0" expanded="false" />
-            <element signature="e#18823#18824#0" expanded="true" />
-            <element signature="e#18860#18861#0" expanded="true" />
-            <element signature="e#18921#18922#0" expanded="true" />
-            <element signature="e#18977#18978#0" expanded="true" />
-          </folding>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/src/GUI.java">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="-105">
@@ -2034,6 +1933,53 @@
           <caret line="96" column="14" lean-forward="false" selection-start-line="96" selection-start-column="14" selection-end-line="96" selection-end-column="14" />
           <folding>
             <element signature="method#createDownloadQueue#0;class#Main#0" expanded="false" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Download.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="380">
+          <caret line="501" column="51" lean-forward="true" selection-start-line="501" selection-start-column="51" selection-end-line="501" selection-end-column="51" />
+          <folding>
+            <element signature="imports" expanded="true" />
+            <element signature="docComment;field#name#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#Download#1;class#Download#0" expanded="false" />
+            <element signature="method#Download#1;class#Download#0" expanded="false" />
+            <element signature="method#Download#2;class#Download#0" expanded="false" />
+            <element signature="method#Download#3;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getName#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getProgressBar#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getSize#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDownloadedAmount#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDownloadSpeed#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDownloadPercent#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getDateOfStart#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#dlFrame#0;class#Download#0" expanded="false" />
+            <element signature="method#dlFrame#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#isMoreThanOne#0;class#Download#0" expanded="false" />
+            <element signature="method#isMoreThanOne#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#setFileAdd#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getFileAdd#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#getLink#0;class#Download#0" expanded="false" />
+            <element signature="docComment;field#byName#0;class#Download#0" expanded="false" />
+            <element signature="class#12135:12333" expanded="false" />
+            <element signature="method#compare#0;class#12135:12333" expanded="false" />
+            <element signature="docComment;field#byDate#0;class#Download#0" expanded="false" />
+            <element signature="class#12440:12652" expanded="false" />
+            <element signature="docComment;field#bySize#0;class#Download#0" expanded="false" />
+            <element signature="method#pause#0;class#Download#0" expanded="false" />
+            <element signature="method#resume#0;class#Download#0" expanded="false" />
+            <element signature="e#14039#15133#0" expanded="true" />
+            <element signature="e#15132#15133#0" expanded="true" />
+            <element signature="method#getTheDownloadPanel#0;class#Download#0" expanded="false" />
+            <element signature="method#isCompleted#0;class#Download#0" expanded="false" />
+            <element signature="docComment;method#equals#0;class#Download#0" expanded="false" />
+            <element signature="method#equals#0;class#Download#0" expanded="false" />
+            <element signature="e#18823#18824#0" expanded="true" />
+            <element signature="e#18860#18861#0" expanded="true" />
+            <element signature="e#18921#18922#0" expanded="true" />
+            <element signature="e#18977#18978#0" expanded="true" />
           </folding>
         </state>
       </provider>
