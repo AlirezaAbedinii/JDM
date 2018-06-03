@@ -43,7 +43,7 @@ public class GUI {
     public GUI() throws AWTException {
         listener=new EventHandler();
         mainFrame=new JFrame("JDM");
-        mainFrame.setSize(1000,850);
+        mainFrame.setSize(1000,650);
         mainFrame.setLayout(new BorderLayout());
         mainFrame.setDefaultCloseOperation(WindowConstants.HIDE_ON_CLOSE);
         systemTray();
@@ -76,7 +76,7 @@ public class GUI {
         outerDownloadPanels=new JPanel();
         outerDownloadPanels.setLayout(new BorderLayout());
         outerDownloadPanels.add(downloadPanels,BorderLayout.NORTH);
-        downloadLayout=new GridLayout(3,1,40,0);
+        downloadLayout=new GridLayout(4,1,40,0);
         downloadPanels.setLayout(downloadLayout);
         downloads=new ArrayList<Download>();
         downloadsInfos=new ArrayList<DownloadsInfo>();
@@ -306,13 +306,14 @@ public class GUI {
                     ObjectInputStream os = new ObjectInputStream(fi);
                     try {
                         RmvQueue removedDownloads= (RmvQueue) os.readObject();
+                        System.out.println(removedDownloads.getRemoved().size());
                         for (Download dl:removedDownloads.getRemoved()){
                             RemovedDownloads.addToRemoved(dl);
                             RemovedDownloads.createPanel(dl);
                         }
                         RemovedDownloads.showRemovedFrame();
                     } catch (Exception ex) {
-                        System.out.println(ex);
+                        ex.printStackTrace();
                     }
 
                 } catch (FileNotFoundException ex) {

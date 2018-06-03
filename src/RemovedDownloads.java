@@ -93,7 +93,13 @@ public class RemovedDownloads implements Serializable {
         downloadPanel.setLayout(new BorderLayout());
         downloadPanels.add(downloadPanel);
 
-        downloadPanel.add(in.getProgressBar(), BorderLayout.CENTER);
+        //downloadPanel.add(in.getTheDownloadPanel().getProgressBar(), BorderLayout.CENTER);
+
+        JProgressBar progress=new JProgressBar(0,in.getSize());
+        progress.setValue(in.getDownloadedAmount());
+        downloadPanel.add(progress,BorderLayout.CENTER);
+        progress.setStringPainted(true);
+
 
         JLabel name = new JLabel(in.getName());
         downloadPanel.add(name, BorderLayout.NORTH);

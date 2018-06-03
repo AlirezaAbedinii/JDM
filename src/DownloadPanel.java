@@ -2,6 +2,8 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import java.awt.event.MouseEvent;
+import java.awt.event.MouseListener;
 import java.io.IOException;
 import java.text.DecimalFormat;
 
@@ -196,6 +198,39 @@ public class DownloadPanel {
         });
 
         EventHandler.downloadPanelsArrayList.add(this);
+
+        progressBar.addMouseListener(new MouseListener() {
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                if (e.getClickCount()==2){
+                    try {
+                        System.out.println(Download.getFileAdd());
+                        Runtime.getRuntime().exec("rundll32 url.dll,FileProtocolHandler " + Download.getFileAdd()+"\\"+download.getName());
+                    } catch (IOException ex) {
+                        ex.printStackTrace();
+                    }                }
+            }
+
+            @Override
+            public void mousePressed(MouseEvent e) {
+
+            }
+
+            @Override
+            public void mouseReleased(MouseEvent e) {
+
+            }
+
+            @Override
+            public void mouseEntered(MouseEvent e) {
+
+            }
+
+            @Override
+            public void mouseExited(MouseEvent e) {
+
+            }
+        });
 
         GUI.getMainFrame().setVisible(false);
         GUI.showGui();
@@ -408,6 +443,10 @@ public class DownloadPanel {
         String formattedSpeed=dc.format((float)download.getDownloadSpeed()/10000);
         this.speed.setText(""+formattedSpeed+"mb/sec");
 
+    }
+
+    public JProgressBar getProgressBar() {
+        return progressBar;
     }
 
     /**

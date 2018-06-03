@@ -25,19 +25,21 @@ public class EventHandler implements ActionListener {
     private Color backGround = new Color(238, 238, 238);
     private static Color blue = new Color(56, 161, 244);
     private JDialog dialog = new JDialog();
-    private static String fileADD = "C:\\Users\\Alireza\\Desktop";
-    private static String lookAndFeelString = UIManager.getSystemLookAndFeelClassName();
-    private static int limit;
+    public static String fileADD = "C:\\Users\\Alireza\\Desktop";
+    public static String lookAndFeelString = UIManager.getSystemLookAndFeelClassName();
+    public static int limit;
     private static ArrayList<String> filteredStrings = new ArrayList<>();
     private static GridLayout filterLayout = new GridLayout(3, 1, 3, 3);
     private static ArrayList<String> sortBy = new ArrayList<>();
     private static ArrayList<Download> sorted = new ArrayList<>();
     private static boolean isAscending = true;
+    private static int downloadingFiles=0;
 
     /**
      * constructor
      */
     public EventHandler() {
+
     }
 
     /**
@@ -333,7 +335,7 @@ public class EventHandler implements ActionListener {
             catch (Exception e){
                 e.printStackTrace();
             }
-            JOptionPane.showMessageDialog(null, "Download Resumed");
+          //  JOptionPane.showMessageDialog(null, "Download Resumed");
         }
         else
             JOptionPane.showMessageDialog(null, "No item is selected");
@@ -374,14 +376,16 @@ public class EventHandler implements ActionListener {
             while (it.hasNext()) {
                 dlp = (DownloadPanel) it.next();
                 if (dlp.getIsSelected().isSelected()) {
-                    GUI.getDownloadPanels().remove(downloadPanelsArrayList.indexOf(dlp));
-                    GUI.getDownloads().remove(downloadPanelsArrayList.indexOf(dlp));
-                    it.remove();
+                   dlp.getDownload().pause();
+                   dlp.getDownload().setDownloadedAmount(0);
+                   dlp.getDownload().getProgressBar().setValue(0);
+                   dlp.update();
+                   dlp.getDownload().setCanceled(false);
                 }
             }
             GUI.getDownloadPanels().validate();
             GUI.getDownloadPanels().repaint();
-            JOptionPane.showMessageDialog(null, "Items canceled");
+            //JOptionPane.showMessageDialog(null, "Items canceled");
         } else {
             JOptionPane.showMessageDialog(null, "No item is selected");
         }
@@ -409,8 +413,12 @@ public class EventHandler implements ActionListener {
             Iterator it = downloadPanelsArrayList.iterator();
             while (it.hasNext()) {
                 dlp = (DownloadPanel) it.next();
+
                 if (dlp.getIsSelected().isSelected()) {
-//                    RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
+                    if (EventHandler.getDownloadingFiles()>=1)
+                        EventHandler.setDownloadingFiles(-1);
+
+//                  RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
                     RemovedDownloads.createPanel(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
                     RemovedDownloads.addToRemoved(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)));
                     //System.out.println(GUI.getDownloads().get(downloadPanelsArrayList.indexOf(dlp)).getName());
@@ -422,7 +430,7 @@ public class EventHandler implements ActionListener {
             }
             GUI.getDownloadPanels().validate();
             GUI.getDownloadPanels().repaint();
-            JOptionPane.showMessageDialog(null, "Items Removed");
+            //JOptionPane.showMessageDialog(null, "Items Removed");
 
         } else {
             JOptionPane.showMessageDialog(null, "No item is selected");
@@ -1093,5 +1101,14 @@ public class EventHandler implements ActionListener {
         return filteredStrings;
     }
 
+    public static int getDownloadingFiles() {
+        return downloadingFiles;
+    }
 
+    public static void setDownloadingFiles(int downloadingFiles) {
+        EventHandler.downloadingFiles +=downloadingFiles;
+    }
+//    public static void SubDownloadingFileWith(int downloadingFiles) {
+//        EventHandler.downloadingFiles = EventHandler.getDownloadingFiles()+downloadingFiles;
+//    }
 }

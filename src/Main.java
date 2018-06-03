@@ -1,3 +1,4 @@
+import javax.swing.*;
 import java.awt.*;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -70,6 +71,39 @@ public class Main {
         } catch (FileNotFoundException e) {
             e.printStackTrace();
         } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+
+
+        try (FileInputStream fi = new FileInputStream("settings.jdm")) {
+            ObjectInputStream os = new ObjectInputStream(fi);
+            SettingsInfo sInfo = (SettingsInfo) os.readObject();
+            if (sInfo != null) {
+                System.out.println("!null");
+                EventHandler.limit = sInfo.getLimit();
+                EventHandler.lookAndFeelString = sInfo.getLookAndFeel();
+                for (String str : sInfo.getFiltered()) {
+                    EventHandler.getFilteredStrings().add(str);
+                }
+
+                UIManager.setLookAndFeel(EventHandler.lookAndFeelString);
+                EventHandler.fileADD = sInfo.getFileAddress();
+            } else {
+                EventHandler.limit = -1;
+                EventHandler.lookAndFeelString = "javax.swing.plaf.metal.MetalLookAndFeel";
+                EventHandler.fileADD = "C:\\Users\\Alireza\\Desktop";
+            }
+            //System.out.println("read:" + EventHandler.getLookAndFeelString());
+        } catch (IOException e) {
+            e.printStackTrace();
+        } catch (ClassNotFoundException e) {
+            e.printStackTrace();
+        } catch (IllegalAccessException e) {
+            e.printStackTrace();
+        } catch (InstantiationException e) {
+            e.printStackTrace();
+        } catch (UnsupportedLookAndFeelException e) {
             e.printStackTrace();
         }
 

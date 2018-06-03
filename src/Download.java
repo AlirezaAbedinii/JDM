@@ -34,6 +34,10 @@ public class Download implements Serializable {
     private String dateOfStart;
     private static String fileAdd="C:\\Users\\Alireza\\Desktop";
     private transient Thread downloadThread;
+    private boolean canStart;
+    private boolean isDownloading;
+    private boolean isCompleted=true;
+    private boolean isCanceled=false;
 
     /**
      * constructor
@@ -57,10 +61,14 @@ public class Download implements Serializable {
             e.printStackTrace();
         }
 
+//        if ((EventHandler.getLimit()<=EventHandler.getDownloadingFiles() && EventHandler.getLimit()>0) || isCompleted()){
+//            canStart=false;
+//        }
+//        else
+//            canStart=true;
+
         this.name = name;
-        //this.dateOfStart=dateOfStart;
-        //this.size = size;
-        //this.downloadSpeed = downloadSpeed;
+
         this.link=link;
         this.fileAdd=EventHandler.getFileADD();
         downloadedAmount=value;
@@ -107,6 +115,12 @@ public class Download implements Serializable {
         }
 
         this.name = name;
+
+        if ((EventHandler.getLimit()<=EventHandler.getDownloadingFiles() && EventHandler.getLimit()>0) || isCompleted()){
+            canStart=false;
+        }
+        else
+            canStart=true;
         //this.dateOfStart=dateOfStart;
        // this.size = size;
         //this.downloadSpeed = downloadSpeed;
@@ -154,6 +168,12 @@ public class Download implements Serializable {
         }
 
         this.name = name;
+
+        if ((EventHandler.getLimit()<=EventHandler.getDownloadingFiles() && EventHandler.getLimit()>0) || isCompleted()){
+            canStart=false;
+        }
+        else
+            canStart=true;
         //this.dateOfStart=dateOfStart;
          //this.size = size;
         this.downloadSpeed = downloadSpeed;
@@ -399,16 +419,41 @@ public class Download implements Serializable {
     };
 
     public void pause(){
+        isDownloading=false;
         downloadThread.suspend();
+        EventHandler.setDownloadingFiles(-1);
     }
 
-    public void resume(){
-        downloadThread.resume();
+    public void resume() throws InterruptedException {
+        if (downloadedAmount!=0 && underLimit()){
+            isDownloading=true;
+            EventHandler.setDownloadingFiles(1);
+            System.out.println("download resumed");
+            downloadThread.resume();
+            EventHandler.setDownloadingFiles(1);
+        }
+            if (downloadedAmount==0 && underLimit()){
+                isCanceled=false;
+                System.out.println("download started");
+                startDownloading();
+                isDownloading=true;
+                EventHandler.setDownloadingFiles(1);
+            }
+        System.out.println("limit:"+EventHandler.getLimit());
+        System.out.println("Downloading:"+EventHandler.getDownloadingFiles());
+        System.out.println(name+"is downloading"+isDownloading);
     }
 
-    public void startDownloading(){
+    public void startDownloading() throws InterruptedException {
+        if (!underLimit())
+            return;
         downloadThread = new Thread(){
             public void run(){
+
+                isCompleted=false;
+                isDownloading=true;
+               // System.out.println(EventHandler.getDownloadingFiles());
+               // System.out.println(EventHandler.getDownloadingFiles());
                 URL url= null;
                 try {
                     url = new URL(link);
@@ -416,13 +461,27 @@ public class Download implements Serializable {
                     e.printStackTrace();
                 }
                 try {
+                    EventHandler.setDownloadingFiles(1);
+                    System.out.println("limit"+EventHandler.getLimit());
+                    System.out.println("downloading"+EventHandler.getDownloadingFiles());
                     downloadFromUrl(url);
+
+                    JOptionPane.showMessageDialog(null,"Download Completed");
+                    isCompleted=true;
+                    EventHandler.setDownloadingFiles(-1);
+                    isDownloading=false;
                 } catch (IOException e) {
                     e.printStackTrace();
                 }
             }
         };
         downloadThread.start();//start the thread
+//        if (){
+//            System.out.println("Completed");
+//            JOptionPane.showMessageDialog(null,"Download Completed");
+//            canStart=false;
+//            EventHandler.setDownloadingFiles(EventHandler.getDownloadingFiles()-1);
+//        }
     }
 
     public void downloadFromUrl(URL url) throws IOException {
@@ -449,6 +508,7 @@ public class Download implements Serializable {
                // size=urlConn.getContentLength();
                 downloadedAmount=downloadedAmount+len;
                 deltaT= (int) System.nanoTime()-startTime;
+                //System.out.println(name);
                 downloadSpeed=len*100000/deltaT;
 //                System.out.println(len);
 //                System.out.println(downloadSpeed);
@@ -470,6 +530,7 @@ public class Download implements Serializable {
 
                 //getTheDownloadPanel().setProgressBarValue(urlConn.getContentLength());
             }
+            System.out.println(name+"Comletedalksdhaskjdbkjasbd");
         } catch (IOException e) {
             e.printStackTrace();
         } finally {
@@ -487,13 +548,22 @@ public class Download implements Serializable {
         }
     }
 
-    private DownloadPanel getTheDownloadPanel(){
+
+    public DownloadPanel getTheDownloadPanel(){
         for (DownloadPanel dlP:EventHandler.downloadPanelsArrayList){
             if (dlP.getDownload().equals(this)){
                 return dlP;
             }
         }
         return null;
+    }
+
+
+    public boolean isCompleted(){
+        if (downloadedAmount>=size){
+            return true;
+        }
+        return false;
     }
 
 
@@ -510,5 +580,17 @@ public class Download implements Serializable {
         }
         else
             return false;
+    }
+
+    public boolean underLimit(){
+        return !((EventHandler.getLimit()<=EventHandler.getDownloadingFiles() && EventHandler.getLimit()>0));
+    }
+
+    public void setCanceled(boolean canceled) {
+        isCanceled = canceled;
+    }
+
+    public void setDownloadedAmount(int downloadedAmount) {
+        this.downloadedAmount = downloadedAmount;
     }
 }
