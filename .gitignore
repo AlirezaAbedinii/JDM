@@ -1,0 +1,11 @@
+# Compiled output
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Runtime / serialized app state
+*.jdm
+files.zip
