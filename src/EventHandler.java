@@ -811,10 +811,10 @@ public class EventHandler implements ActionListener {
         isAscending.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
-                EventHandler.isAscending = true;
+                EventHandler.isAscending = isAscending.isSelected();
             }
         });
-
+        this.isAscending=isAscending.isSelected();
         JButton sortButton = new JButton("Sort");
         mainPanel.add(sortButton);
         sortButton.setBackground(blue);
@@ -849,6 +849,7 @@ public class EventHandler implements ActionListener {
         if (this.isAscending) {
             for (int i = 0; i < sorted.size(); i++) {
                 System.out.println(i);
+                System.out.println(sorted.get(i).getName());
                 Download newDl = new Download(sorted.get(i).getName(), sorted.get(i).getDownloadedAmount(), sorted.get(i).getLink(), fileADD, false);
 
             }
